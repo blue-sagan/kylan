@@ -1,0 +1,91 @@
+[gd_scene load_steps=12 format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/player.tscn" id="1_player"]
+
+[sub_resource type="PlaneMesh" id="GroundMesh"]
+size = Vector2(100, 100)
+
+[sub_resource type="StandardMaterial3D" id="GroundMat"]
+albedo_color = Color(0.28, 0.32, 0.19, 1)
+roughness = 1.0
+
+[sub_resource type="BoxShape3D" id="GroundCollision"]
+size = Vector3(100, 1, 100)
+
+[sub_resource type="BoxMesh" id="RoadMesh"]
+size = Vector3(7, 0.12, 100)
+
+[sub_resource type="StandardMaterial3D" id="RoadMat"]
+albedo_color = Color(0.34, 0.23, 0.14, 1)
+roughness = 1.0
+
+[sub_resource type="BoxMesh" id="HutMesh"]
+size = Vector3(7, 4, 6)
+
+[sub_resource type="StandardMaterial3D" id="HutMat"]
+albedo_color = Color(0.48, 0.36, 0.23, 1)
+
+[sub_resource type="CylinderMesh" id="TreeTrunkMesh"]
+top_radius = 0.35
+bottom_radius = 0.5
+height = 4.0
+
+[sub_resource type="SphereMesh" id="TreeCanopyMesh"]
+radius = 2.2
+height = 4.4
+
+[sub_resource type="StandardMaterial3D" id="LeafMat"]
+albedo_color = Color(0.12, 0.25, 0.12, 1)
+
+[node name="MavunoBlockout" type="Node3D"]
+
+[node name="Ground" type="MeshInstance3D" parent="."]
+mesh = SubResource("GroundMesh")
+surface_material_override/0 = SubResource("GroundMat")
+
+[node name="GroundBody" type="StaticBody3D" parent="."]
+position = Vector3(0, -0.5, 0)
+
+[node name="GroundCollisionShape" type="CollisionShape3D" parent="GroundBody"]
+shape = SubResource("GroundCollision")
+
+[node name="VillageRoad" type="MeshInstance3D" parent="."]
+position = Vector3(0, 0.07, 0)
+mesh = SubResource("RoadMesh")
+surface_material_override/0 = SubResource("RoadMat")
+
+[node name="Hut01" type="MeshInstance3D" parent="."]
+position = Vector3(13, 2, -9)
+mesh = SubResource("HutMesh")
+surface_material_override/0 = SubResource("HutMat")
+
+[node name="Hut02" type="MeshInstance3D" parent="."]
+position = Vector3(-15, 2, 13)
+mesh = SubResource("HutMesh")
+surface_material_override/0 = SubResource("HutMat")
+
+[node name="TreeTrunk01" type="MeshInstance3D" parent="."]
+position = Vector3(-12, 2, -12)
+mesh = SubResource("TreeTrunkMesh")
+
+[node name="TreeCanopy01" type="MeshInstance3D" parent="."]
+position = Vector3(-12, 5, -12)
+mesh = SubResource("TreeCanopyMesh")
+surface_material_override/0 = SubResource("LeafMat")
+
+[node name="TreeTrunk02" type="MeshInstance3D" parent="."]
+position = Vector3(20, 2, 17)
+mesh = SubResource("TreeTrunkMesh")
+
+[node name="TreeCanopy02" type="MeshInstance3D" parent="."]
+position = Vector3(20, 5, 17)
+mesh = SubResource("TreeCanopyMesh")
+surface_material_override/0 = SubResource("LeafMat")
+
+[node name="Sun" type="DirectionalLight3D" parent="."]
+rotation_degrees = Vector3(-52, 35, 0)
+light_energy = 1.1
+shadow_enabled = true
+
+[node name="Player" parent="." instance=ExtResource("1_player")]
+position = Vector3(0, 0.05, 24)

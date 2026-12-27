@@ -1,0 +1,13 @@
+# Godot generated files
+/godot/.godot/
+/godot/export.cfg
+/godot/export_presets.cfg
+
+# Rust build artifacts
+/rust/target/
+/rust/health_tests.exe
+/rust/health_tests.pdb
+/rust/health_tests.rmeta
+
+# Local build and verification logs
+/*.log
