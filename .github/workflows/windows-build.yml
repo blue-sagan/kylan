@@ -91,6 +91,17 @@ jobs:
         working-directory: rust
         run: cargo build --locked
 
+      - name: Disable editor-only addons on headless runner
+        shell: pwsh
+        run: |
+          $project = "godot\project.godot"
+          $content = Get-Content $project -Raw
+          $pluginSetting = 'enabled=PackedStringArray("res://addons/terrain_3d/plugin.cfg", "res://addons/godot_mcp/plugin.cfg", "res://addons/proton_scatter/plugin.cfg")'
+          if (-not $content.Contains($pluginSetting)) { throw "Expected editor plugin setting was not found; refusing to alter project configuration." }
+          $content = $content.Replace($pluginSetting, "enabled=PackedStringArray()")
+          Set-Content -Path $project -Value $content -Encoding utf8
+          if (Select-String -Path $project -SimpleMatch "res://addons/terrain_3d/plugin.cfg" -Quiet) { throw "Editor addons remain enabled on the CI runner." }
+
       - name: Import Godot project resources
         shell: pwsh
         run: |
