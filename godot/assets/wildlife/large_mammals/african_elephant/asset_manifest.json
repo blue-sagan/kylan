@@ -1,0 +1,99 @@
+{
+  "asset_id": "KYL-WLD-ELEPHANT-001",
+  "name": "African Savannah Elephant",
+  "category": "wildlife/large_mammals/african_elephant",
+  "species": "Loxodonta africana",
+  "habitats": [
+    "savannah",
+    "woodland",
+    "riverine",
+    "lakeside"
+  ],
+  "source_blend": "art_source/wildlife/african_elephant.blend",
+  "build_script": "tools/asset_production/build_african_elephant.py",
+  "godot_glb": "godot/assets/wildlife/large_mammals/african_elephant/african_elephant.glb",
+  "lod1_glb": "godot/assets/wildlife/large_mammals/african_elephant/african_elephant_lod1.glb",
+  "godot_scene": "godot/scenes/assets/wildlife/african_elephant.tscn",
+  "controller": "godot/scripts/wildlife/african_elephant.gd",
+  "showcase_scene": "godot/scenes/assets/wildlife/african_elephant_showcase.tscn",
+  "preview": "godot/assets/wildlife/large_mammals/african_elephant/african_elephant_preview.png",
+  "texture_maps": {
+    "skin": [
+      "elephant_skin_basecolor.png",
+      "elephant_skin_normal.png",
+      "elephant_skin_roughness.png"
+    ],
+    "ear_inner": [
+      "elephant_ear_inner_basecolor.png",
+      "elephant_ear_inner_normal.png",
+      "elephant_ear_inner_roughness.png"
+    ],
+    "lod1": [
+      "african_elephant_lod1_elephant_skin_basecolor.png",
+      "african_elephant_lod1_elephant_skin_normal.png",
+      "african_elephant_lod1_elephant_skin_roughness.png",
+      "african_elephant_lod1_elephant_ear_inner_basecolor.png",
+      "african_elephant_lod1_elephant_ear_inner_normal.png",
+      "african_elephant_lod1_elephant_ear_inner_roughness.png"
+    ]
+  },
+  "texture_resolution": "256x256",
+  "mesh_components": 61,
+  "hero_triangles": 43728,
+  "lod1_triangles": 22668,
+  "lod1_triangle_reduction_percent": 48.17,
+  "rig": {
+    "name": "AfricanElephant_Rig",
+    "bones": 16,
+    "method": "Articulated bone-parented mesh parts",
+    "continuous_skin_deformation": false,
+    "animated_parts": [
+      "trunk segments",
+      "ears",
+      "head",
+      "four legs",
+      "tail"
+    ]
+  },
+  "animations": [
+    "Elephant_Idle",
+    "Elephant_Walk"
+  ],
+  "lod_switch_distance_m": 45,
+  "collision": {
+    "type": "CapsuleShape3D",
+    "radius_m": 0.82,
+    "height_m": 3.35,
+    "verification": "Scene test confirms collision resource and shape are present; physical fit and ground contact still require in-world physics validation."
+  },
+  "navigation": {
+    "node": "NavigationAgent3D",
+    "verification": "Node presence verified; path following requires a baked navigation region and in-world test."
+  },
+  "wildlife_ai": {
+    "states": [
+      "idle",
+      "wander",
+      "flee"
+    ],
+    "threat_response": "react_to_threat(source_position)",
+    "verified": "Flee state, destination-away-from-threat and synchronized walking animation verified in automated scene test.",
+    "pending": [
+      "Habitat population manager",
+      "Herd behaviour",
+      "Feeding",
+      "Drinking",
+      "Predator interactions",
+      "Day/night schedules",
+      "Distant simulation"
+    ]
+  },
+  "verification": {
+    "blender_build_exit_code": 0,
+    "godot_import_exit_code": 0,
+    "godot_scene_test_exit_code": 0,
+    "lod_geometry_test_exit_code": 0,
+    "visual": "Blender render generated and inspected. Godot scene import and automated scene QA passed; a clean in-game screenshot and visual approval are still pending."
+  },
+  "production_status": "GODOT_INTEGRATED_PROTOTYPE_PENDING_WORLD_PLACEMENT_AND_VISUAL_POLISH"
+}

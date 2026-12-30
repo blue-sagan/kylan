@@ -1,0 +1,49 @@
+{
+  "asset_id": "KYL-WLD-HIPPO-VINISH-001",
+  "name": "Hippopotamus",
+  "species": "Hippopotamus amphibius",
+  "category": "wildlife/aquatic_mammals/hippo",
+  "habitats": ["riverine","lakeside","wetland"],
+  "source": {
+    "publisher": "vinish.dev",
+    "model_pack": "Wildlife",
+    "url": "https://vinish.dev/free-3d-models/wildlife/",
+    "license": "CC BY 4.0",
+    "attribution": "\"Hippopotamus\" by vinish.dev (https://vinish.dev/free-3d-models/), CC BY 4.0",
+    "modifications": "Imported into Blender and Godot, assigned gameplay collision/navigation, and configured Godot automatic LOD generation."
+  },
+  "source_blend": "art_source/wildlife/vinish_wildlife_ccby4/blender_sources/hippo_source.blend",
+  "godot_glb": "godot/assets/wildlife/aquatic_mammals/hippo/hippo_vinish_ccby4.glb",
+  "godot_scene": "godot/scenes/assets/wildlife/hippopotamus_vinish.tscn",
+  "controller": "godot/scripts/wildlife/wildlife_ungulate_controller.gd",
+  "asset_test": "godot/tests/test_african_ungulate_pack.gd",
+  "world_placement_test": "godot/tests/test_wildlife_population_placement.gd",
+  "showcase_preview": "godot/assets/wildlife/ungulate_pack_godot_preview.png",
+  "mesh_nodes": 11,
+  "triangles": 10784,
+  "animation_clips": ["Idle", "Walk", "Run"],
+  "animation_channels": [4, 12, 12],
+  "embedded_jpeg_images": 2,
+  "lod": {
+    "method": "Godot 4.8 automatic mesh LOD generation",
+    "import_setting": "meshes/generate_lods=true",
+    "runtime_selection": "screen-space LOD"
+  },
+  "collision": {"type": "CapsuleShape3D", "radius_m": 0.7, "height_m": 1.5},
+  "habitat_tags": ["riverine","lakeside","wetland"],
+  "population": {"count": 2, "group": "pod", "behavior": "leader-follow"},
+  "verification": {
+    "source_glb_header_and_length": "PASS",
+    "source_blender_file_saved": "PASS",
+    "godot_scene_import": "PASS",
+    "idle_walk_run_animation_import": "PASS",
+    "textured_base_colour_and_normal_materials": "PASS",
+    "automatic_lod_import_setting": "PASS",
+    "collision_and_navigation": "PASS",
+    "threat_response": "PASS",
+    "live_world_habitat_placement": "PASS",
+    "terrain_height_alignment": "PASS",
+    "world_streaming_anchor": "PASS"
+  },
+  "production_status": "GODOT_INTEGRATED_AUTOMATED_AND_LIVE_WORLD_QA_PASSED_SHOWCASE_PREVIEW_REVIEWED_HARDWARE_PROFILE_PENDING"
+}

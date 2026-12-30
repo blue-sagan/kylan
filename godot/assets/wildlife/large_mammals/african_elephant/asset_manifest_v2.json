@@ -1,0 +1,39 @@
+{
+  "asset_id": "KYL-WLD-ELEPHANT-001",
+  "name": "African Savannah Elephant",
+  "category": "wildlife/large_mammals/african_elephant",
+  "species": "Loxodonta africana",
+  "habitats": [
+    "savannah",
+    "woodland",
+    "riverine",
+    "lakeside"
+  ],
+  "source_blend": "art_source/wildlife/african_elephant_v2.blend",
+  "godot_glb": "godot/assets/wildlife/large_mammals/african_elephant/african_elephant_v2.glb",
+  "lod1_glb": "godot/assets/wildlife/large_mammals/african_elephant/african_elephant_v2_lod1.glb",
+  "preview": "godot/assets/wildlife/large_mammals/african_elephant/african_elephant_v2_preview.png",
+  "texture_maps": [
+    "elephant_skin_basecolor.png",
+    "elephant_skin_normal.png",
+    "elephant_skin_roughness.png",
+    "elephant_ear_inner_basecolor.png",
+    "elephant_ear_inner_normal.png",
+    "elephant_ear_inner_roughness.png"
+  ],
+  "texture_resolution": "512x512",
+  "rig": "AfricanElephant_Rig; articulated trunk, ears, four legs, head and tail",
+  "animations": [
+    "Elephant_Idle",
+    "Elephant_Walk"
+  ],
+  "lod_ratio": 0.52,
+  "triangles_estimate": 93044,
+  "scale_meters_approx": {
+    "height": 3.2,
+    "body_length": 3.4
+  },
+  "collision_recommendation": "CapsuleShape3D radius 0.82 m, height 3.35 m; scene test confirms resource presence, physical fit pending live test",
+  "verification": "Blender source, rigged GLB, LOD1 GLB and rendered preview generated. Godot import, animation playback, collision and habitat AI verification pending.",
+  "production_status": "MODELLED_AND_EXPORTED_PENDING_GODOT_QA"
+}

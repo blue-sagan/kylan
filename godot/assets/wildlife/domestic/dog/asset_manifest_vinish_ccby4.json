@@ -1,0 +1,47 @@
+{
+  "asset_id": "KYL-DOM-DOG-VINISH-001",
+  "name": "Domestic Dog",
+  "species": "Canis familiaris",
+  "category": "wildlife/domestic/dog",
+  "habitats": ["village","rural_settlement","farm","urban"],
+  "source": {
+    "publisher": "vinish.dev",
+    "model_pack": "Wildlife",
+    "url": "https://vinish.dev/free-3d-models/wildlife/",
+    "license": "CC BY 4.0",
+    "attribution": "\"Domestic Dog\" by vinish.dev, CC BY 4.0"
+  },
+  "source_blend": "art_source/wildlife/vinish_wildlife_ccby4/blender_sources/dog_source.blend",
+  "godot_glb": "godot/assets/wildlife/domestic/dog/domestic_dog_vinish_ccby4.glb",
+  "godot_scene": "godot/scenes/assets/wildlife/domestic_dog_vinish.tscn",
+  "controller": "godot/scripts/wildlife/wildlife_ungulate_controller.gd",
+  "asset_test": "godot/tests/test_african_ungulate_pack.gd",
+  "world_placement_test": "godot/tests/test_wildlife_population_placement.gd",
+  "showcase_preview": "godot/assets/wildlife/domestic_animals_godot_preview.png",
+  "mesh_nodes": 11,
+  "triangles": 6872,
+  "animation_clips": ["Idle", "Walk", "Run"],
+  "animation_channels": [4, 12, 12],
+  "embedded_jpeg_images": 3,
+  "lod": {
+    "method": "Godot 4.8 automatic mesh LOD generation",
+    "import_setting": "meshes/generate_lods=true",
+    "runtime_selection": "screen-space LOD"
+  },
+  "collision": {"type": "CapsuleShape3D", "radius_m": 0.22, "height_m": 0.8},
+  "world_placement": {"map_km": "18.18, 15.16", "biome": "urban", "population_group": "domestic_animals"},
+  "verification": {
+    "source_glb_header_and_length": "PASS",
+    "source_blender_file_saved": "PASS",
+    "godot_scene_import": "PASS",
+    "idle_walk_run_animation_import": "PASS",
+    "textured_base_colour_and_normal_materials": "PASS",
+    "automatic_lod_import_setting": "PASS",
+    "collision_and_navigation": "PASS",
+    "threat_response": "PASS",
+    "live_world_habitat_placement": "PASS",
+    "terrain_height_alignment": "PASS",
+    "world_streaming_anchor": "PASS"
+  },
+  "production_status": "GODOT_INTEGRATED_AUTOMATED_AND_LIVE_WORLD_QA_PASSED_SHOWCASE_PREVIEW_REVIEWED_HARDWARE_PROFILE_PENDING"
+}
