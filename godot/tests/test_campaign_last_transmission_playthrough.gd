@@ -142,7 +142,7 @@ func _run_branch(branch: String) -> bool:
 		world.queue_free(); await process_frame; return false
 	if not await _complete_paper_republic(world,progression,player,home_position,home_yaw):
 		world.queue_free(); await process_frame; return false
-	if not await _complete_investigation(world,progression,player,"M04B_DEAD_CURRENT","KivoFerryPort",Vector2(18.875,4.125),["ShippingRecordTerminal","DamagedEquipmentLog","FerryServiceControl"],home_position,home_yaw):
+	if not await _complete_investigation(world,progression,player,"M04B_DEAD_CURRENT","DeadCurrentCampaignSite",Vector2(18.875,4.125),["ShippingRecordTerminal","DamagedEquipmentLog","FerryServiceControl"],home_position,home_yaw):
 		world.queue_free(); await process_frame; return false
 	if not await _complete_investigation(world,progression,player,"M04C_BELOW_THE_LEASE","Quarry9IndustrialBasin",Vector2(24.5,12.125),["Quarry9LeaseArchive","ContractChainVerifier","LegalAidPressCopyDesk"],home_position,home_yaw):
 		world.queue_free(); await process_frame; return false
