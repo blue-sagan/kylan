@@ -1,0 +1,81 @@
+{
+  "asset_id": "KYL-ARCH-RURAL-MARKET-001",
+  "name": "Kivala Rural Market Shop",
+  "category": "architecture/commercial/rural_market",
+  "version": "1.0.0",
+  "source_blend": "art_source/architecture/rural_market_shop.blend",
+  "godot_glb": "godot/assets/architecture/rural_market_shop/rural_market_shop.glb",
+  "preview": "godot/assets/architecture/rural_market_shop/rural_market_shop_preview.png",
+  "mesh_objects": 93,
+  "triangles": 22692,
+  "materials": [
+    "MAT_CLOTH",
+    "MAT_CONCRETE",
+    "MAT_CREAM",
+    "MAT_DARK",
+    "MAT_GLASS",
+    "MAT_GREEN",
+    "MAT_METAL",
+    "MAT_PAINT",
+    "MAT_PLASTER",
+    "MAT_PRODUCE",
+    "MAT_ROOF",
+    "MAT_WOOD"
+  ],
+  "texture_maps_per_material": [
+    "basecolor",
+    "normal",
+    "roughness"
+  ],
+  "texture_count": 36,
+  "features": [
+    "open storefront",
+    "walkable front entrance",
+    "interior counter",
+    "display shelving",
+    "service room",
+    "pitched corrugated roof",
+    "roof water tank",
+    "awning",
+    "signage",
+    "windows",
+    "gutters",
+    "downpipe",
+    "exterior crates",
+    "utility meter",
+    "split front sill with clear central walk-in entrance",
+    "prominent front-facing Kivala Market sign"
+  ],
+  "scale_meters": {
+    "width": 8.5,
+    "depth": 7.5,
+    "height_approx": 5.6
+  },
+  "collision": "Godot StaticBody3D with 16 aligned BoxShape3D collision shapes; open central storefront entrance is collision-free and rear wall is collidable",
+  "lod": "LOD0 22,692 triangles; LOD1 14,175 triangles (37.5% fewer than LOD0); switch at 85m",
+  "rigging": "not applicable",
+  "verification": "PASS: Blender source and LOD0/LOD1 GLB exports; 36 non-black 512x512 PBR maps; Godot import; 93 LOD0 meshes; 1 LOD1 mesh; 12 materials; 16 aligned collision shapes; 85m LOD switch; entrance-clear and rear-wall collision physics queries; live Kalo world placement.",
+  "texture_resolution": "512x512",
+  "texture_rebind_count": 36,
+  "lod1_glb": "godot/assets/architecture/rural_market_shop/rural_market_shop_lod1.glb",
+  "lod1_triangles": 14175,
+  "lod1_source_triangles": 40500,
+  "lod0_triangles": 22692,
+  "lod1_reduction_vs_lod0_percent": 37.5,
+  "godot_scene": "godot/scenes/assets/rural_market_shop.tscn",
+  "world_placement_scene": "godot/scenes/main.tscn",
+  "world_placement_script": "godot/scripts/rural_market_shop_placement.gd",
+  "world_placement_map_km": [
+    18.217,
+    15.163
+  ],
+  "godot_preview": "docs/asset_reports/kalo_market_cluster_godot_preview.png",
+  "production_status": "First commercial architecture asset integrated into Kalo; further art polish and gameplay interaction remain.",
+  "known_limitations": [
+    "No animated/interactive door yet",
+    "Interior lighting needs final integration with the world lighting system",
+    "Player traversal needs a manual in-game walkthrough",
+    "Fine art polish, wear variation and distance/occlusion profiling remain",
+    "Not a completed building library or final AAA art sign-off"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "asset_id": "KYL-ARCH-CIVIC-TRANSPORT-001",
+  "name": "Kivala Regional Bus Terminal",
+  "category": "architecture/civic/transport",
+  "version": "1.0.0",
+  "source_blend": "art_source/architecture/kivala_regional_bus_terminal.blend",
+  "generator": "tools/asset_production/create_kivala_regional_bus_terminal.py",
+  "godot_glb": "godot/assets/architecture/kivala_bus_terminal/kivala_regional_bus_terminal.glb",
+  "lod1_glb": "godot/assets/architecture/kivala_bus_terminal/kivala_regional_bus_terminal_lod1.glb",
+  "godot_scene": "godot/scenes/assets/kivala_regional_bus_terminal.tscn",
+  "world_placement_script": "godot/scripts/bus_terminal_placement.gd",
+  "world_scene": "godot/scenes/main.tscn",
+  "lod_generator": "tools/asset_production/create_bus_terminal_lod1.py",
+  "lod_switch_distance_m": 120,
+  "mesh_objects_lod0": 177,
+  "mesh_objects_lod1": 10,
+  "collision_shapes": 20,
+  "bus_bays": 3,
+  "features": [
+    "three covered bus boarding bays",
+    "ticket hall with glazed frontage and ticket counters",
+    "passenger concourse and raised boarding islands",
+    "bus bay numbering and terminal route boards",
+    "passenger benches and waste bins",
+    "queue control rails",
+    "arrival and departure signage",
+    "public address speaker poles",
+    "forecourt lighting",
+    "taxi and minibus holding lanes",
+    "perimeter security fencing and access barriers"
+  ],
+  "materials": "PBR materials using base-colour, normal and roughness maps from the shared procedural library.",
+  "acceptance_tests": [
+    "godot/tests/test_kivala_regional_bus_terminal.gd",
+    "godot/tests/test_bus_terminal_live_world_placement.gd"
+  ],
+  "verified_live_world_map_km": [19.973,15.923],
+  "verification": "Blender 5.3.1 source and GLB exports passed; LOD1 export passed; Godot 4.8 import passed; scene test passed with 177 LOD0 meshes, 10 LOD1 meshes and 20 collision shapes; bus boarding clearance and canopy collision passed; live Kalo placement passed.",
+  "known_limitations": [
+    "No ultra-distant impostor LOD",
+    "No full bus traffic or passenger boarding simulation attached to the terminal yet",
+    "No final in-engine lighting screenshot",
+    "Ticket windows, barriers and signage are static",
+    "No final night-lighting sign-off"
+  ]
+}

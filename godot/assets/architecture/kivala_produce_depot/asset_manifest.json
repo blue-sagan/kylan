@@ -1,0 +1,51 @@
+{
+  "asset_id": "KYL-ARCH-IND-DEPOT-001",
+  "name": "Kivala Agricultural Produce Depot",
+  "category": "architecture/industrial/agricultural",
+  "version": "1.0.0",
+  "source_blend": "art_source/architecture/kivala_agricultural_produce_depot.blend",
+  "generator": "tools/asset_production/create_kivala_produce_depot.py",
+  "godot_glb": "godot/assets/architecture/kivala_produce_depot/kivala_agricultural_produce_depot.glb",
+  "lod1_glb": "godot/assets/architecture/kivala_produce_depot/kivala_agricultural_produce_depot_lod1.glb",
+  "godot_scene": "godot/scenes/assets/kivala_agricultural_produce_depot.tscn",
+  "world_placement_script": "godot/scripts/produce_depot_placement.gd",
+  "world_scene": "godot/scenes/main.tscn",
+  "lod_controller": "godot/scripts/health_centre_lod.gd",
+  "lod_generator": "tools/asset_production/create_produce_depot_lod1.py",
+  "lod_switch_distance_m": 110,
+  "mesh_objects_lod0": 367,
+  "mesh_objects_lod1": 10,
+  "material_count": 11,
+  "pbr_texture_maps": 33,
+  "texture_resolution": "256x256",
+  "texture_channels": ["basecolor", "normal", "roughness"],
+  "collision_shape_count": 17,
+  "preview": "godot/assets/architecture/kivala_produce_depot/kivala_agricultural_produce_depot_preview.png",
+  "live_world_placement_map_km": [19.35, 15.05],
+  "verification": "Godot 4.8 asset test passed: 367 LOD0 meshes, 10 LOD1 meshes, 17 collision shapes, 110m transition, open loading bay and collidable wall. Live Kalo placement test passed at 19.350, 15.050 km. Complete verification: 64/64 Godot tests, 17/17 Python tests, Rust build and unit tests passed.",
+  "design_features": [
+    "industrial warehouse with two loading bays",
+    "two roller-shutter loading doors",
+    "loading docks, ramps and safety bollards",
+    "separate depot office annex",
+    "three grain silos and elevated conveyor",
+    "produce pallets, crates and grain sacks",
+    "roof ventilation and extraction fans",
+    "corrugated pitched roof and rainwater drainage",
+    "security lighting and industrial signage",
+    "loading yard markings and perimeter fencing"
+  ],
+  "materials": "PBR materials with base-colour, normal and roughness maps sourced from the shared procedural texture library.",
+  "collision": "Dedicated Godot StaticBody3D with warehouse shell, office, silo and loading-yard shapes; loading openings remain traversable.",
+  "acceptance_tests": [
+    "godot/tests/test_kivala_agricultural_produce_depot.gd",
+    "godot/tests/test_produce_depot_live_world_placement.gd"
+  ],
+  "known_limitations": [
+    "No ultra-distant impostor LOD",
+    "Loading shutters and conveyor are static visual elements",
+    "No final Godot renderer screenshot",
+    "No dedicated night-lighting sign-off",
+    "Interior produce props are static and not individually interactive"
+  ]
+}

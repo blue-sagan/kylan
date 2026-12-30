@@ -1,0 +1,70 @@
+{
+  "asset_id": "KYL-ARCH-RURAL-HOMESTEAD-001",
+  "name": "Kivala Rural Courtyard Homestead",
+  "category": "architecture/residential/rural_homestead",
+  "version": "1.0.0",
+  "source_blend": "art_source/architecture/rural_homestead.blend",
+  "godot_glb": "godot/assets/architecture/rural_homestead/rural_homestead.glb",
+  "godot_scene": "godot/scenes/assets/rural_homestead.tscn",
+  "preview": "godot/assets/architecture/rural_homestead/rural_homestead_preview.png",
+  "dimensions_m": {
+    "compound_width": 16.1,
+    "compound_depth": 14.1,
+    "house_width": 8.2,
+    "house_depth": 7.4,
+    "house_height": 5.2
+  },
+  "mesh_objects": 112,
+  "triangles": 18488,
+  "materials": [
+    "MAT_CONCRETE",
+    "MAT_CREAM",
+    "MAT_DARK",
+    "MAT_GLASS",
+    "MAT_GREEN",
+    "MAT_METAL",
+    "MAT_PAINT",
+    "MAT_PLASTER",
+    "MAT_ROOF",
+    "MAT_WOOD"
+  ],
+  "texture_channels": [
+    "basecolor",
+    "normal",
+    "roughness"
+  ],
+  "texture_source": "Packed, reusable 256x256 PBR material library from KYL-ARCH-RURAL-MARKET-001",
+  "features": [
+    "open front entrance",
+    "open rear service entrance",
+    "entrance-clear courtyard gate",
+    "walkable veranda",
+    "accessible living room",
+    "partitioned bedroom",
+    "compact kitchen",
+    "corrugated pitched roof",
+    "raised rainwater tank",
+    "stone courtyard wall",
+    "outdoor cooking hearth",
+    "washstand",
+    "weathered timber details",
+    "glazed windows",
+    "interior furniture"
+  ],
+  "collision": {
+    "type": "StaticBody3D with BoxShape3D wall/floor pieces",
+    "shape_count": 9,
+    "doorways_clear": true
+  },
+  "lod": "LOD0 only; a reduced distant LOD remains outstanding",
+  "rigging": "not applicable",
+  "animation": "not applicable",
+  "verification": "Source, preview, embedded PBR textures, GLB structure and scene collision contract verified by Blender export and tests/test_rural_homestead_asset.py; Godot runtime import/world placement still requires Godot 4.8 CLI/editor availability.",
+  "known_limitations": [
+    "No animated or interactive door",
+    "No reduced LOD asset yet",
+    "No live main-world placement yet",
+    "Manual player traversal and target-hardware profiling remain outstanding",
+    "No final art sign-off"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "asset_id": "KYL-ARCH-CIVIC-HEALTH-001",
+  "name": "Kivala Community Health Centre",
+  "category": "architecture/civic/health",
+  "version": "1.0.0",
+  "source_blend": "art_source/architecture/kivala_community_health_centre.blend",
+  "generator": "tools/asset_production/create_kivala_health_centre.py",
+  "godot_glb": "godot/assets/architecture/kivala_health_centre/kivala_community_health_centre.glb",
+  "godot_scene": "godot/scenes/assets/kivala_community_health_centre.tscn",
+  "preview": "godot/assets/architecture/kivala_health_centre/kivala_community_health_centre_preview.png",
+  "mesh_objects": 213,
+  "materials": 12,
+  "texture_resolution": "256x256",
+  "texture_channels": ["basecolor", "normal", "roughness"],
+  "pbr_texture_maps": 36,
+  "features": [
+    "single-storey East African community health centre",
+    "accessible public forecourt and ramp",
+    "walkable glazed main entrance",
+    "separate examination rooms",
+    "interior reception desk and examination beds",
+    "corrugated pitched metal roof",
+    "elevated water tank",
+    "solar panel array",
+    "security-grilled windows with real openings",
+    "rain gutters and downpipes",
+    "medical signage and red cross",
+    "waiting bench",
+    "clinical waste bins",
+    "external handwashing station"
+  ],
+  "collision": {
+    "type": "Godot StaticBody3D with compound BoxShape3D collision",
+    "shape_count": 16,
+    "main_entrance_clear": true,
+    "side_window_openings_clear": true
+  },
+  "lod": "Two-level LOD: detailed LOD0 (213 mesh instances) and batched LOD1 (11 mesh instances), switched at 85 metres.",
+  "lod1_glb": "godot/assets/architecture/kivala_health_centre/kivala_community_health_centre_lod1.glb",
+  "lod1_meshes": 11,
+  "lod_switch_distance_m": 85,
+  "lod_controller": "godot/scripts/health_centre_lod.gd",
+  "lod_generator": "tools/asset_production/create_health_centre_lod1.py",
+  "world_placement_script": "godot/scripts/health_centre_placement.gd",
+  "world_scene": "godot/scenes/main.tscn",
+  "live_world_placement_map_km": [18.54, 15.48],
+  "acceptance_tests": [
+    "godot/tests/test_kivala_community_health_centre.gd",
+    "godot/tests/test_health_centre_live_world_placement.gd"
+  ],
+  "rigging": "not applicable",
+  "animation": "not applicable",
+  "verification": "Blender 5.3.1 LOD0 and batched LOD1 exports passed; 36 PBR texture maps; Godot 4.8 reimport passed; dedicated scene test passed with 213 LOD0 meshes, 11 LOD1 meshes, 16 collision shapes, walkable entrance, collidable exterior wall, clear side window opening and an 85m LOD transition; live Kalo placement test passed at map 18.540, 15.480 km.",
+  "known_limitations": [
+    "A third, ultra-distant impostor LOD remains outstanding",
+    "No final game-renderer screenshot; current preview is a Blender render",
+    "Interior door interaction and manual player traversal remain outstanding",
+    "Material maps are generated subtle variation maps, not scanned or hand-painted surface art",
+    "No final art sign-off"
+  ]
+}

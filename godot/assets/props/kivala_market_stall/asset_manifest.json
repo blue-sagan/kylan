@@ -1,0 +1,69 @@
+{
+  "asset_id": "KYL-PROP-MARKET-STALL-001",
+  "name": "Kivala Fresh Produce Market Stall",
+  "category": "props/market",
+  "version": "1.0.0",
+  "source_blend": "art_source/props/kivala_market_stall.blend",
+  "godot_glb": "godot/assets/props/kivala_market_stall/kivala_market_stall.glb",
+  "preview": "godot/assets/props/kivala_market_stall/kivala_market_stall_preview.png",
+  "mesh_objects": 94,
+  "triangles": 20856,
+  "materials": [
+    "MAT_CLOTH",
+    "MAT_CONCRETE",
+    "MAT_CREAM",
+    "MAT_DARK",
+    "MAT_GREEN",
+    "MAT_METAL",
+    "MAT_PAINT",
+    "MAT_PRODUCE",
+    "MAT_ROOF",
+    "MAT_WOOD"
+  ],
+  "texture_maps_reused_from": "KYL-ARCH-RURAL-MARKET-001 shared 512x512 PBR library",
+  "features": [
+    "timber support posts",
+    "corrugated roof canopy",
+    "striped awning",
+    "painted fascia",
+    "FRESH PRODUCE sign",
+    "sales counter",
+    "rear display table",
+    "produce crates",
+    "fruit baskets",
+    "grain sacks",
+    "hanging weighing scale",
+    "customer bench",
+    "side shade screen",
+    "pendant lamp mesh"
+  ],
+  "scale_meters": {
+    "width": 4.9,
+    "depth": 4.9,
+    "height": 3.5
+  },
+  "collision": "Godot StaticBody3D with 8 BoxShape3D collision shapes for four support posts, sales counter, rear display table, side screen and customer bench",
+  "lod": "LOD0 20,856 triangles; LOD1 10,980 triangles (47.4% fewer than LOD0); switch at 85m",
+  "verification": "PASS: Blender source and LOD0/LOD1 GLB exports; Godot import; 94 LOD0 meshes; 1 LOD1 mesh; 8 imported materials; 8 collision shapes; 85m LOD switch; customer entrance-clear and support-post collision physics queries; live Kalo world placement 14m from market shop.",
+  "lod0_triangles": 20856,
+  "lod1_glb": "godot/assets/props/kivala_market_stall/kivala_market_stall_lod1.glb",
+  "lod1_triangles": 10980,
+  "lod1_reduction_vs_lod0_percent": 47.4,
+  "godot_scene": "godot/scenes/assets/kivala_market_stall.tscn",
+  "world_placement_scene": "godot/scenes/main.tscn",
+  "world_placement_script": "godot/scripts/market_stall_placement.gd",
+  "world_placement_map_km": [
+    18.231,
+    15.163
+  ],
+  "godot_materials_verified": 8,
+  "godot_preview": "docs/asset_reports/kalo_market_cluster_godot_preview.png",
+  "production_status": "First market-prop asset integrated into the Kalo market cluster; further market population and gameplay interaction remain.",
+  "known_limitations": [
+    "No vendor NPC or produce interaction yet",
+    "No dynamic hanging scale or produce physics",
+    "Lighting must be integrated with the world day/night system",
+    "Manual player traversal and final art polish remain",
+    "Not a completed market or town asset library"
+  ]
+}
