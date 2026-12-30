@@ -99,7 +99,7 @@ func _run_test() -> void:
 	if not bool(terminal.call("interact_with_player",player)):
 		push_error("FAIL: Kalo terminal must deploy to Dead Current.")
 		world.queue_free(); await process_frame; quit(1); return
-	var kivo_site := world.get_node("KivoFerryPort") as Node3D
+	var kivo_site := world.get_node("DeadCurrentCampaignSite") as Node3D
 	var kivo_chunks: Dictionary = world.get("_terrain_chunks")
 	if not kivo_site.visible or not kivo_site.is_in_group("world_stream_anchors") or not kivo_chunks.has("1:6"):
 		push_error("FAIL: Live Dead Current must activate Lake Kivo and pin wetland shoreline chunk 1:6.")
