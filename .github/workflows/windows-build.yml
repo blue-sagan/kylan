@@ -52,8 +52,21 @@ jobs:
           Invoke-WebRequest "$base/Godot_v4.8-stable_win64.exe.zip" -OutFile "$work/godot.zip"
           Expand-Archive "$work/godot.zip" -DestinationPath "$work/bin" -Force
           $exe = Get-ChildItem "$work/bin" -Filter "Godot_v4.8-stable_win64.exe" -Recurse | Select-Object -First 1
-          if (-not $exe) { throw "Godot 4.8 console executable was not found in the release archive." }
-          "GODOT_EXE=$($exe.FullName)" | Out-File -FilePath $env:GITHUB_ENV -Append -Encoding utf8
+          if (-not $exe) { throw "Godot 4.8 Windows executable was not found in the release archive." }
+          $runnerPs1 = Join-Path $work "godot-runner.ps1"
+          @(
+            '$ErrorActionPreference = "Stop"'
+            '$process = Start-Process -FilePath $env:GODOT_EXE_REAL -ArgumentList $args -Wait -PassThru -NoNewWindow'
+            'exit $process.ExitCode'
+          ) | Set-Content -Path $runnerPs1 -Encoding utf8
+          $runnerCmd = Join-Path $work "godot-runner.cmd"
+          @(
+            '@echo off'
+            'powershell.exe -NoProfile -ExecutionPolicy Bypass -File "%~dp0godot-runner.ps1" %*'
+            'exit /b %ERRORLEVEL%'
+          ) | Set-Content -Path $runnerCmd -Encoding ascii
+          "GODOT_EXE_REAL=$($exe.FullName)" | Out-File -FilePath $env:GITHUB_ENV -Append -Encoding utf8
+          "GODOT_EXE=$runnerCmd" | Out-File -FilePath $env:GITHUB_ENV -Append -Encoding utf8
 
       - name: Install Godot 4.8 export templates
         shell: pwsh
@@ -81,8 +94,8 @@ jobs:
       - name: Import Godot project resources
         shell: pwsh
         run: |
-          & $env:GODOT_EXE --headless --editor --path godot --quit
-          if ($LASTEXITCODE -ne 0) { throw "Godot resource import failed with exit code $LASTEXITCODE." }
+          $proc = Start-Process -FilePath $env:GODOT_EXE_REAL -ArgumentList @("--headless","--editor","--path","godot","--quit") -Wait -PassThru -NoNewWindow
+          if ($proc.ExitCode -ne 0) { throw "Godot resource import failed with exit code $($proc.ExitCode)." }
 
       - name: Run project verification suite
         shell: pwsh
@@ -141,8 +154,8 @@ jobs:
       - name: Export KYLAN for Windows
         shell: pwsh
         run: |
-          & $env:GODOT_EXE --headless --path godot --export-release "Windows Desktop" godot/build/KYLAN.exe
-          if ($LASTEXITCODE -ne 0) { throw "Windows export failed with exit code $LASTEXITCODE." }
+          $proc = Start-Process -FilePath $env:GODOT_EXE_REAL -ArgumentList @("--headless","--path","godot","--export-release",'"Windows Desktop"',"godot/build/KYLAN.exe") -Wait -PassThru -NoNewWindow
+          if ($proc.ExitCode -ne 0) { throw "Windows export failed with exit code $($proc.ExitCode)." }
           if (-not (Test-Path "godot\build\KYLAN.exe")) { throw "KYLAN.exe was not produced." }
           if (-not (Test-Path "godot\build\KYLAN.pck")) { throw "KYLAN.pck was not produced." }
 
