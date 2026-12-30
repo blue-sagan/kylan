@@ -82,6 +82,10 @@ jobs:
           $source = Join-Path $extract "templates"
           if (-not (Test-Path $source)) { throw "Godot export templates archive has no templates directory." }
           Copy-Item (Join-Path $source "*") $templateRoot -Recurse -Force
+          foreach ($templateName in @("windows_debug_x86_64.exe","windows_release_x86_64.exe")) {
+            if (-not (Test-Path (Join-Path $source $templateName))) { throw "Missing Godot Windows template: $templateName" }
+          }
+          "GODOT_TEMPLATE_ROOT=$source" | Out-File -FilePath $env:GITHUB_ENV -Append -Encoding utf8
 
       - name: Fetch locked Rust dependencies
         working-directory: rust
@@ -133,6 +137,10 @@ jobs:
           if (-not (Select-String -Path $manifest -SimpleMatch 'windows.release.x86_64 = "res://bin/kylan_game.dll"' -Quiet)) {
             throw "Release GDExtension export path was not updated."
           }
+          $debugTemplate = (Join-Path $env:GODOT_TEMPLATE_ROOT "windows_debug_x86_64.exe") -replace '\\','/'
+          $releaseTemplate = (Join-Path $env:GODOT_TEMPLATE_ROOT "windows_release_x86_64.exe") -replace '\\','/'
+          if (-not (Test-Path $debugTemplate)) { throw "Debug Windows export template missing: $debugTemplate" }
+          if (-not (Test-Path $releaseTemplate)) { throw "Release Windows export template missing: $releaseTemplate" }
           $preset = @"
           [preset.0]
           name="Windows Desktop"
@@ -150,8 +158,8 @@ jobs:
           encrypt_directory=false
 
           [preset.0.options]
-          custom_template/debug=""
-          custom_template/release=""
+          custom_template/debug="$debugTemplate"
+          custom_template/release="$releaseTemplate"
           debug/export_console_wrapper=1
           binary_format/architecture="x86_64"
           texture_format/bptc=false
