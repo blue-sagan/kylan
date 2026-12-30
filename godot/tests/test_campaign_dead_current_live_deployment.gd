@@ -14,7 +14,7 @@ func _run_test() -> void:
 	var player := world.get_node_or_null("Player") as CharacterBody3D
 	var progression := world.get_node_or_null("CampaignProgression") as Node
 	var terminal := world.get_node_or_null("KaloCampaignDeploymentTerminal") as Node3D
-	var site := world.get_node_or_null("KivoFerryPort") as Node3D
+	var site := world.get_node_or_null("DeadCurrentCampaignSite") as Node3D
 	var registry: RefCounted = load("res://scripts/campaign_mission_registry.gd").new()
 	if player == null or progression == null or terminal == null or site == null:
 		push_error("FAIL: Main world must register player, progression, Kalo terminal and Lake Kivo site.")
