@@ -1,0 +1,31 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="PackedScene" path="res://assets/wildlife/large_mammals/dromedary_camel/dromedary_camel_vinish_ccby4.glb" id="1_model"]
+[ext_resource type="Script" path="res://scripts/wildlife/wildlife_ungulate_controller.gd" id="2_controller"]
+
+[sub_resource type="CapsuleShape3D" id="Capsule_DromedaryCamelVinish"]
+radius = 0.42
+height = 2.3
+
+[node name="DromedaryCamelVinish" type="CharacterBody3D"]
+script = ExtResource("2_controller")
+species_name = "Dromedary Camel"
+habitat_tags = PackedStringArray("scrub", "semi_arid", "dry_scrub", "savannah")
+walk_speed = 1.5
+run_speed = 5
+wander_radius = 32
+idle_duration_min = 4
+idle_duration_max = 12
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+position = Vector3(0, 1.15, 0)
+shape = SubResource("Capsule_DromedaryCamelVinish")
+
+[node name="Model" parent="." instance=ExtResource("1_model")]
+rotation_degrees = Vector3(0, 180, 0)
+
+[node name="NavigationAgent3D" type="NavigationAgent3D" parent="."]
+path_desired_distance = 0.55
+target_desired_distance = 0.9
+radius = 0.42
+height = 2.3

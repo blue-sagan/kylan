@@ -1,0 +1,119 @@
+[gd_scene load_steps=17 format=3]
+
+[ext_resource type="PackedScene" path="res://assets/architecture/rural_market_shop/rural_market_shop.glb" id="1_model"]
+[ext_resource type="PackedScene" path="res://assets/architecture/rural_market_shop/rural_market_shop_lod1.glb" id="2_lod1"]
+[ext_resource type="Script" path="res://scripts/rural_market_shop_lod.gd" id="3_lod"]
+
+[sub_resource type="BoxShape3D" id="Box_foundation"]
+size = Vector3(8.5, 0.32, 7.5)
+
+[sub_resource type="BoxShape3D" id="Box_rear_wall"]
+size = Vector3(7.9, 3.25, 0.24)
+
+[sub_resource type="BoxShape3D" id="Box_side_wall"]
+size = Vector3(0.24, 3.25, 7.0)
+
+[sub_resource type="BoxShape3D" id="Box_front_pier"]
+size = Vector3(0.42, 3.25, 0.24)
+
+[sub_resource type="BoxShape3D" id="Box_header"]
+size = Vector3(7.6, 0.28, 0.30)
+
+[sub_resource type="BoxShape3D" id="Box_partition_front"]
+size = Vector3(0.16, 2.95, 3.925)
+
+[sub_resource type="BoxShape3D" id="Box_partition_back"]
+size = Vector3(0.16, 2.95, 1.425)
+
+[sub_resource type="BoxShape3D" id="Box_partition_lintel"]
+size = Vector3(0.16, 0.35, 1.15)
+
+[sub_resource type="BoxShape3D" id="Box_service_door"]
+size = Vector3(0.10, 2.22, 0.98)
+
+[sub_resource type="BoxShape3D" id="Box_counter"]
+size = Vector3(3.6, 1.25, 0.72)
+
+[sub_resource type="BoxShape3D" id="Box_shelf"]
+size = Vector3(3.4, 0.10, 0.42)
+
+[sub_resource type="BoxShape3D" id="Box_front_sill"]
+size = Vector3(2.85, 0.26, 0.25)
+
+[sub_resource type="BoxShape3D" id="Box_front_door"]
+size = Vector3(0.08, 2.55, 0.95)
+
+[node name="RuralMarketShop" type="Node3D"]
+script = ExtResource("3_lod")
+metadata/asset_id = "KYL-ARCH-RURAL-MARKET-001"
+metadata/category = "architecture/commercial/rural_market"
+
+[node name="Visual" parent="." instance=ExtResource("1_model")]
+
+[node name="VisualLOD1" parent="." instance=ExtResource("2_lod1")]
+
+[node name="Collision" type="StaticBody3D" parent="."]
+
+[node name="Foundation" type="CollisionShape3D" parent="Collision"]
+position = Vector3(0, 0.16, 0)
+shape = SubResource("Box_foundation")
+
+[node name="RearWall" type="CollisionShape3D" parent="Collision"]
+position = Vector3(0, 1.88, -3.48)
+shape = SubResource("Box_rear_wall")
+
+[node name="LeftWall" type="CollisionShape3D" parent="Collision"]
+position = Vector3(-3.88, 1.88, 0)
+shape = SubResource("Box_side_wall")
+
+[node name="RightWall" type="CollisionShape3D" parent="Collision"]
+position = Vector3(3.88, 1.88, 0)
+shape = SubResource("Box_side_wall")
+
+[node name="FrontLeftPier" type="CollisionShape3D" parent="Collision"]
+position = Vector3(-3.76, 1.88, 3.48)
+shape = SubResource("Box_front_pier")
+
+[node name="FrontRightPier" type="CollisionShape3D" parent="Collision"]
+position = Vector3(3.76, 1.88, 3.48)
+shape = SubResource("Box_front_pier")
+
+[node name="FrontHeader" type="CollisionShape3D" parent="Collision"]
+position = Vector3(0, 3.28, 3.48)
+shape = SubResource("Box_header")
+
+[node name="PartitionFront" type="CollisionShape3D" parent="Collision"]
+position = Vector3(2.45, 1.72, 1.2875)
+shape = SubResource("Box_partition_front")
+
+[node name="PartitionBack" type="CollisionShape3D" parent="Collision"]
+position = Vector3(2.45, 1.72, -2.5375)
+shape = SubResource("Box_partition_back")
+
+[node name="PartitionLintel" type="CollisionShape3D" parent="Collision"]
+position = Vector3(2.45, 2.475, -1.25)
+shape = SubResource("Box_partition_lintel")
+
+[node name="ServiceDoor" type="CollisionShape3D" parent="Collision"]
+position = Vector3(2.27, 1.20, -1.25)
+shape = SubResource("Box_service_door")
+
+[node name="SalesCounter" type="CollisionShape3D" parent="Collision"]
+position = Vector3(-0.1, 0.78, 2.15)
+shape = SubResource("Box_counter")
+
+[node name="RearShelf" type="CollisionShape3D" parent="Collision"]
+position = Vector3(-0.55, 0.95, -2.95)
+shape = SubResource("Box_shelf")
+
+[node name="FrontSillLeft" type="CollisionShape3D" parent="Collision"]
+position = Vector3(-2.12, 0.72, 3.49)
+shape = SubResource("Box_front_sill")
+
+[node name="FrontSillRight" type="CollisionShape3D" parent="Collision"]
+position = Vector3(2.12, 0.72, 3.49)
+shape = SubResource("Box_front_sill")
+
+[node name="FrontDoorOpen" type="CollisionShape3D" parent="Collision"]
+position = Vector3(-3.15, 1.38, 3.27)
+shape = SubResource("Box_front_door")

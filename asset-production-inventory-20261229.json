@@ -1,0 +1,12 @@
+﻿{
+    "generated_at":  "2026-12-29T22:36:01.7333869+03:00",
+    "glb":  41,
+    "texture_images":  717,
+    "manifests":  25,
+    "asset_scenes":  15,
+    "godot_tests":  108,
+    "blender_sources":  27,
+    "bus_terminal":  "177 LOD0 / 10 LOD1 / 20 collision shapes",
+    "verification_log":  "verification-final-bus-terminal-20261229.log",
+    "verification_success":  true
+}

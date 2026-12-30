@@ -1,0 +1,15 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="PackedScene" path="res://assets/vehicles/kivala_armoured_utility_4x4/kivala_armoured_utility_4x4.glb" id="1_model"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_body"]
+size = Vector3(2.7, 2.5, 5.0)
+
+[node name="KivalaArmouredUtility4x4Prop" type="StaticBody3D" groups=["vehicle_props"]]
+
+[node name="Visual" parent="." instance=ExtResource("1_model")]
+scale = Vector3(2.3, 2.3, 2.3)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+position = Vector3(0, 1.1, 0)
+shape = SubResource("BoxShape3D_body")

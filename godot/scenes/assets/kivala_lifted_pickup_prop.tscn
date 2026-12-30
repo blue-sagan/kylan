@@ -1,0 +1,15 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="PackedScene" path="res://assets/vehicles/kivala_lifted_pickup/kivala_lifted_pickup.glb" id="1_model"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_body"]
+size = Vector3(2.7, 2.5, 5.2)
+
+[node name="KivalaLiftedPickupProp" type="StaticBody3D" groups=["vehicle_props"]]
+
+[node name="Visual" parent="." instance=ExtResource("1_model")]
+scale = Vector3(2.4, 2.4, 2.4)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+position = Vector3(0, 1.12, 0)
+shape = SubResource("BoxShape3D_body")

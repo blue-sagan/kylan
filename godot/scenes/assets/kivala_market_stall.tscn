@@ -1,0 +1,63 @@
+[gd_scene load_steps=9 format=3]
+
+[ext_resource type="PackedScene" path="res://assets/props/kivala_market_stall/kivala_market_stall.glb" id="1_model"]
+[ext_resource type="PackedScene" path="res://assets/props/kivala_market_stall/kivala_market_stall_lod1.glb" id="2_lod1"]
+[ext_resource type="Script" path="res://scripts/rural_market_shop_lod.gd" id="3_lod"]
+
+[sub_resource type="BoxShape3D" id="Box_post"]
+size = Vector3(0.16, 3.12, 0.16)
+
+[sub_resource type="BoxShape3D" id="Box_counter"]
+size = Vector3(4.0, 0.18, 0.78)
+
+[sub_resource type="BoxShape3D" id="Box_rear_table"]
+size = Vector3(3.65, 0.16, 0.72)
+
+[sub_resource type="BoxShape3D" id="Box_side_screen"]
+size = Vector3(0.06, 2.65, 2.55)
+
+[sub_resource type="BoxShape3D" id="Box_bench"]
+size = Vector3(2.3, 0.12, 0.48)
+
+[node name="KivalaMarketStall" type="Node3D"]
+script = ExtResource("3_lod")
+metadata/asset_id = "KYL-PROP-MARKET-STALL-001"
+metadata/category = "props/market"
+
+[node name="Visual" parent="." instance=ExtResource("1_model")]
+
+[node name="VisualLOD1" parent="." instance=ExtResource("2_lod1")]
+
+[node name="Collision" type="StaticBody3D" parent="."]
+
+[node name="PostFrontLeft" type="CollisionShape3D" parent="Collision"]
+position = Vector3(-2.15, 1.62, 1.55)
+shape = SubResource("Box_post")
+
+[node name="PostFrontRight" type="CollisionShape3D" parent="Collision"]
+position = Vector3(2.15, 1.62, 1.55)
+shape = SubResource("Box_post")
+
+[node name="PostRearLeft" type="CollisionShape3D" parent="Collision"]
+position = Vector3(-2.15, 1.62, -1.55)
+shape = SubResource("Box_post")
+
+[node name="PostRearRight" type="CollisionShape3D" parent="Collision"]
+position = Vector3(2.15, 1.62, -1.55)
+shape = SubResource("Box_post")
+
+[node name="SalesCounter" type="CollisionShape3D" parent="Collision"]
+position = Vector3(0, 0.95, 1.05)
+shape = SubResource("Box_counter")
+
+[node name="RearDisplayTable" type="CollisionShape3D" parent="Collision"]
+position = Vector3(0, 0.92, -0.65)
+shape = SubResource("Box_rear_table")
+
+[node name="SideShadeScreen" type="CollisionShape3D" parent="Collision"]
+position = Vector3(2.18, 1.6, -0.15)
+shape = SubResource("Box_side_screen")
+
+[node name="CustomerBench" type="CollisionShape3D" parent="Collision"]
+position = Vector3(0, 0.52, -2.05)
+shape = SubResource("Box_bench")

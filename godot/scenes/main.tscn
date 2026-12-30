@@ -1,91 +1,49 @@
-[gd_scene load_steps=12 format=3]
+[gd_scene load_steps=13 format=3 uid="uid://btuln6cfgs3nd"]
 
-[ext_resource type="PackedScene" path="res://scenes/player.tscn" id="1_player"]
+[ext_resource type="Script" uid="uid://cmkh1m05tv4o8" path="res://scripts/kivala_world_builder.gd" id="1_world"]
+[ext_resource type="Script" path="res://scripts/rural_market_shop_placement.gd" id="2_market_shop"]
+[ext_resource type="Script" path="res://scripts/market_stall_placement.gd" id="3_market_stall"]
+[ext_resource type="Script" path="res://scripts/bandit_outpost_placement.gd" id="4_bandit_outpost"]
+[ext_resource type="Script" path="res://scripts/vehicle_placement.gd" id="5_vehicle_placement"]
+[ext_resource type="Script" path="res://scripts/wildlife_placement.gd" id="6_wildlife_placement"]
+[ext_resource type="Script" path="res://scripts/executive_suv_placement.gd" id="7_executive_suv_placement"]
+[ext_resource type="Script" path="res://scripts/health_centre_placement.gd" id="8_health_centre_placement"]
+[ext_resource type="Script" path="res://scripts/primary_school_placement.gd" id="9_primary_school_placement"]
+[ext_resource type="Script" path="res://scripts/produce_depot_placement.gd" id="10_produce_depot_placement"]
+[ext_resource type="Script" path="res://scripts/bus_terminal_placement.gd" id="11_bus_terminal_placement"]
+[ext_resource type="PackedScene" path="res://scenes/assets/kivala_commuter_minibus_deployment.tscn" id="12_commuter_minibus_deployment"]
 
-[sub_resource type="PlaneMesh" id="GroundMesh"]
-size = Vector2(100, 100)
+[node name="KivalaWorld" type="Node3D" unique_id=1939880555]
+script = ExtResource("1_world")
 
-[sub_resource type="StandardMaterial3D" id="GroundMat"]
-albedo_color = Color(0.28, 0.32, 0.19, 1)
-roughness = 1.0
+[node name="RuralMarketShopPlacement" type="Node3D" parent="."]
+script = ExtResource("2_market_shop")
 
-[sub_resource type="BoxShape3D" id="GroundCollision"]
-size = Vector3(100, 1, 100)
+[node name="MarketStallPlacement" type="Node3D" parent="."]
+script = ExtResource("3_market_stall")
 
-[sub_resource type="BoxMesh" id="RoadMesh"]
-size = Vector3(7, 0.12, 100)
+[node name="BanditOutpostPlacement" type="Node3D" parent="."]
+script = ExtResource("4_bandit_outpost")
 
-[sub_resource type="StandardMaterial3D" id="RoadMat"]
-albedo_color = Color(0.34, 0.23, 0.14, 1)
-roughness = 1.0
+[node name="VehiclePlacement" type="Node3D" parent="."]
+script = ExtResource("5_vehicle_placement")
 
-[sub_resource type="BoxMesh" id="HutMesh"]
-size = Vector3(7, 4, 6)
+[node name="ExecutiveSUVPlacement" type="Node3D" parent="."]
+script = ExtResource("7_executive_suv_placement")
 
-[sub_resource type="StandardMaterial3D" id="HutMat"]
-albedo_color = Color(0.48, 0.36, 0.23, 1)
+[node name="WildlifePlacement" type="Node3D" parent="."]
+script = ExtResource("6_wildlife_placement")
 
-[sub_resource type="CylinderMesh" id="TreeTrunkMesh"]
-top_radius = 0.35
-bottom_radius = 0.5
-height = 4.0
+[node name="HealthCentrePlacement" type="Node3D" parent="."]
+script = ExtResource("8_health_centre_placement")
 
-[sub_resource type="SphereMesh" id="TreeCanopyMesh"]
-radius = 2.2
-height = 4.4
+[node name="PrimarySchoolPlacement" type="Node3D" parent="."]
+script = ExtResource("9_primary_school_placement")
 
-[sub_resource type="StandardMaterial3D" id="LeafMat"]
-albedo_color = Color(0.12, 0.25, 0.12, 1)
+[node name="ProduceDepotPlacement" type="Node3D" parent="."]
+script = ExtResource("10_produce_depot_placement")
 
-[node name="MavunoBlockout" type="Node3D"]
+[node name="BusTerminalPlacement" type="Node3D" parent="."]
+script = ExtResource("11_bus_terminal_placement")
 
-[node name="Ground" type="MeshInstance3D" parent="."]
-mesh = SubResource("GroundMesh")
-surface_material_override/0 = SubResource("GroundMat")
-
-[node name="GroundBody" type="StaticBody3D" parent="."]
-position = Vector3(0, -0.5, 0)
-
-[node name="GroundCollisionShape" type="CollisionShape3D" parent="GroundBody"]
-shape = SubResource("GroundCollision")
-
-[node name="VillageRoad" type="MeshInstance3D" parent="."]
-position = Vector3(0, 0.07, 0)
-mesh = SubResource("RoadMesh")
-surface_material_override/0 = SubResource("RoadMat")
-
-[node name="Hut01" type="MeshInstance3D" parent="."]
-position = Vector3(13, 2, -9)
-mesh = SubResource("HutMesh")
-surface_material_override/0 = SubResource("HutMat")
-
-[node name="Hut02" type="MeshInstance3D" parent="."]
-position = Vector3(-15, 2, 13)
-mesh = SubResource("HutMesh")
-surface_material_override/0 = SubResource("HutMat")
-
-[node name="TreeTrunk01" type="MeshInstance3D" parent="."]
-position = Vector3(-12, 2, -12)
-mesh = SubResource("TreeTrunkMesh")
-
-[node name="TreeCanopy01" type="MeshInstance3D" parent="."]
-position = Vector3(-12, 5, -12)
-mesh = SubResource("TreeCanopyMesh")
-surface_material_override/0 = SubResource("LeafMat")
-
-[node name="TreeTrunk02" type="MeshInstance3D" parent="."]
-position = Vector3(20, 2, 17)
-mesh = SubResource("TreeTrunkMesh")
-
-[node name="TreeCanopy02" type="MeshInstance3D" parent="."]
-position = Vector3(20, 5, 17)
-mesh = SubResource("TreeCanopyMesh")
-surface_material_override/0 = SubResource("LeafMat")
-
-[node name="Sun" type="DirectionalLight3D" parent="."]
-rotation_degrees = Vector3(-52, 35, 0)
-light_energy = 1.1
-shadow_enabled = true
-
-[node name="Player" parent="." instance=ExtResource("1_player")]
-position = Vector3(0, 0.05, 24)
+[node name="MwangazaCommuterMinibusDeployment" parent="." instance=ExtResource("12_commuter_minibus_deployment")]

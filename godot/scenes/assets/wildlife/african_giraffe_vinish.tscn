@@ -1,0 +1,31 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="PackedScene" path="res://assets/wildlife/large_mammals/giraffe/giraffe_vinish_ccby4.glb" id="1_model"]
+[ext_resource type="Script" path="res://scripts/wildlife/wildlife_ungulate_controller.gd" id="2_controller"]
+
+[sub_resource type="CapsuleShape3D" id="Capsule_AfricanGiraffeVinish"]
+radius = 0.35
+height = 4.9
+
+[node name="AfricanGiraffeVinish" type="CharacterBody3D"]
+script = ExtResource("2_controller")
+species_name = "Masai Giraffe"
+habitat_tags = PackedStringArray("savannah", "woodland", "open_acacia")
+walk_speed = 1.35
+run_speed = 4.4
+wander_radius = 30
+idle_duration_min = 5
+idle_duration_max = 12
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+position = Vector3(0, 2.45, 0)
+shape = SubResource("Capsule_AfricanGiraffeVinish")
+
+[node name="Model" parent="." instance=ExtResource("1_model")]
+rotation_degrees = Vector3(0, 180, 0)
+
+[node name="NavigationAgent3D" type="NavigationAgent3D" parent="."]
+path_desired_distance = 0.55
+target_desired_distance = 0.9
+radius = 0.35
+height = 4.9

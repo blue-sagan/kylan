@@ -1,0 +1,93 @@
+[gd_scene load_steps=12 format=3]
+
+[ext_resource type="PackedScene" path="res://assets/architecture/kivala_bus_terminal/kivala_regional_bus_terminal.glb" id="1_model"]
+[ext_resource type="PackedScene" path="res://assets/architecture/kivala_bus_terminal/kivala_regional_bus_terminal_lod1.glb" id="2_lod1"]
+[ext_resource type="Script" path="res://scripts/health_centre_lod.gd" id="3_lod_controller"]
+
+[sub_resource type="BoxShape3D" id="Forecourt"]
+size = Vector3(52.0,0.24,30.0)
+[sub_resource type="BoxShape3D" id="Concourse"]
+size = Vector3(48.0,0.56,20.0)
+[sub_resource type="BoxShape3D" id="RearWall"]
+size = Vector3(33.0,4.6,0.22)
+[sub_resource type="BoxShape3D" id="SideWall"]
+size = Vector3(0.22,4.6,10.0)
+[sub_resource type="BoxShape3D" id="TicketRoof"]
+size = Vector3(34.6,0.24,12.6)
+[sub_resource type="BoxShape3D" id="Canopy"]
+size = Vector3(45.0,0.22,14.4)
+[sub_resource type="BoxShape3D" id="CanopyColumn"]
+size = Vector3(0.38,6.4,0.38)
+[sub_resource type="BoxShape3D" id="BoardingIsland"]
+size = Vector3(9.0,0.36,13.0)
+
+[node name="KivalaRegionalBusTerminal" type="Node3D"]
+metadata/asset_id = "KYL-ARCH-CIVIC-TRANSPORT-001"
+metadata/bus_bays = 3
+metadata/asset_category = "civic/transport"
+[node name="Visual" type="Node3D" parent="."]
+script = ExtResource("3_lod_controller")
+switch_distance_m = 120.0
+[node name="LOD0" parent="Visual" instance=ExtResource("1_model")]
+[node name="LOD1" parent="Visual" instance=ExtResource("2_lod1")]
+[node name="Collision" type="StaticBody3D" parent="."]
+[node name="Forecourt" type="CollisionShape3D" parent="Collision"]
+position = Vector3(0,0.12,13.0)
+shape = SubResource("Forecourt")
+[node name="PassengerConcourse" type="CollisionShape3D" parent="Collision"]
+position = Vector3(0,0.28,-1.0)
+shape = SubResource("Concourse")
+[node name="TicketHallRearWall" type="CollisionShape3D" parent="Collision"]
+position = Vector3(0,2.5,-15.0)
+shape = SubResource("RearWall")
+[node name="TicketHallWestWall" type="CollisionShape3D" parent="Collision"]
+position = Vector3(-16.4,2.5,-10.0)
+shape = SubResource("SideWall")
+[node name="TicketHallEastWall" type="CollisionShape3D" parent="Collision"]
+position = Vector3(16.4,2.5,-10.0)
+shape = SubResource("SideWall")
+[node name="TicketHallRoof" type="CollisionShape3D" parent="Collision"]
+position = Vector3(0,4.92,-10.0)
+shape = SubResource("TicketRoof")
+[node name="BusCanopy" type="CollisionShape3D" parent="Collision"]
+position = Vector3(0,6.35,0.0)
+shape = SubResource("Canopy")
+[node name="CanopyColumn01" type="CollisionShape3D" parent="Collision"]
+position = Vector3(-16,3.2,-4)
+shape = SubResource("CanopyColumn")
+[node name="CanopyColumn02" type="CollisionShape3D" parent="Collision"]
+position = Vector3(-8,3.2,-4)
+shape = SubResource("CanopyColumn")
+[node name="CanopyColumn03" type="CollisionShape3D" parent="Collision"]
+position = Vector3(0,3.2,-4)
+shape = SubResource("CanopyColumn")
+[node name="CanopyColumn04" type="CollisionShape3D" parent="Collision"]
+position = Vector3(8,3.2,-4)
+shape = SubResource("CanopyColumn")
+[node name="CanopyColumn05" type="CollisionShape3D" parent="Collision"]
+position = Vector3(16,3.2,-4)
+shape = SubResource("CanopyColumn")
+[node name="CanopyColumn06" type="CollisionShape3D" parent="Collision"]
+position = Vector3(-16,3.2,8)
+shape = SubResource("CanopyColumn")
+[node name="CanopyColumn07" type="CollisionShape3D" parent="Collision"]
+position = Vector3(-8,3.2,8)
+shape = SubResource("CanopyColumn")
+[node name="CanopyColumn08" type="CollisionShape3D" parent="Collision"]
+position = Vector3(0,3.2,8)
+shape = SubResource("CanopyColumn")
+[node name="CanopyColumn09" type="CollisionShape3D" parent="Collision"]
+position = Vector3(8,3.2,8)
+shape = SubResource("CanopyColumn")
+[node name="CanopyColumn10" type="CollisionShape3D" parent="Collision"]
+position = Vector3(16,3.2,8)
+shape = SubResource("CanopyColumn")
+[node name="BoardingIslandWest" type="CollisionShape3D" parent="Collision"]
+position = Vector3(-12,0.38,1)
+shape = SubResource("BoardingIsland")
+[node name="BoardingIslandCentre" type="CollisionShape3D" parent="Collision"]
+position = Vector3(0,0.38,1)
+shape = SubResource("BoardingIsland")
+[node name="BoardingIslandEast" type="CollisionShape3D" parent="Collision"]
+position = Vector3(12,0.38,1)
+shape = SubResource("BoardingIsland")

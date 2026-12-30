@@ -1,0 +1,59 @@
+[gd_scene load_steps=7 format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/assets/rural_market_shop.tscn" id="1_shop"]
+[ext_resource type="PackedScene" path="res://scenes/assets/kivala_market_stall.tscn" id="2_stall"]
+[ext_resource type="Script" path="res://scripts/kalo_market_cluster_preview.gd" id="3_preview"]
+
+[sub_resource type="PlaneMesh" id="Plane_ground"]
+size = Vector2(42, 42)
+
+[sub_resource type="StandardMaterial3D" id="Material_ground"]
+albedo_color = Color(0.24, 0.27, 0.21, 1)
+roughness = 1.0
+
+[sub_resource type="Environment" id="Environment_preview"]
+background_mode = 1
+background_color = Color(0.36, 0.45, 0.55, 1)
+ambient_light_source = 1
+ambient_light_color = Color(0.86, 0.82, 0.74, 1)
+ambient_light_energy = 1.2
+
+[node name="KaloMarketClusterPreview" type="Node3D"]
+script = ExtResource("3_preview")
+
+[node name="RuralMarketShop" parent="." instance=ExtResource("1_shop")]
+position = Vector3(-6, 0, 0)
+
+[node name="FreshProduceStall" parent="." instance=ExtResource("2_stall")]
+position = Vector3(7, 0, 0)
+
+[node name="Ground" type="MeshInstance3D" parent="."]
+position = Vector3(0, -0.07, 0)
+mesh = SubResource("Plane_ground")
+surface_material_override/0 = SubResource("Material_ground")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_preview")
+
+[node name="Sun" type="DirectionalLight3D" parent="."]
+rotation_degrees = Vector3(-42, 150, 0)
+light_energy = 2.0
+shadow_enabled = false
+
+[node name="ShopInteriorFill" type="OmniLight3D" parent="."]
+position = Vector3(-6, 2.8, 1.5)
+light_color = Color(1, 0.82, 0.62, 1)
+light_energy = 3.0
+omni_range = 12.0
+shadow_enabled = false
+
+[node name="StallInteriorFill" type="OmniLight3D" parent="."]
+position = Vector3(7, 2.7, 0.0)
+light_color = Color(1, 0.84, 0.65, 1)
+light_energy = 2.5
+omni_range = 10.0
+shadow_enabled = false
+
+[node name="Camera3D" type="Camera3D" parent="."]
+position = Vector3(8, 12, 28)
+current = true

@@ -1,0 +1,31 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="PackedScene" path="res://assets/wildlife/domestic/cat/domestic_cat_vinish_ccby4.glb" id="1_model"]
+[ext_resource type="Script" path="res://scripts/wildlife/wildlife_ungulate_controller.gd" id="2_controller"]
+
+[sub_resource type="CapsuleShape3D" id="Capsule_DomesticCatVinish"]
+radius = 0.16
+height = 0.55
+
+[node name="DomesticCatVinish" type="CharacterBody3D"]
+script = ExtResource("2_controller")
+species_name = "Domestic Cat"
+habitat_tags = PackedStringArray("village", "rural_settlement", "farm", "urban")
+walk_speed = 0.9
+run_speed = 3.5
+wander_radius = 5
+idle_duration_min = 4
+idle_duration_max = 12
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+position = Vector3(0, 0.275, 0)
+shape = SubResource("Capsule_DomesticCatVinish")
+
+[node name="Model" parent="." instance=ExtResource("1_model")]
+rotation_degrees = Vector3(0, 180, 0)
+
+[node name="NavigationAgent3D" type="NavigationAgent3D" parent="."]
+path_desired_distance = 0.55
+target_desired_distance = 0.9
+radius = 0.16
+height = 0.55

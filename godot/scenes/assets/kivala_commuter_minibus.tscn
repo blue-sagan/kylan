@@ -1,0 +1,133 @@
+[gd_scene load_steps=7 format=3]
+
+[ext_resource type="PackedScene" path="res://assets/vehicles/kivala_commuter_minibus/kivala_commuter_minibus_body.glb" id="1_body"]
+[ext_resource type="PackedScene" path="res://assets/vehicles/kivala_commuter_minibus/kivala_commuter_minibus_body_lod1.glb" id="2_body_lod1"]
+[ext_resource type="PackedScene" path="res://assets/vehicles/kivala_commuter_minibus/kivala_commuter_minibus_wheel.glb" id="3_wheel"]
+[ext_resource type="Script" path="res://scripts/kivala_utility_4x4_controller.gd" id="4_controller"]
+
+[sub_resource type="BoxShape3D" id="Box_chassis"]
+size = Vector3(1.9, 1.25, 4.65)
+
+[node name="MwangazaShuttle" type="VehicleBody3D"]
+mass = 1850.0
+linear_damp = 0.18
+angular_damp = 0.95
+script = ExtResource("4_controller")
+max_engine_force = 2300.0
+max_speed_mps = 22.0
+max_steering_angle = 0.42
+metadata/asset_id = "KYL-VEH-MINIBUS-001"
+metadata/vehicle_brand = "Kivala Transit Works"
+metadata/vehicle_model = "Mwangaza 14-seat Commuter"
+
+[node name="Collision" type="CollisionShape3D" parent="."]
+position = Vector3(0, 1.02, 0)
+shape = SubResource("Box_chassis")
+
+[node name="BodyVisual" parent="." instance=ExtResource("1_body")]
+
+[node name="BodyVisualLOD1" parent="." instance=ExtResource("2_body_lod1")]
+
+[node name="FrontLeftWheel" type="VehicleWheel3D" parent="."]
+position = Vector3(-0.91, 0.43, -1.55)
+wheel_radius = 0.43
+wheel_rest_length = 0.22
+suspension_travel = 0.22
+suspension_stiffness = 29.0
+damping_compression = 4.8
+damping_relaxation = 4.8
+wheel_friction_slip = 3.1
+wheel_roll_influence = 0.12
+use_as_traction = true
+use_as_steering = true
+
+[node name="WheelVisual" parent="FrontLeftWheel" instance=ExtResource("3_wheel")]
+
+[node name="FrontRightWheel" type="VehicleWheel3D" parent="."]
+position = Vector3(0.91, 0.43, -1.55)
+wheel_radius = 0.43
+wheel_rest_length = 0.22
+suspension_travel = 0.22
+suspension_stiffness = 29.0
+damping_compression = 4.8
+damping_relaxation = 4.8
+wheel_friction_slip = 3.1
+wheel_roll_influence = 0.12
+use_as_traction = true
+use_as_steering = true
+
+[node name="WheelVisual" parent="FrontRightWheel" instance=ExtResource("3_wheel")]
+
+[node name="RearLeftWheel" type="VehicleWheel3D" parent="."]
+position = Vector3(-0.91, 0.43, 1.55)
+wheel_radius = 0.43
+wheel_rest_length = 0.22
+suspension_travel = 0.22
+suspension_stiffness = 29.0
+damping_compression = 4.8
+damping_relaxation = 4.8
+wheel_friction_slip = 3.1
+wheel_roll_influence = 0.12
+use_as_traction = true
+use_as_steering = false
+
+[node name="WheelVisual" parent="RearLeftWheel" instance=ExtResource("3_wheel")]
+
+[node name="RearRightWheel" type="VehicleWheel3D" parent="."]
+position = Vector3(0.91, 0.43, 1.55)
+wheel_radius = 0.43
+wheel_rest_length = 0.22
+suspension_travel = 0.22
+suspension_stiffness = 29.0
+damping_compression = 4.8
+damping_relaxation = 4.8
+wheel_friction_slip = 3.1
+wheel_roll_influence = 0.12
+use_as_traction = true
+use_as_steering = false
+
+[node name="WheelVisual" parent="RearRightWheel" instance=ExtResource("3_wheel")]
+
+[node name="CameraRig" type="SpringArm3D" parent="."]
+position = Vector3(0, 2.8, 0.5)
+rotation_degrees = Vector3(0, 180, 0)
+spring_length = 7.0
+collision_mask = 1
+
+[node name="Camera3D" type="Camera3D" parent="CameraRig"]
+current = false
+fov = 75.0
+
+[node name="Headlights" type="Node3D" parent="."]
+
+[node name="LeftHeadlight" type="SpotLight3D" parent="Headlights"]
+position = Vector3(-0.65, 1.58, -2.25)
+light_color = Color(1, 0.85, 0.68, 1)
+light_energy = 1.8
+spot_range = 36.0
+spot_angle = 32.0
+shadow_enabled = false
+
+[node name="RightHeadlight" type="SpotLight3D" parent="Headlights"]
+position = Vector3(0.65, 1.58, -2.25)
+light_color = Color(1, 0.85, 0.68, 1)
+light_energy = 1.8
+spot_range = 36.0
+spot_angle = 32.0
+shadow_enabled = false
+
+[node name="BrakeLights" type="Node3D" parent="."]
+
+[node name="LeftBrakeLight" type="OmniLight3D" parent="BrakeLights"]
+position = Vector3(-0.70, 1.32, 2.28)
+light_color = Color(0.9, 0.015, 0.01, 1)
+light_energy = 0.8
+omni_range = 4.0
+shadow_enabled = false
+
+[node name="RightBrakeLight" type="OmniLight3D" parent="BrakeLights"]
+position = Vector3(0.70, 1.32, 2.28)
+light_color = Color(0.9, 0.015, 0.01, 1)
+light_energy = 0.8
+omni_range = 4.0
+shadow_enabled = false

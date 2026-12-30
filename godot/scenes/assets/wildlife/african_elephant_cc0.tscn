@@ -1,0 +1,23 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="PackedScene" path="res://assets/wildlife/large_mammals/african_elephant/african_elephant_cc0_animated_lods.glb" id="1_model"]
+[ext_resource type="Script" path="res://scripts/wildlife/african_elephant_cc0.gd" id="2_controller"]
+
+[sub_resource type="CapsuleShape3D" id="Capsule_elephant"]
+radius = 0.9
+height = 3.8
+
+[node name="AfricanElephantCC0" type="CharacterBody3D"]
+script = ExtResource("2_controller")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+position = Vector3(0, 1.9, 0)
+shape = SubResource("Capsule_elephant")
+
+[node name="Model" parent="." instance=ExtResource("1_model")]
+
+[node name="NavigationAgent3D" type="NavigationAgent3D" parent="."]
+path_desired_distance = 0.6
+target_desired_distance = 1.0
+radius = 0.9
+height = 3.8

@@ -1,0 +1,8102 @@
+[
+  {
+    "id": "K000000",
+    "row": 0,
+    "col": 0,
+    "x_km": 0.5,
+    "y_km": 0.5,
+    "region": "mavuno",
+    "biome": "riparian"
+  },
+  {
+    "id": "K000001",
+    "row": 0,
+    "col": 1,
+    "x_km": 1.5,
+    "y_km": 0.5,
+    "region": "mavuno",
+    "biome": "riparian"
+  },
+  {
+    "id": "K000002",
+    "row": 0,
+    "col": 2,
+    "x_km": 2.5,
+    "y_km": 0.5,
+    "region": "mavuno",
+    "biome": "riparian"
+  },
+  {
+    "id": "K000003",
+    "row": 0,
+    "col": 3,
+    "x_km": 3.5,
+    "y_km": 0.5,
+    "region": "mavuno",
+    "biome": "riparian"
+  },
+  {
+    "id": "K000004",
+    "row": 0,
+    "col": 4,
+    "x_km": 4.5,
+    "y_km": 0.5,
+    "region": "mavuno",
+    "biome": "riparian"
+  },
+  {
+    "id": "K000005",
+    "row": 0,
+    "col": 5,
+    "x_km": 5.5,
+    "y_km": 0.5,
+    "region": "mavuno",
+    "biome": "riparian"
+  },
+  {
+    "id": "K000006",
+    "row": 0,
+    "col": 6,
+    "x_km": 6.5,
+    "y_km": 0.5,
+    "region": "mavuno",
+    "biome": "riparian"
+  },
+  {
+    "id": "K000007",
+    "row": 0,
+    "col": 7,
+    "x_km": 7.5,
+    "y_km": 0.5,
+    "region": "mavuno",
+    "biome": "riparian"
+  },
+  {
+    "id": "K000008",
+    "row": 0,
+    "col": 8,
+    "x_km": 8.5,
+    "y_km": 0.5,
+    "region": "mavuno",
+    "biome": "riparian"
+  },
+  {
+    "id": "K000009",
+    "row": 0,
+    "col": 9,
+    "x_km": 9.5,
+    "y_km": 0.5,
+    "region": "mavuno",
+    "biome": "riparian"
+  },
+  {
+    "id": "K000010",
+    "row": 0,
+    "col": 10,
+    "x_km": 10.5,
+    "y_km": 0.5,
+    "region": "mavuno",
+    "biome": "riparian"
+  },
+  {
+    "id": "K000011",
+    "row": 0,
+    "col": 11,
+    "x_km": 11.5,
+    "y_km": 0.5,
+    "region": "mavuno",
+    "biome": "riparian"
+  },
+  {
+    "id": "K000012",
+    "row": 0,
+    "col": 12,
+    "x_km": 12.5,
+    "y_km": 0.5,
+    "region": "mavuno",
+    "biome": "riparian"
+  },
+  {
+    "id": "K000013",
+    "row": 0,
+    "col": 13,
+    "x_km": 13.5,
+    "y_km": 0.5,
+    "region": "mavuno",
+    "biome": "riparian"
+  },
+  {
+    "id": "K000014",
+    "row": 0,
+    "col": 14,
+    "x_km": 14.5,
+    "y_km": 0.5,
+    "region": "mavuno",
+    "biome": "riparian"
+  },
+  {
+    "id": "K000015",
+    "row": 0,
+    "col": 15,
+    "x_km": 15.5,
+    "y_km": 0.5,
+    "region": "red_valley",
+    "biome": "riparian"
+  },
+  {
+    "id": "K000016",
+    "row": 0,
+    "col": 16,
+    "x_km": 16.5,
+    "y_km": 0.5,
+    "region": "red_valley",
+    "biome": "riparian"
+  },
+  {
+    "id": "K000017",
+    "row": 0,
+    "col": 17,
+    "x_km": 17.5,
+    "y_km": 0.5,
+    "region": "red_valley",
+    "biome": "riparian"
+  },
+  {
+    "id": "K000018",
+    "row": 0,
+    "col": 18,
+    "x_km": 18.5,
+    "y_km": 0.5,
+    "region": "red_valley",
+    "biome": "riparian"
+  },
+  {
+    "id": "K000019",
+    "row": 0,
+    "col": 19,
+    "x_km": 19.5,
+    "y_km": 0.5,
+    "region": "red_valley",
+    "biome": "riparian"
+  },
+  {
+    "id": "K000020",
+    "row": 0,
+    "col": 20,
+    "x_km": 20.5,
+    "y_km": 0.5,
+    "region": "red_valley",
+    "biome": "riparian"
+  },
+  {
+    "id": "K000021",
+    "row": 0,
+    "col": 21,
+    "x_km": 21.5,
+    "y_km": 0.5,
+    "region": "red_valley",
+    "biome": "riparian"
+  },
+  {
+    "id": "K000022",
+    "row": 0,
+    "col": 22,
+    "x_km": 22.5,
+    "y_km": 0.5,
+    "region": "red_valley",
+    "biome": "riparian"
+  },
+  {
+    "id": "K000023",
+    "row": 0,
+    "col": 23,
+    "x_km": 23.5,
+    "y_km": 0.5,
+    "region": "red_valley",
+    "biome": "riparian"
+  },
+  {
+    "id": "K000024",
+    "row": 0,
+    "col": 24,
+    "x_km": 24.5,
+    "y_km": 0.5,
+    "region": "red_valley",
+    "biome": "riparian"
+  },
+  {
+    "id": "K000025",
+    "row": 0,
+    "col": 25,
+    "x_km": 25.5,
+    "y_km": 0.5,
+    "region": "eastport",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K000026",
+    "row": 0,
+    "col": 26,
+    "x_km": 26.5,
+    "y_km": 0.5,
+    "region": "eastport",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K000027",
+    "row": 0,
+    "col": 27,
+    "x_km": 27.5,
+    "y_km": 0.5,
+    "region": "eastport",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K000028",
+    "row": 0,
+    "col": 28,
+    "x_km": 28.5,
+    "y_km": 0.5,
+    "region": "eastport",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K000029",
+    "row": 0,
+    "col": 29,
+    "x_km": 29.5,
+    "y_km": 0.5,
+    "region": "eastport",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K001000",
+    "row": 1,
+    "col": 0,
+    "x_km": 0.5,
+    "y_km": 1.5,
+    "region": "mavuno",
+    "biome": "riparian"
+  },
+  {
+    "id": "K001001",
+    "row": 1,
+    "col": 1,
+    "x_km": 1.5,
+    "y_km": 1.5,
+    "region": "mavuno",
+    "biome": "riparian"
+  },
+  {
+    "id": "K001002",
+    "row": 1,
+    "col": 2,
+    "x_km": 2.5,
+    "y_km": 1.5,
+    "region": "mavuno",
+    "biome": "riparian"
+  },
+  {
+    "id": "K001003",
+    "row": 1,
+    "col": 3,
+    "x_km": 3.5,
+    "y_km": 1.5,
+    "region": "mavuno",
+    "biome": "riparian"
+  },
+  {
+    "id": "K001004",
+    "row": 1,
+    "col": 4,
+    "x_km": 4.5,
+    "y_km": 1.5,
+    "region": "mavuno",
+    "biome": "riparian"
+  },
+  {
+    "id": "K001005",
+    "row": 1,
+    "col": 5,
+    "x_km": 5.5,
+    "y_km": 1.5,
+    "region": "mavuno",
+    "biome": "riparian"
+  },
+  {
+    "id": "K001006",
+    "row": 1,
+    "col": 6,
+    "x_km": 6.5,
+    "y_km": 1.5,
+    "region": "mavuno",
+    "biome": "riparian"
+  },
+  {
+    "id": "K001007",
+    "row": 1,
+    "col": 7,
+    "x_km": 7.5,
+    "y_km": 1.5,
+    "region": "mavuno",
+    "biome": "riparian"
+  },
+  {
+    "id": "K001008",
+    "row": 1,
+    "col": 8,
+    "x_km": 8.5,
+    "y_km": 1.5,
+    "region": "mavuno",
+    "biome": "riparian"
+  },
+  {
+    "id": "K001009",
+    "row": 1,
+    "col": 9,
+    "x_km": 9.5,
+    "y_km": 1.5,
+    "region": "mavuno",
+    "biome": "riparian"
+  },
+  {
+    "id": "K001010",
+    "row": 1,
+    "col": 10,
+    "x_km": 10.5,
+    "y_km": 1.5,
+    "region": "mavuno",
+    "biome": "riparian"
+  },
+  {
+    "id": "K001011",
+    "row": 1,
+    "col": 11,
+    "x_km": 11.5,
+    "y_km": 1.5,
+    "region": "mavuno",
+    "biome": "riparian"
+  },
+  {
+    "id": "K001012",
+    "row": 1,
+    "col": 12,
+    "x_km": 12.5,
+    "y_km": 1.5,
+    "region": "mavuno",
+    "biome": "riparian"
+  },
+  {
+    "id": "K001013",
+    "row": 1,
+    "col": 13,
+    "x_km": 13.5,
+    "y_km": 1.5,
+    "region": "mavuno",
+    "biome": "riparian"
+  },
+  {
+    "id": "K001014",
+    "row": 1,
+    "col": 14,
+    "x_km": 14.5,
+    "y_km": 1.5,
+    "region": "red_valley",
+    "biome": "riparian"
+  },
+  {
+    "id": "K001015",
+    "row": 1,
+    "col": 15,
+    "x_km": 15.5,
+    "y_km": 1.5,
+    "region": "red_valley",
+    "biome": "riparian"
+  },
+  {
+    "id": "K001016",
+    "row": 1,
+    "col": 16,
+    "x_km": 16.5,
+    "y_km": 1.5,
+    "region": "red_valley",
+    "biome": "riparian"
+  },
+  {
+    "id": "K001017",
+    "row": 1,
+    "col": 17,
+    "x_km": 17.5,
+    "y_km": 1.5,
+    "region": "red_valley",
+    "biome": "riparian"
+  },
+  {
+    "id": "K001018",
+    "row": 1,
+    "col": 18,
+    "x_km": 18.5,
+    "y_km": 1.5,
+    "region": "red_valley",
+    "biome": "riparian"
+  },
+  {
+    "id": "K001019",
+    "row": 1,
+    "col": 19,
+    "x_km": 19.5,
+    "y_km": 1.5,
+    "region": "red_valley",
+    "biome": "riparian"
+  },
+  {
+    "id": "K001020",
+    "row": 1,
+    "col": 20,
+    "x_km": 20.5,
+    "y_km": 1.5,
+    "region": "red_valley",
+    "biome": "riparian"
+  },
+  {
+    "id": "K001021",
+    "row": 1,
+    "col": 21,
+    "x_km": 21.5,
+    "y_km": 1.5,
+    "region": "red_valley",
+    "biome": "riparian"
+  },
+  {
+    "id": "K001022",
+    "row": 1,
+    "col": 22,
+    "x_km": 22.5,
+    "y_km": 1.5,
+    "region": "red_valley",
+    "biome": "riparian"
+  },
+  {
+    "id": "K001023",
+    "row": 1,
+    "col": 23,
+    "x_km": 23.5,
+    "y_km": 1.5,
+    "region": "red_valley",
+    "biome": "riparian"
+  },
+  {
+    "id": "K001024",
+    "row": 1,
+    "col": 24,
+    "x_km": 24.5,
+    "y_km": 1.5,
+    "region": "red_valley",
+    "biome": "riparian"
+  },
+  {
+    "id": "K001025",
+    "row": 1,
+    "col": 25,
+    "x_km": 25.5,
+    "y_km": 1.5,
+    "region": "eastport",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K001026",
+    "row": 1,
+    "col": 26,
+    "x_km": 26.5,
+    "y_km": 1.5,
+    "region": "eastport",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K001027",
+    "row": 1,
+    "col": 27,
+    "x_km": 27.5,
+    "y_km": 1.5,
+    "region": "eastport",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K001028",
+    "row": 1,
+    "col": 28,
+    "x_km": 28.5,
+    "y_km": 1.5,
+    "region": "eastport",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K001029",
+    "row": 1,
+    "col": 29,
+    "x_km": 29.5,
+    "y_km": 1.5,
+    "region": "eastport",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K002000",
+    "row": 2,
+    "col": 0,
+    "x_km": 0.5,
+    "y_km": 2.5,
+    "region": "mavuno",
+    "biome": "riparian"
+  },
+  {
+    "id": "K002001",
+    "row": 2,
+    "col": 1,
+    "x_km": 1.5,
+    "y_km": 2.5,
+    "region": "mavuno",
+    "biome": "riparian"
+  },
+  {
+    "id": "K002002",
+    "row": 2,
+    "col": 2,
+    "x_km": 2.5,
+    "y_km": 2.5,
+    "region": "mavuno",
+    "biome": "riparian"
+  },
+  {
+    "id": "K002003",
+    "row": 2,
+    "col": 3,
+    "x_km": 3.5,
+    "y_km": 2.5,
+    "region": "mavuno",
+    "biome": "riparian"
+  },
+  {
+    "id": "K002004",
+    "row": 2,
+    "col": 4,
+    "x_km": 4.5,
+    "y_km": 2.5,
+    "region": "mavuno",
+    "biome": "riparian"
+  },
+  {
+    "id": "K002005",
+    "row": 2,
+    "col": 5,
+    "x_km": 5.5,
+    "y_km": 2.5,
+    "region": "mavuno",
+    "biome": "riparian"
+  },
+  {
+    "id": "K002006",
+    "row": 2,
+    "col": 6,
+    "x_km": 6.5,
+    "y_km": 2.5,
+    "region": "mavuno",
+    "biome": "riparian"
+  },
+  {
+    "id": "K002007",
+    "row": 2,
+    "col": 7,
+    "x_km": 7.5,
+    "y_km": 2.5,
+    "region": "mavuno",
+    "biome": "riparian"
+  },
+  {
+    "id": "K002008",
+    "row": 2,
+    "col": 8,
+    "x_km": 8.5,
+    "y_km": 2.5,
+    "region": "mavuno",
+    "biome": "riparian"
+  },
+  {
+    "id": "K002009",
+    "row": 2,
+    "col": 9,
+    "x_km": 9.5,
+    "y_km": 2.5,
+    "region": "mavuno",
+    "biome": "riparian"
+  },
+  {
+    "id": "K002010",
+    "row": 2,
+    "col": 10,
+    "x_km": 10.5,
+    "y_km": 2.5,
+    "region": "mavuno",
+    "biome": "riparian"
+  },
+  {
+    "id": "K002011",
+    "row": 2,
+    "col": 11,
+    "x_km": 11.5,
+    "y_km": 2.5,
+    "region": "mavuno",
+    "biome": "riparian"
+  },
+  {
+    "id": "K002012",
+    "row": 2,
+    "col": 12,
+    "x_km": 12.5,
+    "y_km": 2.5,
+    "region": "mavuno",
+    "biome": "riparian"
+  },
+  {
+    "id": "K002013",
+    "row": 2,
+    "col": 13,
+    "x_km": 13.5,
+    "y_km": 2.5,
+    "region": "mavuno",
+    "biome": "riparian"
+  },
+  {
+    "id": "K002014",
+    "row": 2,
+    "col": 14,
+    "x_km": 14.5,
+    "y_km": 2.5,
+    "region": "red_valley",
+    "biome": "riparian"
+  },
+  {
+    "id": "K002015",
+    "row": 2,
+    "col": 15,
+    "x_km": 15.5,
+    "y_km": 2.5,
+    "region": "red_valley",
+    "biome": "riparian"
+  },
+  {
+    "id": "K002016",
+    "row": 2,
+    "col": 16,
+    "x_km": 16.5,
+    "y_km": 2.5,
+    "region": "red_valley",
+    "biome": "riparian"
+  },
+  {
+    "id": "K002017",
+    "row": 2,
+    "col": 17,
+    "x_km": 17.5,
+    "y_km": 2.5,
+    "region": "red_valley",
+    "biome": "riparian"
+  },
+  {
+    "id": "K002018",
+    "row": 2,
+    "col": 18,
+    "x_km": 18.5,
+    "y_km": 2.5,
+    "region": "red_valley",
+    "biome": "riparian"
+  },
+  {
+    "id": "K002019",
+    "row": 2,
+    "col": 19,
+    "x_km": 19.5,
+    "y_km": 2.5,
+    "region": "red_valley",
+    "biome": "riparian"
+  },
+  {
+    "id": "K002020",
+    "row": 2,
+    "col": 20,
+    "x_km": 20.5,
+    "y_km": 2.5,
+    "region": "red_valley",
+    "biome": "riparian"
+  },
+  {
+    "id": "K002021",
+    "row": 2,
+    "col": 21,
+    "x_km": 21.5,
+    "y_km": 2.5,
+    "region": "red_valley",
+    "biome": "riparian"
+  },
+  {
+    "id": "K002022",
+    "row": 2,
+    "col": 22,
+    "x_km": 22.5,
+    "y_km": 2.5,
+    "region": "red_valley",
+    "biome": "riparian"
+  },
+  {
+    "id": "K002023",
+    "row": 2,
+    "col": 23,
+    "x_km": 23.5,
+    "y_km": 2.5,
+    "region": "red_valley",
+    "biome": "riparian"
+  },
+  {
+    "id": "K002024",
+    "row": 2,
+    "col": 24,
+    "x_km": 24.5,
+    "y_km": 2.5,
+    "region": "red_valley",
+    "biome": "riparian"
+  },
+  {
+    "id": "K002025",
+    "row": 2,
+    "col": 25,
+    "x_km": 25.5,
+    "y_km": 2.5,
+    "region": "eastport",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K002026",
+    "row": 2,
+    "col": 26,
+    "x_km": 26.5,
+    "y_km": 2.5,
+    "region": "eastport",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K002027",
+    "row": 2,
+    "col": 27,
+    "x_km": 27.5,
+    "y_km": 2.5,
+    "region": "eastport",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K002028",
+    "row": 2,
+    "col": 28,
+    "x_km": 28.5,
+    "y_km": 2.5,
+    "region": "eastport",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K002029",
+    "row": 2,
+    "col": 29,
+    "x_km": 29.5,
+    "y_km": 2.5,
+    "region": "eastport",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K003000",
+    "row": 3,
+    "col": 0,
+    "x_km": 0.5,
+    "y_km": 3.5,
+    "region": "mavuno",
+    "biome": "riparian"
+  },
+  {
+    "id": "K003001",
+    "row": 3,
+    "col": 1,
+    "x_km": 1.5,
+    "y_km": 3.5,
+    "region": "mavuno",
+    "biome": "riparian"
+  },
+  {
+    "id": "K003002",
+    "row": 3,
+    "col": 2,
+    "x_km": 2.5,
+    "y_km": 3.5,
+    "region": "mavuno",
+    "biome": "riparian"
+  },
+  {
+    "id": "K003003",
+    "row": 3,
+    "col": 3,
+    "x_km": 3.5,
+    "y_km": 3.5,
+    "region": "mavuno",
+    "biome": "riparian"
+  },
+  {
+    "id": "K003004",
+    "row": 3,
+    "col": 4,
+    "x_km": 4.5,
+    "y_km": 3.5,
+    "region": "mavuno",
+    "biome": "riparian"
+  },
+  {
+    "id": "K003005",
+    "row": 3,
+    "col": 5,
+    "x_km": 5.5,
+    "y_km": 3.5,
+    "region": "mavuno",
+    "biome": "riparian"
+  },
+  {
+    "id": "K003006",
+    "row": 3,
+    "col": 6,
+    "x_km": 6.5,
+    "y_km": 3.5,
+    "region": "mavuno",
+    "biome": "riparian"
+  },
+  {
+    "id": "K003007",
+    "row": 3,
+    "col": 7,
+    "x_km": 7.5,
+    "y_km": 3.5,
+    "region": "mavuno",
+    "biome": "riparian"
+  },
+  {
+    "id": "K003008",
+    "row": 3,
+    "col": 8,
+    "x_km": 8.5,
+    "y_km": 3.5,
+    "region": "mavuno",
+    "biome": "riparian"
+  },
+  {
+    "id": "K003009",
+    "row": 3,
+    "col": 9,
+    "x_km": 9.5,
+    "y_km": 3.5,
+    "region": "mavuno",
+    "biome": "riparian"
+  },
+  {
+    "id": "K003010",
+    "row": 3,
+    "col": 10,
+    "x_km": 10.5,
+    "y_km": 3.5,
+    "region": "mavuno",
+    "biome": "riparian"
+  },
+  {
+    "id": "K003011",
+    "row": 3,
+    "col": 11,
+    "x_km": 11.5,
+    "y_km": 3.5,
+    "region": "mavuno",
+    "biome": "riparian"
+  },
+  {
+    "id": "K003012",
+    "row": 3,
+    "col": 12,
+    "x_km": 12.5,
+    "y_km": 3.5,
+    "region": "mavuno",
+    "biome": "riparian"
+  },
+  {
+    "id": "K003013",
+    "row": 3,
+    "col": 13,
+    "x_km": 13.5,
+    "y_km": 3.5,
+    "region": "red_valley",
+    "biome": "riparian"
+  },
+  {
+    "id": "K003014",
+    "row": 3,
+    "col": 14,
+    "x_km": 14.5,
+    "y_km": 3.5,
+    "region": "red_valley",
+    "biome": "riparian"
+  },
+  {
+    "id": "K003015",
+    "row": 3,
+    "col": 15,
+    "x_km": 15.5,
+    "y_km": 3.5,
+    "region": "red_valley",
+    "biome": "riparian"
+  },
+  {
+    "id": "K003016",
+    "row": 3,
+    "col": 16,
+    "x_km": 16.5,
+    "y_km": 3.5,
+    "region": "red_valley",
+    "biome": "riparian"
+  },
+  {
+    "id": "K003017",
+    "row": 3,
+    "col": 17,
+    "x_km": 17.5,
+    "y_km": 3.5,
+    "region": "red_valley",
+    "biome": "riparian"
+  },
+  {
+    "id": "K003018",
+    "row": 3,
+    "col": 18,
+    "x_km": 18.5,
+    "y_km": 3.5,
+    "region": "red_valley",
+    "biome": "riparian"
+  },
+  {
+    "id": "K003019",
+    "row": 3,
+    "col": 19,
+    "x_km": 19.5,
+    "y_km": 3.5,
+    "region": "red_valley",
+    "biome": "riparian"
+  },
+  {
+    "id": "K003020",
+    "row": 3,
+    "col": 20,
+    "x_km": 20.5,
+    "y_km": 3.5,
+    "region": "red_valley",
+    "biome": "riparian"
+  },
+  {
+    "id": "K003021",
+    "row": 3,
+    "col": 21,
+    "x_km": 21.5,
+    "y_km": 3.5,
+    "region": "red_valley",
+    "biome": "riparian"
+  },
+  {
+    "id": "K003022",
+    "row": 3,
+    "col": 22,
+    "x_km": 22.5,
+    "y_km": 3.5,
+    "region": "red_valley",
+    "biome": "riparian"
+  },
+  {
+    "id": "K003023",
+    "row": 3,
+    "col": 23,
+    "x_km": 23.5,
+    "y_km": 3.5,
+    "region": "red_valley",
+    "biome": "riparian"
+  },
+  {
+    "id": "K003024",
+    "row": 3,
+    "col": 24,
+    "x_km": 24.5,
+    "y_km": 3.5,
+    "region": "red_valley",
+    "biome": "riparian"
+  },
+  {
+    "id": "K003025",
+    "row": 3,
+    "col": 25,
+    "x_km": 25.5,
+    "y_km": 3.5,
+    "region": "eastport",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K003026",
+    "row": 3,
+    "col": 26,
+    "x_km": 26.5,
+    "y_km": 3.5,
+    "region": "eastport",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K003027",
+    "row": 3,
+    "col": 27,
+    "x_km": 27.5,
+    "y_km": 3.5,
+    "region": "eastport",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K003028",
+    "row": 3,
+    "col": 28,
+    "x_km": 28.5,
+    "y_km": 3.5,
+    "region": "eastport",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K003029",
+    "row": 3,
+    "col": 29,
+    "x_km": 29.5,
+    "y_km": 3.5,
+    "region": "eastport",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K004000",
+    "row": 4,
+    "col": 0,
+    "x_km": 0.5,
+    "y_km": 4.5,
+    "region": "mavuno",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K004001",
+    "row": 4,
+    "col": 1,
+    "x_km": 1.5,
+    "y_km": 4.5,
+    "region": "mavuno",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K004002",
+    "row": 4,
+    "col": 2,
+    "x_km": 2.5,
+    "y_km": 4.5,
+    "region": "mavuno",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K004003",
+    "row": 4,
+    "col": 3,
+    "x_km": 3.5,
+    "y_km": 4.5,
+    "region": "mavuno",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K004004",
+    "row": 4,
+    "col": 4,
+    "x_km": 4.5,
+    "y_km": 4.5,
+    "region": "mavuno",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K004005",
+    "row": 4,
+    "col": 5,
+    "x_km": 5.5,
+    "y_km": 4.5,
+    "region": "mavuno",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K004006",
+    "row": 4,
+    "col": 6,
+    "x_km": 6.5,
+    "y_km": 4.5,
+    "region": "mavuno",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K004007",
+    "row": 4,
+    "col": 7,
+    "x_km": 7.5,
+    "y_km": 4.5,
+    "region": "mavuno",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K004008",
+    "row": 4,
+    "col": 8,
+    "x_km": 8.5,
+    "y_km": 4.5,
+    "region": "mavuno",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K004009",
+    "row": 4,
+    "col": 9,
+    "x_km": 9.5,
+    "y_km": 4.5,
+    "region": "mavuno",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K004010",
+    "row": 4,
+    "col": 10,
+    "x_km": 10.5,
+    "y_km": 4.5,
+    "region": "mavuno",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K004011",
+    "row": 4,
+    "col": 11,
+    "x_km": 11.5,
+    "y_km": 4.5,
+    "region": "mavuno",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K004012",
+    "row": 4,
+    "col": 12,
+    "x_km": 12.5,
+    "y_km": 4.5,
+    "region": "mavuno",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K004013",
+    "row": 4,
+    "col": 13,
+    "x_km": 13.5,
+    "y_km": 4.5,
+    "region": "red_valley",
+    "biome": "riparian"
+  },
+  {
+    "id": "K004014",
+    "row": 4,
+    "col": 14,
+    "x_km": 14.5,
+    "y_km": 4.5,
+    "region": "red_valley",
+    "biome": "riparian"
+  },
+  {
+    "id": "K004015",
+    "row": 4,
+    "col": 15,
+    "x_km": 15.5,
+    "y_km": 4.5,
+    "region": "red_valley",
+    "biome": "riparian"
+  },
+  {
+    "id": "K004016",
+    "row": 4,
+    "col": 16,
+    "x_km": 16.5,
+    "y_km": 4.5,
+    "region": "red_valley",
+    "biome": "riparian"
+  },
+  {
+    "id": "K004017",
+    "row": 4,
+    "col": 17,
+    "x_km": 17.5,
+    "y_km": 4.5,
+    "region": "red_valley",
+    "biome": "riparian"
+  },
+  {
+    "id": "K004018",
+    "row": 4,
+    "col": 18,
+    "x_km": 18.5,
+    "y_km": 4.5,
+    "region": "red_valley",
+    "biome": "riparian"
+  },
+  {
+    "id": "K004019",
+    "row": 4,
+    "col": 19,
+    "x_km": 19.5,
+    "y_km": 4.5,
+    "region": "red_valley",
+    "biome": "riparian"
+  },
+  {
+    "id": "K004020",
+    "row": 4,
+    "col": 20,
+    "x_km": 20.5,
+    "y_km": 4.5,
+    "region": "red_valley",
+    "biome": "riparian"
+  },
+  {
+    "id": "K004021",
+    "row": 4,
+    "col": 21,
+    "x_km": 21.5,
+    "y_km": 4.5,
+    "region": "red_valley",
+    "biome": "riparian"
+  },
+  {
+    "id": "K004022",
+    "row": 4,
+    "col": 22,
+    "x_km": 22.5,
+    "y_km": 4.5,
+    "region": "red_valley",
+    "biome": "riparian"
+  },
+  {
+    "id": "K004023",
+    "row": 4,
+    "col": 23,
+    "x_km": 23.5,
+    "y_km": 4.5,
+    "region": "red_valley",
+    "biome": "riparian"
+  },
+  {
+    "id": "K004024",
+    "row": 4,
+    "col": 24,
+    "x_km": 24.5,
+    "y_km": 4.5,
+    "region": "red_valley",
+    "biome": "riparian"
+  },
+  {
+    "id": "K004025",
+    "row": 4,
+    "col": 25,
+    "x_km": 25.5,
+    "y_km": 4.5,
+    "region": "eastport",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K004026",
+    "row": 4,
+    "col": 26,
+    "x_km": 26.5,
+    "y_km": 4.5,
+    "region": "eastport",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K004027",
+    "row": 4,
+    "col": 27,
+    "x_km": 27.5,
+    "y_km": 4.5,
+    "region": "eastport",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K004028",
+    "row": 4,
+    "col": 28,
+    "x_km": 28.5,
+    "y_km": 4.5,
+    "region": "eastport",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K004029",
+    "row": 4,
+    "col": 29,
+    "x_km": 29.5,
+    "y_km": 4.5,
+    "region": "eastport",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K005000",
+    "row": 5,
+    "col": 0,
+    "x_km": 0.5,
+    "y_km": 5.5,
+    "region": "mavuno",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K005001",
+    "row": 5,
+    "col": 1,
+    "x_km": 1.5,
+    "y_km": 5.5,
+    "region": "mavuno",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K005002",
+    "row": 5,
+    "col": 2,
+    "x_km": 2.5,
+    "y_km": 5.5,
+    "region": "mavuno",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K005003",
+    "row": 5,
+    "col": 3,
+    "x_km": 3.5,
+    "y_km": 5.5,
+    "region": "mavuno",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K005004",
+    "row": 5,
+    "col": 4,
+    "x_km": 4.5,
+    "y_km": 5.5,
+    "region": "mavuno",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K005005",
+    "row": 5,
+    "col": 5,
+    "x_km": 5.5,
+    "y_km": 5.5,
+    "region": "mavuno",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K005006",
+    "row": 5,
+    "col": 6,
+    "x_km": 6.5,
+    "y_km": 5.5,
+    "region": "mavuno",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K005007",
+    "row": 5,
+    "col": 7,
+    "x_km": 7.5,
+    "y_km": 5.5,
+    "region": "mavuno",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K005008",
+    "row": 5,
+    "col": 8,
+    "x_km": 8.5,
+    "y_km": 5.5,
+    "region": "mavuno",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K005009",
+    "row": 5,
+    "col": 9,
+    "x_km": 9.5,
+    "y_km": 5.5,
+    "region": "mavuno",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K005010",
+    "row": 5,
+    "col": 10,
+    "x_km": 10.5,
+    "y_km": 5.5,
+    "region": "mavuno",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K005011",
+    "row": 5,
+    "col": 11,
+    "x_km": 11.5,
+    "y_km": 5.5,
+    "region": "mavuno",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K005012",
+    "row": 5,
+    "col": 12,
+    "x_km": 12.5,
+    "y_km": 5.5,
+    "region": "red_valley",
+    "biome": "riparian"
+  },
+  {
+    "id": "K005013",
+    "row": 5,
+    "col": 13,
+    "x_km": 13.5,
+    "y_km": 5.5,
+    "region": "red_valley",
+    "biome": "riparian"
+  },
+  {
+    "id": "K005014",
+    "row": 5,
+    "col": 14,
+    "x_km": 14.5,
+    "y_km": 5.5,
+    "region": "red_valley",
+    "biome": "riparian"
+  },
+  {
+    "id": "K005015",
+    "row": 5,
+    "col": 15,
+    "x_km": 15.5,
+    "y_km": 5.5,
+    "region": "red_valley",
+    "biome": "riparian"
+  },
+  {
+    "id": "K005016",
+    "row": 5,
+    "col": 16,
+    "x_km": 16.5,
+    "y_km": 5.5,
+    "region": "red_valley",
+    "biome": "riparian"
+  },
+  {
+    "id": "K005017",
+    "row": 5,
+    "col": 17,
+    "x_km": 17.5,
+    "y_km": 5.5,
+    "region": "red_valley",
+    "biome": "riparian"
+  },
+  {
+    "id": "K005018",
+    "row": 5,
+    "col": 18,
+    "x_km": 18.5,
+    "y_km": 5.5,
+    "region": "red_valley",
+    "biome": "riparian"
+  },
+  {
+    "id": "K005019",
+    "row": 5,
+    "col": 19,
+    "x_km": 19.5,
+    "y_km": 5.5,
+    "region": "red_valley",
+    "biome": "riparian"
+  },
+  {
+    "id": "K005020",
+    "row": 5,
+    "col": 20,
+    "x_km": 20.5,
+    "y_km": 5.5,
+    "region": "red_valley",
+    "biome": "riparian"
+  },
+  {
+    "id": "K005021",
+    "row": 5,
+    "col": 21,
+    "x_km": 21.5,
+    "y_km": 5.5,
+    "region": "red_valley",
+    "biome": "riparian"
+  },
+  {
+    "id": "K005022",
+    "row": 5,
+    "col": 22,
+    "x_km": 22.5,
+    "y_km": 5.5,
+    "region": "red_valley",
+    "biome": "riparian"
+  },
+  {
+    "id": "K005023",
+    "row": 5,
+    "col": 23,
+    "x_km": 23.5,
+    "y_km": 5.5,
+    "region": "red_valley",
+    "biome": "riparian"
+  },
+  {
+    "id": "K005024",
+    "row": 5,
+    "col": 24,
+    "x_km": 24.5,
+    "y_km": 5.5,
+    "region": "red_valley",
+    "biome": "riparian"
+  },
+  {
+    "id": "K005025",
+    "row": 5,
+    "col": 25,
+    "x_km": 25.5,
+    "y_km": 5.5,
+    "region": "eastport",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K005026",
+    "row": 5,
+    "col": 26,
+    "x_km": 26.5,
+    "y_km": 5.5,
+    "region": "eastport",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K005027",
+    "row": 5,
+    "col": 27,
+    "x_km": 27.5,
+    "y_km": 5.5,
+    "region": "eastport",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K005028",
+    "row": 5,
+    "col": 28,
+    "x_km": 28.5,
+    "y_km": 5.5,
+    "region": "eastport",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K005029",
+    "row": 5,
+    "col": 29,
+    "x_km": 29.5,
+    "y_km": 5.5,
+    "region": "eastport",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K006000",
+    "row": 6,
+    "col": 0,
+    "x_km": 0.5,
+    "y_km": 6.5,
+    "region": "mavuno",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K006001",
+    "row": 6,
+    "col": 1,
+    "x_km": 1.5,
+    "y_km": 6.5,
+    "region": "mavuno",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K006002",
+    "row": 6,
+    "col": 2,
+    "x_km": 2.5,
+    "y_km": 6.5,
+    "region": "mavuno",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K006003",
+    "row": 6,
+    "col": 3,
+    "x_km": 3.5,
+    "y_km": 6.5,
+    "region": "mavuno",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K006004",
+    "row": 6,
+    "col": 4,
+    "x_km": 4.5,
+    "y_km": 6.5,
+    "region": "mavuno",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K006005",
+    "row": 6,
+    "col": 5,
+    "x_km": 5.5,
+    "y_km": 6.5,
+    "region": "mavuno",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K006006",
+    "row": 6,
+    "col": 6,
+    "x_km": 6.5,
+    "y_km": 6.5,
+    "region": "mavuno",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K006007",
+    "row": 6,
+    "col": 7,
+    "x_km": 7.5,
+    "y_km": 6.5,
+    "region": "mavuno",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K006008",
+    "row": 6,
+    "col": 8,
+    "x_km": 8.5,
+    "y_km": 6.5,
+    "region": "mavuno",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K006009",
+    "row": 6,
+    "col": 9,
+    "x_km": 9.5,
+    "y_km": 6.5,
+    "region": "mavuno",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K006010",
+    "row": 6,
+    "col": 10,
+    "x_km": 10.5,
+    "y_km": 6.5,
+    "region": "mavuno",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K006011",
+    "row": 6,
+    "col": 11,
+    "x_km": 11.5,
+    "y_km": 6.5,
+    "region": "mavuno",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K006012",
+    "row": 6,
+    "col": 12,
+    "x_km": 12.5,
+    "y_km": 6.5,
+    "region": "red_valley",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K006013",
+    "row": 6,
+    "col": 13,
+    "x_km": 13.5,
+    "y_km": 6.5,
+    "region": "red_valley",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K006014",
+    "row": 6,
+    "col": 14,
+    "x_km": 14.5,
+    "y_km": 6.5,
+    "region": "red_valley",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K006015",
+    "row": 6,
+    "col": 15,
+    "x_km": 15.5,
+    "y_km": 6.5,
+    "region": "red_valley",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K006016",
+    "row": 6,
+    "col": 16,
+    "x_km": 16.5,
+    "y_km": 6.5,
+    "region": "red_valley",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K006017",
+    "row": 6,
+    "col": 17,
+    "x_km": 17.5,
+    "y_km": 6.5,
+    "region": "red_valley",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K006018",
+    "row": 6,
+    "col": 18,
+    "x_km": 18.5,
+    "y_km": 6.5,
+    "region": "red_valley",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K006019",
+    "row": 6,
+    "col": 19,
+    "x_km": 19.5,
+    "y_km": 6.5,
+    "region": "red_valley",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K006020",
+    "row": 6,
+    "col": 20,
+    "x_km": 20.5,
+    "y_km": 6.5,
+    "region": "red_valley",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K006021",
+    "row": 6,
+    "col": 21,
+    "x_km": 21.5,
+    "y_km": 6.5,
+    "region": "red_valley",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K006022",
+    "row": 6,
+    "col": 22,
+    "x_km": 22.5,
+    "y_km": 6.5,
+    "region": "red_valley",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K006023",
+    "row": 6,
+    "col": 23,
+    "x_km": 23.5,
+    "y_km": 6.5,
+    "region": "red_valley",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K006024",
+    "row": 6,
+    "col": 24,
+    "x_km": 24.5,
+    "y_km": 6.5,
+    "region": "red_valley",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K006025",
+    "row": 6,
+    "col": 25,
+    "x_km": 25.5,
+    "y_km": 6.5,
+    "region": "eastport",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K006026",
+    "row": 6,
+    "col": 26,
+    "x_km": 26.5,
+    "y_km": 6.5,
+    "region": "eastport",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K006027",
+    "row": 6,
+    "col": 27,
+    "x_km": 27.5,
+    "y_km": 6.5,
+    "region": "eastport",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K006028",
+    "row": 6,
+    "col": 28,
+    "x_km": 28.5,
+    "y_km": 6.5,
+    "region": "eastport",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K006029",
+    "row": 6,
+    "col": 29,
+    "x_km": 29.5,
+    "y_km": 6.5,
+    "region": "eastport",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K007000",
+    "row": 7,
+    "col": 0,
+    "x_km": 0.5,
+    "y_km": 7.5,
+    "region": "mavuno",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K007001",
+    "row": 7,
+    "col": 1,
+    "x_km": 1.5,
+    "y_km": 7.5,
+    "region": "mavuno",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K007002",
+    "row": 7,
+    "col": 2,
+    "x_km": 2.5,
+    "y_km": 7.5,
+    "region": "mavuno",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K007003",
+    "row": 7,
+    "col": 3,
+    "x_km": 3.5,
+    "y_km": 7.5,
+    "region": "mavuno",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K007004",
+    "row": 7,
+    "col": 4,
+    "x_km": 4.5,
+    "y_km": 7.5,
+    "region": "mavuno",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K007005",
+    "row": 7,
+    "col": 5,
+    "x_km": 5.5,
+    "y_km": 7.5,
+    "region": "mavuno",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K007006",
+    "row": 7,
+    "col": 6,
+    "x_km": 6.5,
+    "y_km": 7.5,
+    "region": "mavuno",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K007007",
+    "row": 7,
+    "col": 7,
+    "x_km": 7.5,
+    "y_km": 7.5,
+    "region": "mavuno",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K007008",
+    "row": 7,
+    "col": 8,
+    "x_km": 8.5,
+    "y_km": 7.5,
+    "region": "mavuno",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K007009",
+    "row": 7,
+    "col": 9,
+    "x_km": 9.5,
+    "y_km": 7.5,
+    "region": "mavuno",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K007010",
+    "row": 7,
+    "col": 10,
+    "x_km": 10.5,
+    "y_km": 7.5,
+    "region": "mavuno",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K007011",
+    "row": 7,
+    "col": 11,
+    "x_km": 11.5,
+    "y_km": 7.5,
+    "region": "mavuno",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K007012",
+    "row": 7,
+    "col": 12,
+    "x_km": 12.5,
+    "y_km": 7.5,
+    "region": "mavuno",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K007013",
+    "row": 7,
+    "col": 13,
+    "x_km": 13.5,
+    "y_km": 7.5,
+    "region": "red_valley",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K007014",
+    "row": 7,
+    "col": 14,
+    "x_km": 14.5,
+    "y_km": 7.5,
+    "region": "red_valley",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K007015",
+    "row": 7,
+    "col": 15,
+    "x_km": 15.5,
+    "y_km": 7.5,
+    "region": "red_valley",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K007016",
+    "row": 7,
+    "col": 16,
+    "x_km": 16.5,
+    "y_km": 7.5,
+    "region": "red_valley",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K007017",
+    "row": 7,
+    "col": 17,
+    "x_km": 17.5,
+    "y_km": 7.5,
+    "region": "red_valley",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K007018",
+    "row": 7,
+    "col": 18,
+    "x_km": 18.5,
+    "y_km": 7.5,
+    "region": "red_valley",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K007019",
+    "row": 7,
+    "col": 19,
+    "x_km": 19.5,
+    "y_km": 7.5,
+    "region": "red_valley",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K007020",
+    "row": 7,
+    "col": 20,
+    "x_km": 20.5,
+    "y_km": 7.5,
+    "region": "red_valley",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K007021",
+    "row": 7,
+    "col": 21,
+    "x_km": 21.5,
+    "y_km": 7.5,
+    "region": "red_valley",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K007022",
+    "row": 7,
+    "col": 22,
+    "x_km": 22.5,
+    "y_km": 7.5,
+    "region": "red_valley",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K007023",
+    "row": 7,
+    "col": 23,
+    "x_km": 23.5,
+    "y_km": 7.5,
+    "region": "red_valley",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K007024",
+    "row": 7,
+    "col": 24,
+    "x_km": 24.5,
+    "y_km": 7.5,
+    "region": "red_valley",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K007025",
+    "row": 7,
+    "col": 25,
+    "x_km": 25.5,
+    "y_km": 7.5,
+    "region": "eastport",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K007026",
+    "row": 7,
+    "col": 26,
+    "x_km": 26.5,
+    "y_km": 7.5,
+    "region": "eastport",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K007027",
+    "row": 7,
+    "col": 27,
+    "x_km": 27.5,
+    "y_km": 7.5,
+    "region": "eastport",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K007028",
+    "row": 7,
+    "col": 28,
+    "x_km": 28.5,
+    "y_km": 7.5,
+    "region": "eastport",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K007029",
+    "row": 7,
+    "col": 29,
+    "x_km": 29.5,
+    "y_km": 7.5,
+    "region": "eastport",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K008000",
+    "row": 8,
+    "col": 0,
+    "x_km": 0.5,
+    "y_km": 8.5,
+    "region": "mavuno",
+    "biome": "savanna"
+  },
+  {
+    "id": "K008001",
+    "row": 8,
+    "col": 1,
+    "x_km": 1.5,
+    "y_km": 8.5,
+    "region": "mavuno",
+    "biome": "savanna"
+  },
+  {
+    "id": "K008002",
+    "row": 8,
+    "col": 2,
+    "x_km": 2.5,
+    "y_km": 8.5,
+    "region": "mavuno",
+    "biome": "savanna"
+  },
+  {
+    "id": "K008003",
+    "row": 8,
+    "col": 3,
+    "x_km": 3.5,
+    "y_km": 8.5,
+    "region": "mavuno",
+    "biome": "savanna"
+  },
+  {
+    "id": "K008004",
+    "row": 8,
+    "col": 4,
+    "x_km": 4.5,
+    "y_km": 8.5,
+    "region": "mavuno",
+    "biome": "savanna"
+  },
+  {
+    "id": "K008005",
+    "row": 8,
+    "col": 5,
+    "x_km": 5.5,
+    "y_km": 8.5,
+    "region": "mavuno",
+    "biome": "savanna"
+  },
+  {
+    "id": "K008006",
+    "row": 8,
+    "col": 6,
+    "x_km": 6.5,
+    "y_km": 8.5,
+    "region": "mavuno",
+    "biome": "savanna"
+  },
+  {
+    "id": "K008007",
+    "row": 8,
+    "col": 7,
+    "x_km": 7.5,
+    "y_km": 8.5,
+    "region": "mavuno",
+    "biome": "savanna"
+  },
+  {
+    "id": "K008008",
+    "row": 8,
+    "col": 8,
+    "x_km": 8.5,
+    "y_km": 8.5,
+    "region": "mavuno",
+    "biome": "savanna"
+  },
+  {
+    "id": "K008009",
+    "row": 8,
+    "col": 9,
+    "x_km": 9.5,
+    "y_km": 8.5,
+    "region": "mavuno",
+    "biome": "savanna"
+  },
+  {
+    "id": "K008010",
+    "row": 8,
+    "col": 10,
+    "x_km": 10.5,
+    "y_km": 8.5,
+    "region": "mavuno",
+    "biome": "savanna"
+  },
+  {
+    "id": "K008011",
+    "row": 8,
+    "col": 11,
+    "x_km": 11.5,
+    "y_km": 8.5,
+    "region": "mavuno",
+    "biome": "savanna"
+  },
+  {
+    "id": "K008012",
+    "row": 8,
+    "col": 12,
+    "x_km": 12.5,
+    "y_km": 8.5,
+    "region": "mavuno",
+    "biome": "savanna"
+  },
+  {
+    "id": "K008013",
+    "row": 8,
+    "col": 13,
+    "x_km": 13.5,
+    "y_km": 8.5,
+    "region": "mavuno",
+    "biome": "savanna"
+  },
+  {
+    "id": "K008014",
+    "row": 8,
+    "col": 14,
+    "x_km": 14.5,
+    "y_km": 8.5,
+    "region": "red_valley",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K008015",
+    "row": 8,
+    "col": 15,
+    "x_km": 15.5,
+    "y_km": 8.5,
+    "region": "red_valley",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K008016",
+    "row": 8,
+    "col": 16,
+    "x_km": 16.5,
+    "y_km": 8.5,
+    "region": "red_valley",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K008017",
+    "row": 8,
+    "col": 17,
+    "x_km": 17.5,
+    "y_km": 8.5,
+    "region": "red_valley",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K008018",
+    "row": 8,
+    "col": 18,
+    "x_km": 18.5,
+    "y_km": 8.5,
+    "region": "red_valley",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K008019",
+    "row": 8,
+    "col": 19,
+    "x_km": 19.5,
+    "y_km": 8.5,
+    "region": "red_valley",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K008020",
+    "row": 8,
+    "col": 20,
+    "x_km": 20.5,
+    "y_km": 8.5,
+    "region": "red_valley",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K008021",
+    "row": 8,
+    "col": 21,
+    "x_km": 21.5,
+    "y_km": 8.5,
+    "region": "red_valley",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K008022",
+    "row": 8,
+    "col": 22,
+    "x_km": 22.5,
+    "y_km": 8.5,
+    "region": "red_valley",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K008023",
+    "row": 8,
+    "col": 23,
+    "x_km": 23.5,
+    "y_km": 8.5,
+    "region": "red_valley",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K008024",
+    "row": 8,
+    "col": 24,
+    "x_km": 24.5,
+    "y_km": 8.5,
+    "region": "red_valley",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K008025",
+    "row": 8,
+    "col": 25,
+    "x_km": 25.5,
+    "y_km": 8.5,
+    "region": "eastport",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K008026",
+    "row": 8,
+    "col": 26,
+    "x_km": 26.5,
+    "y_km": 8.5,
+    "region": "eastport",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K008027",
+    "row": 8,
+    "col": 27,
+    "x_km": 27.5,
+    "y_km": 8.5,
+    "region": "eastport",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K008028",
+    "row": 8,
+    "col": 28,
+    "x_km": 28.5,
+    "y_km": 8.5,
+    "region": "eastport",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K008029",
+    "row": 8,
+    "col": 29,
+    "x_km": 29.5,
+    "y_km": 8.5,
+    "region": "eastport",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K009000",
+    "row": 9,
+    "col": 0,
+    "x_km": 0.5,
+    "y_km": 9.5,
+    "region": "mavuno",
+    "biome": "savanna"
+  },
+  {
+    "id": "K009001",
+    "row": 9,
+    "col": 1,
+    "x_km": 1.5,
+    "y_km": 9.5,
+    "region": "mavuno",
+    "biome": "savanna"
+  },
+  {
+    "id": "K009002",
+    "row": 9,
+    "col": 2,
+    "x_km": 2.5,
+    "y_km": 9.5,
+    "region": "mavuno",
+    "biome": "savanna"
+  },
+  {
+    "id": "K009003",
+    "row": 9,
+    "col": 3,
+    "x_km": 3.5,
+    "y_km": 9.5,
+    "region": "mavuno",
+    "biome": "savanna"
+  },
+  {
+    "id": "K009004",
+    "row": 9,
+    "col": 4,
+    "x_km": 4.5,
+    "y_km": 9.5,
+    "region": "mavuno",
+    "biome": "savanna"
+  },
+  {
+    "id": "K009005",
+    "row": 9,
+    "col": 5,
+    "x_km": 5.5,
+    "y_km": 9.5,
+    "region": "mavuno",
+    "biome": "savanna"
+  },
+  {
+    "id": "K009006",
+    "row": 9,
+    "col": 6,
+    "x_km": 6.5,
+    "y_km": 9.5,
+    "region": "mavuno",
+    "biome": "savanna"
+  },
+  {
+    "id": "K009007",
+    "row": 9,
+    "col": 7,
+    "x_km": 7.5,
+    "y_km": 9.5,
+    "region": "mavuno",
+    "biome": "savanna"
+  },
+  {
+    "id": "K009008",
+    "row": 9,
+    "col": 8,
+    "x_km": 8.5,
+    "y_km": 9.5,
+    "region": "mavuno",
+    "biome": "savanna"
+  },
+  {
+    "id": "K009009",
+    "row": 9,
+    "col": 9,
+    "x_km": 9.5,
+    "y_km": 9.5,
+    "region": "mavuno",
+    "biome": "savanna"
+  },
+  {
+    "id": "K009010",
+    "row": 9,
+    "col": 10,
+    "x_km": 10.5,
+    "y_km": 9.5,
+    "region": "mavuno",
+    "biome": "savanna"
+  },
+  {
+    "id": "K009011",
+    "row": 9,
+    "col": 11,
+    "x_km": 11.5,
+    "y_km": 9.5,
+    "region": "mavuno",
+    "biome": "savanna"
+  },
+  {
+    "id": "K009012",
+    "row": 9,
+    "col": 12,
+    "x_km": 12.5,
+    "y_km": 9.5,
+    "region": "mavuno",
+    "biome": "savanna"
+  },
+  {
+    "id": "K009013",
+    "row": 9,
+    "col": 13,
+    "x_km": 13.5,
+    "y_km": 9.5,
+    "region": "mavuno",
+    "biome": "savanna"
+  },
+  {
+    "id": "K009014",
+    "row": 9,
+    "col": 14,
+    "x_km": 14.5,
+    "y_km": 9.5,
+    "region": "mavuno",
+    "biome": "savanna"
+  },
+  {
+    "id": "K009015",
+    "row": 9,
+    "col": 15,
+    "x_km": 15.5,
+    "y_km": 9.5,
+    "region": "red_valley",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K009016",
+    "row": 9,
+    "col": 16,
+    "x_km": 16.5,
+    "y_km": 9.5,
+    "region": "red_valley",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K009017",
+    "row": 9,
+    "col": 17,
+    "x_km": 17.5,
+    "y_km": 9.5,
+    "region": "red_valley",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K009018",
+    "row": 9,
+    "col": 18,
+    "x_km": 18.5,
+    "y_km": 9.5,
+    "region": "red_valley",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K009019",
+    "row": 9,
+    "col": 19,
+    "x_km": 19.5,
+    "y_km": 9.5,
+    "region": "red_valley",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K009020",
+    "row": 9,
+    "col": 20,
+    "x_km": 20.5,
+    "y_km": 9.5,
+    "region": "red_valley",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K009021",
+    "row": 9,
+    "col": 21,
+    "x_km": 21.5,
+    "y_km": 9.5,
+    "region": "red_valley",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K009022",
+    "row": 9,
+    "col": 22,
+    "x_km": 22.5,
+    "y_km": 9.5,
+    "region": "red_valley",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K009023",
+    "row": 9,
+    "col": 23,
+    "x_km": 23.5,
+    "y_km": 9.5,
+    "region": "red_valley",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K009024",
+    "row": 9,
+    "col": 24,
+    "x_km": 24.5,
+    "y_km": 9.5,
+    "region": "red_valley",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K009025",
+    "row": 9,
+    "col": 25,
+    "x_km": 25.5,
+    "y_km": 9.5,
+    "region": "eastport",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K009026",
+    "row": 9,
+    "col": 26,
+    "x_km": 26.5,
+    "y_km": 9.5,
+    "region": "eastport",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K009027",
+    "row": 9,
+    "col": 27,
+    "x_km": 27.5,
+    "y_km": 9.5,
+    "region": "eastport",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K009028",
+    "row": 9,
+    "col": 28,
+    "x_km": 28.5,
+    "y_km": 9.5,
+    "region": "eastport",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K009029",
+    "row": 9,
+    "col": 29,
+    "x_km": 29.5,
+    "y_km": 9.5,
+    "region": "eastport",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K010000",
+    "row": 10,
+    "col": 0,
+    "x_km": 0.5,
+    "y_km": 10.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K010001",
+    "row": 10,
+    "col": 1,
+    "x_km": 1.5,
+    "y_km": 10.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K010002",
+    "row": 10,
+    "col": 2,
+    "x_km": 2.5,
+    "y_km": 10.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K010003",
+    "row": 10,
+    "col": 3,
+    "x_km": 3.5,
+    "y_km": 10.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K010004",
+    "row": 10,
+    "col": 4,
+    "x_km": 4.5,
+    "y_km": 10.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K010005",
+    "row": 10,
+    "col": 5,
+    "x_km": 5.5,
+    "y_km": 10.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K010006",
+    "row": 10,
+    "col": 6,
+    "x_km": 6.5,
+    "y_km": 10.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K010007",
+    "row": 10,
+    "col": 7,
+    "x_km": 7.5,
+    "y_km": 10.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K010008",
+    "row": 10,
+    "col": 8,
+    "x_km": 8.5,
+    "y_km": 10.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K010009",
+    "row": 10,
+    "col": 9,
+    "x_km": 9.5,
+    "y_km": 10.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K010010",
+    "row": 10,
+    "col": 10,
+    "x_km": 10.5,
+    "y_km": 10.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K010011",
+    "row": 10,
+    "col": 11,
+    "x_km": 11.5,
+    "y_km": 10.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K010012",
+    "row": 10,
+    "col": 12,
+    "x_km": 12.5,
+    "y_km": 10.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K010013",
+    "row": 10,
+    "col": 13,
+    "x_km": 13.5,
+    "y_km": 10.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K010014",
+    "row": 10,
+    "col": 14,
+    "x_km": 14.5,
+    "y_km": 10.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K010015",
+    "row": 10,
+    "col": 15,
+    "x_km": 15.5,
+    "y_km": 10.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K010016",
+    "row": 10,
+    "col": 16,
+    "x_km": 16.5,
+    "y_km": 10.5,
+    "region": "kalo_city",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K010017",
+    "row": 10,
+    "col": 17,
+    "x_km": 17.5,
+    "y_km": 10.5,
+    "region": "kalo_city",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K010018",
+    "row": 10,
+    "col": 18,
+    "x_km": 18.5,
+    "y_km": 10.5,
+    "region": "kalo_city",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K010019",
+    "row": 10,
+    "col": 19,
+    "x_km": 19.5,
+    "y_km": 10.5,
+    "region": "kalo_city",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K010020",
+    "row": 10,
+    "col": 20,
+    "x_km": 20.5,
+    "y_km": 10.5,
+    "region": "kalo_city",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K010021",
+    "row": 10,
+    "col": 21,
+    "x_km": 21.5,
+    "y_km": 10.5,
+    "region": "kalo_city",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K010022",
+    "row": 10,
+    "col": 22,
+    "x_km": 22.5,
+    "y_km": 10.5,
+    "region": "kalo_city",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K010023",
+    "row": 10,
+    "col": 23,
+    "x_km": 23.5,
+    "y_km": 10.5,
+    "region": "kalo_city",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K010024",
+    "row": 10,
+    "col": 24,
+    "x_km": 24.5,
+    "y_km": 10.5,
+    "region": "kalo_city",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K010025",
+    "row": 10,
+    "col": 25,
+    "x_km": 25.5,
+    "y_km": 10.5,
+    "region": "eastport",
+    "biome": "coastal"
+  },
+  {
+    "id": "K010026",
+    "row": 10,
+    "col": 26,
+    "x_km": 26.5,
+    "y_km": 10.5,
+    "region": "eastport",
+    "biome": "coastal"
+  },
+  {
+    "id": "K010027",
+    "row": 10,
+    "col": 27,
+    "x_km": 27.5,
+    "y_km": 10.5,
+    "region": "eastport",
+    "biome": "coastal"
+  },
+  {
+    "id": "K010028",
+    "row": 10,
+    "col": 28,
+    "x_km": 28.5,
+    "y_km": 10.5,
+    "region": "eastport",
+    "biome": "coastal"
+  },
+  {
+    "id": "K010029",
+    "row": 10,
+    "col": 29,
+    "x_km": 29.5,
+    "y_km": 10.5,
+    "region": "eastport",
+    "biome": "coastal"
+  },
+  {
+    "id": "K011000",
+    "row": 11,
+    "col": 0,
+    "x_km": 0.5,
+    "y_km": 11.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K011001",
+    "row": 11,
+    "col": 1,
+    "x_km": 1.5,
+    "y_km": 11.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K011002",
+    "row": 11,
+    "col": 2,
+    "x_km": 2.5,
+    "y_km": 11.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K011003",
+    "row": 11,
+    "col": 3,
+    "x_km": 3.5,
+    "y_km": 11.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K011004",
+    "row": 11,
+    "col": 4,
+    "x_km": 4.5,
+    "y_km": 11.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K011005",
+    "row": 11,
+    "col": 5,
+    "x_km": 5.5,
+    "y_km": 11.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K011006",
+    "row": 11,
+    "col": 6,
+    "x_km": 6.5,
+    "y_km": 11.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K011007",
+    "row": 11,
+    "col": 7,
+    "x_km": 7.5,
+    "y_km": 11.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K011008",
+    "row": 11,
+    "col": 8,
+    "x_km": 8.5,
+    "y_km": 11.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K011009",
+    "row": 11,
+    "col": 9,
+    "x_km": 9.5,
+    "y_km": 11.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K011010",
+    "row": 11,
+    "col": 10,
+    "x_km": 10.5,
+    "y_km": 11.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K011011",
+    "row": 11,
+    "col": 11,
+    "x_km": 11.5,
+    "y_km": 11.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K011012",
+    "row": 11,
+    "col": 12,
+    "x_km": 12.5,
+    "y_km": 11.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K011013",
+    "row": 11,
+    "col": 13,
+    "x_km": 13.5,
+    "y_km": 11.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K011014",
+    "row": 11,
+    "col": 14,
+    "x_km": 14.5,
+    "y_km": 11.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K011015",
+    "row": 11,
+    "col": 15,
+    "x_km": 15.5,
+    "y_km": 11.5,
+    "region": "kalo_city",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K011016",
+    "row": 11,
+    "col": 16,
+    "x_km": 16.5,
+    "y_km": 11.5,
+    "region": "kalo_city",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K011017",
+    "row": 11,
+    "col": 17,
+    "x_km": 17.5,
+    "y_km": 11.5,
+    "region": "kalo_city",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K011018",
+    "row": 11,
+    "col": 18,
+    "x_km": 18.5,
+    "y_km": 11.5,
+    "region": "kalo_city",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K011019",
+    "row": 11,
+    "col": 19,
+    "x_km": 19.5,
+    "y_km": 11.5,
+    "region": "kalo_city",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K011020",
+    "row": 11,
+    "col": 20,
+    "x_km": 20.5,
+    "y_km": 11.5,
+    "region": "kalo_city",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K011021",
+    "row": 11,
+    "col": 21,
+    "x_km": 21.5,
+    "y_km": 11.5,
+    "region": "kalo_city",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K011022",
+    "row": 11,
+    "col": 22,
+    "x_km": 22.5,
+    "y_km": 11.5,
+    "region": "kalo_city",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K011023",
+    "row": 11,
+    "col": 23,
+    "x_km": 23.5,
+    "y_km": 11.5,
+    "region": "kalo_city",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K011024",
+    "row": 11,
+    "col": 24,
+    "x_km": 24.5,
+    "y_km": 11.5,
+    "region": "kalo_city",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K011025",
+    "row": 11,
+    "col": 25,
+    "x_km": 25.5,
+    "y_km": 11.5,
+    "region": "eastport",
+    "biome": "coastal"
+  },
+  {
+    "id": "K011026",
+    "row": 11,
+    "col": 26,
+    "x_km": 26.5,
+    "y_km": 11.5,
+    "region": "eastport",
+    "biome": "coastal"
+  },
+  {
+    "id": "K011027",
+    "row": 11,
+    "col": 27,
+    "x_km": 27.5,
+    "y_km": 11.5,
+    "region": "eastport",
+    "biome": "coastal"
+  },
+  {
+    "id": "K011028",
+    "row": 11,
+    "col": 28,
+    "x_km": 28.5,
+    "y_km": 11.5,
+    "region": "eastport",
+    "biome": "coastal"
+  },
+  {
+    "id": "K011029",
+    "row": 11,
+    "col": 29,
+    "x_km": 29.5,
+    "y_km": 11.5,
+    "region": "eastport",
+    "biome": "coastal"
+  },
+  {
+    "id": "K012000",
+    "row": 12,
+    "col": 0,
+    "x_km": 0.5,
+    "y_km": 12.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K012001",
+    "row": 12,
+    "col": 1,
+    "x_km": 1.5,
+    "y_km": 12.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K012002",
+    "row": 12,
+    "col": 2,
+    "x_km": 2.5,
+    "y_km": 12.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K012003",
+    "row": 12,
+    "col": 3,
+    "x_km": 3.5,
+    "y_km": 12.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K012004",
+    "row": 12,
+    "col": 4,
+    "x_km": 4.5,
+    "y_km": 12.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K012005",
+    "row": 12,
+    "col": 5,
+    "x_km": 5.5,
+    "y_km": 12.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K012006",
+    "row": 12,
+    "col": 6,
+    "x_km": 6.5,
+    "y_km": 12.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K012007",
+    "row": 12,
+    "col": 7,
+    "x_km": 7.5,
+    "y_km": 12.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K012008",
+    "row": 12,
+    "col": 8,
+    "x_km": 8.5,
+    "y_km": 12.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K012009",
+    "row": 12,
+    "col": 9,
+    "x_km": 9.5,
+    "y_km": 12.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K012010",
+    "row": 12,
+    "col": 10,
+    "x_km": 10.5,
+    "y_km": 12.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K012011",
+    "row": 12,
+    "col": 11,
+    "x_km": 11.5,
+    "y_km": 12.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K012012",
+    "row": 12,
+    "col": 12,
+    "x_km": 12.5,
+    "y_km": 12.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K012013",
+    "row": 12,
+    "col": 13,
+    "x_km": 13.5,
+    "y_km": 12.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K012014",
+    "row": 12,
+    "col": 14,
+    "x_km": 14.5,
+    "y_km": 12.5,
+    "region": "kalo_city",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K012015",
+    "row": 12,
+    "col": 15,
+    "x_km": 15.5,
+    "y_km": 12.5,
+    "region": "kalo_city",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K012016",
+    "row": 12,
+    "col": 16,
+    "x_km": 16.5,
+    "y_km": 12.5,
+    "region": "kalo_city",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K012017",
+    "row": 12,
+    "col": 17,
+    "x_km": 17.5,
+    "y_km": 12.5,
+    "region": "kalo_city",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K012018",
+    "row": 12,
+    "col": 18,
+    "x_km": 18.5,
+    "y_km": 12.5,
+    "region": "kalo_city",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K012019",
+    "row": 12,
+    "col": 19,
+    "x_km": 19.5,
+    "y_km": 12.5,
+    "region": "kalo_city",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K012020",
+    "row": 12,
+    "col": 20,
+    "x_km": 20.5,
+    "y_km": 12.5,
+    "region": "kalo_city",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K012021",
+    "row": 12,
+    "col": 21,
+    "x_km": 21.5,
+    "y_km": 12.5,
+    "region": "kalo_city",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K012022",
+    "row": 12,
+    "col": 22,
+    "x_km": 22.5,
+    "y_km": 12.5,
+    "region": "kalo_city",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K012023",
+    "row": 12,
+    "col": 23,
+    "x_km": 23.5,
+    "y_km": 12.5,
+    "region": "kalo_city",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K012024",
+    "row": 12,
+    "col": 24,
+    "x_km": 24.5,
+    "y_km": 12.5,
+    "region": "kalo_city",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K012025",
+    "row": 12,
+    "col": 25,
+    "x_km": 25.5,
+    "y_km": 12.5,
+    "region": "eastport",
+    "biome": "coastal"
+  },
+  {
+    "id": "K012026",
+    "row": 12,
+    "col": 26,
+    "x_km": 26.5,
+    "y_km": 12.5,
+    "region": "eastport",
+    "biome": "coastal"
+  },
+  {
+    "id": "K012027",
+    "row": 12,
+    "col": 27,
+    "x_km": 27.5,
+    "y_km": 12.5,
+    "region": "eastport",
+    "biome": "coastal"
+  },
+  {
+    "id": "K012028",
+    "row": 12,
+    "col": 28,
+    "x_km": 28.5,
+    "y_km": 12.5,
+    "region": "eastport",
+    "biome": "coastal"
+  },
+  {
+    "id": "K012029",
+    "row": 12,
+    "col": 29,
+    "x_km": 29.5,
+    "y_km": 12.5,
+    "region": "eastport",
+    "biome": "coastal"
+  },
+  {
+    "id": "K013000",
+    "row": 13,
+    "col": 0,
+    "x_km": 0.5,
+    "y_km": 13.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K013001",
+    "row": 13,
+    "col": 1,
+    "x_km": 1.5,
+    "y_km": 13.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K013002",
+    "row": 13,
+    "col": 2,
+    "x_km": 2.5,
+    "y_km": 13.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K013003",
+    "row": 13,
+    "col": 3,
+    "x_km": 3.5,
+    "y_km": 13.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K013004",
+    "row": 13,
+    "col": 4,
+    "x_km": 4.5,
+    "y_km": 13.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K013005",
+    "row": 13,
+    "col": 5,
+    "x_km": 5.5,
+    "y_km": 13.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K013006",
+    "row": 13,
+    "col": 6,
+    "x_km": 6.5,
+    "y_km": 13.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K013007",
+    "row": 13,
+    "col": 7,
+    "x_km": 7.5,
+    "y_km": 13.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K013008",
+    "row": 13,
+    "col": 8,
+    "x_km": 8.5,
+    "y_km": 13.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K013009",
+    "row": 13,
+    "col": 9,
+    "x_km": 9.5,
+    "y_km": 13.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K013010",
+    "row": 13,
+    "col": 10,
+    "x_km": 10.5,
+    "y_km": 13.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K013011",
+    "row": 13,
+    "col": 11,
+    "x_km": 11.5,
+    "y_km": 13.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K013012",
+    "row": 13,
+    "col": 12,
+    "x_km": 12.5,
+    "y_km": 13.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K013013",
+    "row": 13,
+    "col": 13,
+    "x_km": 13.5,
+    "y_km": 13.5,
+    "region": "kalo_city",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K013014",
+    "row": 13,
+    "col": 14,
+    "x_km": 14.5,
+    "y_km": 13.5,
+    "region": "kalo_city",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K013015",
+    "row": 13,
+    "col": 15,
+    "x_km": 15.5,
+    "y_km": 13.5,
+    "region": "kalo_city",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K013016",
+    "row": 13,
+    "col": 16,
+    "x_km": 16.5,
+    "y_km": 13.5,
+    "region": "kalo_city",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K013017",
+    "row": 13,
+    "col": 17,
+    "x_km": 17.5,
+    "y_km": 13.5,
+    "region": "kalo_city",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K013018",
+    "row": 13,
+    "col": 18,
+    "x_km": 18.5,
+    "y_km": 13.5,
+    "region": "kalo_city",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K013019",
+    "row": 13,
+    "col": 19,
+    "x_km": 19.5,
+    "y_km": 13.5,
+    "region": "kalo_city",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K013020",
+    "row": 13,
+    "col": 20,
+    "x_km": 20.5,
+    "y_km": 13.5,
+    "region": "kalo_city",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K013021",
+    "row": 13,
+    "col": 21,
+    "x_km": 21.5,
+    "y_km": 13.5,
+    "region": "kalo_city",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K013022",
+    "row": 13,
+    "col": 22,
+    "x_km": 22.5,
+    "y_km": 13.5,
+    "region": "kalo_city",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K013023",
+    "row": 13,
+    "col": 23,
+    "x_km": 23.5,
+    "y_km": 13.5,
+    "region": "kalo_city",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K013024",
+    "row": 13,
+    "col": 24,
+    "x_km": 24.5,
+    "y_km": 13.5,
+    "region": "kalo_city",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K013025",
+    "row": 13,
+    "col": 25,
+    "x_km": 25.5,
+    "y_km": 13.5,
+    "region": "eastport",
+    "biome": "coastal"
+  },
+  {
+    "id": "K013026",
+    "row": 13,
+    "col": 26,
+    "x_km": 26.5,
+    "y_km": 13.5,
+    "region": "eastport",
+    "biome": "coastal"
+  },
+  {
+    "id": "K013027",
+    "row": 13,
+    "col": 27,
+    "x_km": 27.5,
+    "y_km": 13.5,
+    "region": "eastport",
+    "biome": "coastal"
+  },
+  {
+    "id": "K013028",
+    "row": 13,
+    "col": 28,
+    "x_km": 28.5,
+    "y_km": 13.5,
+    "region": "eastport",
+    "biome": "coastal"
+  },
+  {
+    "id": "K013029",
+    "row": 13,
+    "col": 29,
+    "x_km": 29.5,
+    "y_km": 13.5,
+    "region": "eastport",
+    "biome": "coastal"
+  },
+  {
+    "id": "K014000",
+    "row": 14,
+    "col": 0,
+    "x_km": 0.5,
+    "y_km": 14.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K014001",
+    "row": 14,
+    "col": 1,
+    "x_km": 1.5,
+    "y_km": 14.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K014002",
+    "row": 14,
+    "col": 2,
+    "x_km": 2.5,
+    "y_km": 14.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K014003",
+    "row": 14,
+    "col": 3,
+    "x_km": 3.5,
+    "y_km": 14.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K014004",
+    "row": 14,
+    "col": 4,
+    "x_km": 4.5,
+    "y_km": 14.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K014005",
+    "row": 14,
+    "col": 5,
+    "x_km": 5.5,
+    "y_km": 14.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K014006",
+    "row": 14,
+    "col": 6,
+    "x_km": 6.5,
+    "y_km": 14.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K014007",
+    "row": 14,
+    "col": 7,
+    "x_km": 7.5,
+    "y_km": 14.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K014008",
+    "row": 14,
+    "col": 8,
+    "x_km": 8.5,
+    "y_km": 14.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K014009",
+    "row": 14,
+    "col": 9,
+    "x_km": 9.5,
+    "y_km": 14.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K014010",
+    "row": 14,
+    "col": 10,
+    "x_km": 10.5,
+    "y_km": 14.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K014011",
+    "row": 14,
+    "col": 11,
+    "x_km": 11.5,
+    "y_km": 14.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K014012",
+    "row": 14,
+    "col": 12,
+    "x_km": 12.5,
+    "y_km": 14.5,
+    "region": "kalo_city",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K014013",
+    "row": 14,
+    "col": 13,
+    "x_km": 13.5,
+    "y_km": 14.5,
+    "region": "kalo_city",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K014014",
+    "row": 14,
+    "col": 14,
+    "x_km": 14.5,
+    "y_km": 14.5,
+    "region": "kalo_city",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K014015",
+    "row": 14,
+    "col": 15,
+    "x_km": 15.5,
+    "y_km": 14.5,
+    "region": "kalo_city",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K014016",
+    "row": 14,
+    "col": 16,
+    "x_km": 16.5,
+    "y_km": 14.5,
+    "region": "kalo_city",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K014017",
+    "row": 14,
+    "col": 17,
+    "x_km": 17.5,
+    "y_km": 14.5,
+    "region": "kalo_city",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K014018",
+    "row": 14,
+    "col": 18,
+    "x_km": 18.5,
+    "y_km": 14.5,
+    "region": "kalo_city",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K014019",
+    "row": 14,
+    "col": 19,
+    "x_km": 19.5,
+    "y_km": 14.5,
+    "region": "kalo_city",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K014020",
+    "row": 14,
+    "col": 20,
+    "x_km": 20.5,
+    "y_km": 14.5,
+    "region": "kalo_city",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K014021",
+    "row": 14,
+    "col": 21,
+    "x_km": 21.5,
+    "y_km": 14.5,
+    "region": "kalo_city",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K014022",
+    "row": 14,
+    "col": 22,
+    "x_km": 22.5,
+    "y_km": 14.5,
+    "region": "kalo_city",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K014023",
+    "row": 14,
+    "col": 23,
+    "x_km": 23.5,
+    "y_km": 14.5,
+    "region": "kalo_city",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K014024",
+    "row": 14,
+    "col": 24,
+    "x_km": 24.5,
+    "y_km": 14.5,
+    "region": "kalo_city",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K014025",
+    "row": 14,
+    "col": 25,
+    "x_km": 25.5,
+    "y_km": 14.5,
+    "region": "eastport",
+    "biome": "coastal"
+  },
+  {
+    "id": "K014026",
+    "row": 14,
+    "col": 26,
+    "x_km": 26.5,
+    "y_km": 14.5,
+    "region": "eastport",
+    "biome": "coastal"
+  },
+  {
+    "id": "K014027",
+    "row": 14,
+    "col": 27,
+    "x_km": 27.5,
+    "y_km": 14.5,
+    "region": "eastport",
+    "biome": "coastal"
+  },
+  {
+    "id": "K014028",
+    "row": 14,
+    "col": 28,
+    "x_km": 28.5,
+    "y_km": 14.5,
+    "region": "eastport",
+    "biome": "coastal"
+  },
+  {
+    "id": "K014029",
+    "row": 14,
+    "col": 29,
+    "x_km": 29.5,
+    "y_km": 14.5,
+    "region": "eastport",
+    "biome": "coastal"
+  },
+  {
+    "id": "K015000",
+    "row": 15,
+    "col": 0,
+    "x_km": 0.5,
+    "y_km": 15.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K015001",
+    "row": 15,
+    "col": 1,
+    "x_km": 1.5,
+    "y_km": 15.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K015002",
+    "row": 15,
+    "col": 2,
+    "x_km": 2.5,
+    "y_km": 15.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K015003",
+    "row": 15,
+    "col": 3,
+    "x_km": 3.5,
+    "y_km": 15.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K015004",
+    "row": 15,
+    "col": 4,
+    "x_km": 4.5,
+    "y_km": 15.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K015005",
+    "row": 15,
+    "col": 5,
+    "x_km": 5.5,
+    "y_km": 15.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K015006",
+    "row": 15,
+    "col": 6,
+    "x_km": 6.5,
+    "y_km": 15.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K015007",
+    "row": 15,
+    "col": 7,
+    "x_km": 7.5,
+    "y_km": 15.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K015008",
+    "row": 15,
+    "col": 8,
+    "x_km": 8.5,
+    "y_km": 15.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K015009",
+    "row": 15,
+    "col": 9,
+    "x_km": 9.5,
+    "y_km": 15.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K015010",
+    "row": 15,
+    "col": 10,
+    "x_km": 10.5,
+    "y_km": 15.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K015011",
+    "row": 15,
+    "col": 11,
+    "x_km": 11.5,
+    "y_km": 15.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K015012",
+    "row": 15,
+    "col": 12,
+    "x_km": 12.5,
+    "y_km": 15.5,
+    "region": "kalo_city",
+    "biome": "urban"
+  },
+  {
+    "id": "K015013",
+    "row": 15,
+    "col": 13,
+    "x_km": 13.5,
+    "y_km": 15.5,
+    "region": "kalo_city",
+    "biome": "urban"
+  },
+  {
+    "id": "K015014",
+    "row": 15,
+    "col": 14,
+    "x_km": 14.5,
+    "y_km": 15.5,
+    "region": "kalo_city",
+    "biome": "urban"
+  },
+  {
+    "id": "K015015",
+    "row": 15,
+    "col": 15,
+    "x_km": 15.5,
+    "y_km": 15.5,
+    "region": "kalo_city",
+    "biome": "urban"
+  },
+  {
+    "id": "K015016",
+    "row": 15,
+    "col": 16,
+    "x_km": 16.5,
+    "y_km": 15.5,
+    "region": "kalo_city",
+    "biome": "urban"
+  },
+  {
+    "id": "K015017",
+    "row": 15,
+    "col": 17,
+    "x_km": 17.5,
+    "y_km": 15.5,
+    "region": "kalo_city",
+    "biome": "urban"
+  },
+  {
+    "id": "K015018",
+    "row": 15,
+    "col": 18,
+    "x_km": 18.5,
+    "y_km": 15.5,
+    "region": "kalo_city",
+    "biome": "urban"
+  },
+  {
+    "id": "K015019",
+    "row": 15,
+    "col": 19,
+    "x_km": 19.5,
+    "y_km": 15.5,
+    "region": "kalo_city",
+    "biome": "urban"
+  },
+  {
+    "id": "K015020",
+    "row": 15,
+    "col": 20,
+    "x_km": 20.5,
+    "y_km": 15.5,
+    "region": "kalo_city",
+    "biome": "urban"
+  },
+  {
+    "id": "K015021",
+    "row": 15,
+    "col": 21,
+    "x_km": 21.5,
+    "y_km": 15.5,
+    "region": "kalo_city",
+    "biome": "urban"
+  },
+  {
+    "id": "K015022",
+    "row": 15,
+    "col": 22,
+    "x_km": 22.5,
+    "y_km": 15.5,
+    "region": "kalo_city",
+    "biome": "urban"
+  },
+  {
+    "id": "K015023",
+    "row": 15,
+    "col": 23,
+    "x_km": 23.5,
+    "y_km": 15.5,
+    "region": "kalo_city",
+    "biome": "urban"
+  },
+  {
+    "id": "K015024",
+    "row": 15,
+    "col": 24,
+    "x_km": 24.5,
+    "y_km": 15.5,
+    "region": "kalo_city",
+    "biome": "urban"
+  },
+  {
+    "id": "K015025",
+    "row": 15,
+    "col": 25,
+    "x_km": 25.5,
+    "y_km": 15.5,
+    "region": "eastport",
+    "biome": "coastal"
+  },
+  {
+    "id": "K015026",
+    "row": 15,
+    "col": 26,
+    "x_km": 26.5,
+    "y_km": 15.5,
+    "region": "eastport",
+    "biome": "coastal"
+  },
+  {
+    "id": "K015027",
+    "row": 15,
+    "col": 27,
+    "x_km": 27.5,
+    "y_km": 15.5,
+    "region": "eastport",
+    "biome": "coastal"
+  },
+  {
+    "id": "K015028",
+    "row": 15,
+    "col": 28,
+    "x_km": 28.5,
+    "y_km": 15.5,
+    "region": "eastport",
+    "biome": "coastal"
+  },
+  {
+    "id": "K015029",
+    "row": 15,
+    "col": 29,
+    "x_km": 29.5,
+    "y_km": 15.5,
+    "region": "eastport",
+    "biome": "coastal"
+  },
+  {
+    "id": "K016000",
+    "row": 16,
+    "col": 0,
+    "x_km": 0.5,
+    "y_km": 16.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K016001",
+    "row": 16,
+    "col": 1,
+    "x_km": 1.5,
+    "y_km": 16.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K016002",
+    "row": 16,
+    "col": 2,
+    "x_km": 2.5,
+    "y_km": 16.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K016003",
+    "row": 16,
+    "col": 3,
+    "x_km": 3.5,
+    "y_km": 16.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K016004",
+    "row": 16,
+    "col": 4,
+    "x_km": 4.5,
+    "y_km": 16.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K016005",
+    "row": 16,
+    "col": 5,
+    "x_km": 5.5,
+    "y_km": 16.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K016006",
+    "row": 16,
+    "col": 6,
+    "x_km": 6.5,
+    "y_km": 16.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K016007",
+    "row": 16,
+    "col": 7,
+    "x_km": 7.5,
+    "y_km": 16.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K016008",
+    "row": 16,
+    "col": 8,
+    "x_km": 8.5,
+    "y_km": 16.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K016009",
+    "row": 16,
+    "col": 9,
+    "x_km": 9.5,
+    "y_km": 16.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K016010",
+    "row": 16,
+    "col": 10,
+    "x_km": 10.5,
+    "y_km": 16.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K016011",
+    "row": 16,
+    "col": 11,
+    "x_km": 11.5,
+    "y_km": 16.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K016012",
+    "row": 16,
+    "col": 12,
+    "x_km": 12.5,
+    "y_km": 16.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K016013",
+    "row": 16,
+    "col": 13,
+    "x_km": 13.5,
+    "y_km": 16.5,
+    "region": "kalo_city",
+    "biome": "urban"
+  },
+  {
+    "id": "K016014",
+    "row": 16,
+    "col": 14,
+    "x_km": 14.5,
+    "y_km": 16.5,
+    "region": "kalo_city",
+    "biome": "urban"
+  },
+  {
+    "id": "K016015",
+    "row": 16,
+    "col": 15,
+    "x_km": 15.5,
+    "y_km": 16.5,
+    "region": "kalo_city",
+    "biome": "urban"
+  },
+  {
+    "id": "K016016",
+    "row": 16,
+    "col": 16,
+    "x_km": 16.5,
+    "y_km": 16.5,
+    "region": "kalo_city",
+    "biome": "urban"
+  },
+  {
+    "id": "K016017",
+    "row": 16,
+    "col": 17,
+    "x_km": 17.5,
+    "y_km": 16.5,
+    "region": "kalo_city",
+    "biome": "urban"
+  },
+  {
+    "id": "K016018",
+    "row": 16,
+    "col": 18,
+    "x_km": 18.5,
+    "y_km": 16.5,
+    "region": "kalo_city",
+    "biome": "urban"
+  },
+  {
+    "id": "K016019",
+    "row": 16,
+    "col": 19,
+    "x_km": 19.5,
+    "y_km": 16.5,
+    "region": "kalo_city",
+    "biome": "urban"
+  },
+  {
+    "id": "K016020",
+    "row": 16,
+    "col": 20,
+    "x_km": 20.5,
+    "y_km": 16.5,
+    "region": "kalo_city",
+    "biome": "urban"
+  },
+  {
+    "id": "K016021",
+    "row": 16,
+    "col": 21,
+    "x_km": 21.5,
+    "y_km": 16.5,
+    "region": "kalo_city",
+    "biome": "urban"
+  },
+  {
+    "id": "K016022",
+    "row": 16,
+    "col": 22,
+    "x_km": 22.5,
+    "y_km": 16.5,
+    "region": "kalo_city",
+    "biome": "urban"
+  },
+  {
+    "id": "K016023",
+    "row": 16,
+    "col": 23,
+    "x_km": 23.5,
+    "y_km": 16.5,
+    "region": "kalo_city",
+    "biome": "urban"
+  },
+  {
+    "id": "K016024",
+    "row": 16,
+    "col": 24,
+    "x_km": 24.5,
+    "y_km": 16.5,
+    "region": "kalo_city",
+    "biome": "urban"
+  },
+  {
+    "id": "K016025",
+    "row": 16,
+    "col": 25,
+    "x_km": 25.5,
+    "y_km": 16.5,
+    "region": "eastport",
+    "biome": "coastal"
+  },
+  {
+    "id": "K016026",
+    "row": 16,
+    "col": 26,
+    "x_km": 26.5,
+    "y_km": 16.5,
+    "region": "eastport",
+    "biome": "coastal"
+  },
+  {
+    "id": "K016027",
+    "row": 16,
+    "col": 27,
+    "x_km": 27.5,
+    "y_km": 16.5,
+    "region": "eastport",
+    "biome": "coastal"
+  },
+  {
+    "id": "K016028",
+    "row": 16,
+    "col": 28,
+    "x_km": 28.5,
+    "y_km": 16.5,
+    "region": "eastport",
+    "biome": "coastal"
+  },
+  {
+    "id": "K016029",
+    "row": 16,
+    "col": 29,
+    "x_km": 29.5,
+    "y_km": 16.5,
+    "region": "eastport",
+    "biome": "coastal"
+  },
+  {
+    "id": "K017000",
+    "row": 17,
+    "col": 0,
+    "x_km": 0.5,
+    "y_km": 17.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K017001",
+    "row": 17,
+    "col": 1,
+    "x_km": 1.5,
+    "y_km": 17.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K017002",
+    "row": 17,
+    "col": 2,
+    "x_km": 2.5,
+    "y_km": 17.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K017003",
+    "row": 17,
+    "col": 3,
+    "x_km": 3.5,
+    "y_km": 17.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K017004",
+    "row": 17,
+    "col": 4,
+    "x_km": 4.5,
+    "y_km": 17.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K017005",
+    "row": 17,
+    "col": 5,
+    "x_km": 5.5,
+    "y_km": 17.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K017006",
+    "row": 17,
+    "col": 6,
+    "x_km": 6.5,
+    "y_km": 17.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K017007",
+    "row": 17,
+    "col": 7,
+    "x_km": 7.5,
+    "y_km": 17.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K017008",
+    "row": 17,
+    "col": 8,
+    "x_km": 8.5,
+    "y_km": 17.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K017009",
+    "row": 17,
+    "col": 9,
+    "x_km": 9.5,
+    "y_km": 17.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K017010",
+    "row": 17,
+    "col": 10,
+    "x_km": 10.5,
+    "y_km": 17.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K017011",
+    "row": 17,
+    "col": 11,
+    "x_km": 11.5,
+    "y_km": 17.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K017012",
+    "row": 17,
+    "col": 12,
+    "x_km": 12.5,
+    "y_km": 17.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K017013",
+    "row": 17,
+    "col": 13,
+    "x_km": 13.5,
+    "y_km": 17.5,
+    "region": "kalo_city",
+    "biome": "urban"
+  },
+  {
+    "id": "K017014",
+    "row": 17,
+    "col": 14,
+    "x_km": 14.5,
+    "y_km": 17.5,
+    "region": "kalo_city",
+    "biome": "urban"
+  },
+  {
+    "id": "K017015",
+    "row": 17,
+    "col": 15,
+    "x_km": 15.5,
+    "y_km": 17.5,
+    "region": "kalo_city",
+    "biome": "urban"
+  },
+  {
+    "id": "K017016",
+    "row": 17,
+    "col": 16,
+    "x_km": 16.5,
+    "y_km": 17.5,
+    "region": "kalo_city",
+    "biome": "urban"
+  },
+  {
+    "id": "K017017",
+    "row": 17,
+    "col": 17,
+    "x_km": 17.5,
+    "y_km": 17.5,
+    "region": "kalo_city",
+    "biome": "urban"
+  },
+  {
+    "id": "K017018",
+    "row": 17,
+    "col": 18,
+    "x_km": 18.5,
+    "y_km": 17.5,
+    "region": "kalo_city",
+    "biome": "urban"
+  },
+  {
+    "id": "K017019",
+    "row": 17,
+    "col": 19,
+    "x_km": 19.5,
+    "y_km": 17.5,
+    "region": "kalo_city",
+    "biome": "urban"
+  },
+  {
+    "id": "K017020",
+    "row": 17,
+    "col": 20,
+    "x_km": 20.5,
+    "y_km": 17.5,
+    "region": "kalo_city",
+    "biome": "urban"
+  },
+  {
+    "id": "K017021",
+    "row": 17,
+    "col": 21,
+    "x_km": 21.5,
+    "y_km": 17.5,
+    "region": "kalo_city",
+    "biome": "urban"
+  },
+  {
+    "id": "K017022",
+    "row": 17,
+    "col": 22,
+    "x_km": 22.5,
+    "y_km": 17.5,
+    "region": "kalo_city",
+    "biome": "urban"
+  },
+  {
+    "id": "K017023",
+    "row": 17,
+    "col": 23,
+    "x_km": 23.5,
+    "y_km": 17.5,
+    "region": "kalo_city",
+    "biome": "urban"
+  },
+  {
+    "id": "K017024",
+    "row": 17,
+    "col": 24,
+    "x_km": 24.5,
+    "y_km": 17.5,
+    "region": "kalo_city",
+    "biome": "urban"
+  },
+  {
+    "id": "K017025",
+    "row": 17,
+    "col": 25,
+    "x_km": 25.5,
+    "y_km": 17.5,
+    "region": "eastport",
+    "biome": "coastal"
+  },
+  {
+    "id": "K017026",
+    "row": 17,
+    "col": 26,
+    "x_km": 26.5,
+    "y_km": 17.5,
+    "region": "eastport",
+    "biome": "coastal"
+  },
+  {
+    "id": "K017027",
+    "row": 17,
+    "col": 27,
+    "x_km": 27.5,
+    "y_km": 17.5,
+    "region": "eastport",
+    "biome": "coastal"
+  },
+  {
+    "id": "K017028",
+    "row": 17,
+    "col": 28,
+    "x_km": 28.5,
+    "y_km": 17.5,
+    "region": "eastport",
+    "biome": "coastal"
+  },
+  {
+    "id": "K017029",
+    "row": 17,
+    "col": 29,
+    "x_km": 29.5,
+    "y_km": 17.5,
+    "region": "eastport",
+    "biome": "coastal"
+  },
+  {
+    "id": "K018000",
+    "row": 18,
+    "col": 0,
+    "x_km": 0.5,
+    "y_km": 18.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K018001",
+    "row": 18,
+    "col": 1,
+    "x_km": 1.5,
+    "y_km": 18.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K018002",
+    "row": 18,
+    "col": 2,
+    "x_km": 2.5,
+    "y_km": 18.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K018003",
+    "row": 18,
+    "col": 3,
+    "x_km": 3.5,
+    "y_km": 18.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K018004",
+    "row": 18,
+    "col": 4,
+    "x_km": 4.5,
+    "y_km": 18.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K018005",
+    "row": 18,
+    "col": 5,
+    "x_km": 5.5,
+    "y_km": 18.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K018006",
+    "row": 18,
+    "col": 6,
+    "x_km": 6.5,
+    "y_km": 18.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K018007",
+    "row": 18,
+    "col": 7,
+    "x_km": 7.5,
+    "y_km": 18.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K018008",
+    "row": 18,
+    "col": 8,
+    "x_km": 8.5,
+    "y_km": 18.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K018009",
+    "row": 18,
+    "col": 9,
+    "x_km": 9.5,
+    "y_km": 18.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K018010",
+    "row": 18,
+    "col": 10,
+    "x_km": 10.5,
+    "y_km": 18.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K018011",
+    "row": 18,
+    "col": 11,
+    "x_km": 11.5,
+    "y_km": 18.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K018012",
+    "row": 18,
+    "col": 12,
+    "x_km": 12.5,
+    "y_km": 18.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K018013",
+    "row": 18,
+    "col": 13,
+    "x_km": 13.5,
+    "y_km": 18.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K018014",
+    "row": 18,
+    "col": 14,
+    "x_km": 14.5,
+    "y_km": 18.5,
+    "region": "kalo_city",
+    "biome": "urban"
+  },
+  {
+    "id": "K018015",
+    "row": 18,
+    "col": 15,
+    "x_km": 15.5,
+    "y_km": 18.5,
+    "region": "kalo_city",
+    "biome": "urban"
+  },
+  {
+    "id": "K018016",
+    "row": 18,
+    "col": 16,
+    "x_km": 16.5,
+    "y_km": 18.5,
+    "region": "kalo_city",
+    "biome": "urban"
+  },
+  {
+    "id": "K018017",
+    "row": 18,
+    "col": 17,
+    "x_km": 17.5,
+    "y_km": 18.5,
+    "region": "kalo_city",
+    "biome": "urban"
+  },
+  {
+    "id": "K018018",
+    "row": 18,
+    "col": 18,
+    "x_km": 18.5,
+    "y_km": 18.5,
+    "region": "kalo_city",
+    "biome": "urban"
+  },
+  {
+    "id": "K018019",
+    "row": 18,
+    "col": 19,
+    "x_km": 19.5,
+    "y_km": 18.5,
+    "region": "kalo_city",
+    "biome": "urban"
+  },
+  {
+    "id": "K018020",
+    "row": 18,
+    "col": 20,
+    "x_km": 20.5,
+    "y_km": 18.5,
+    "region": "kalo_city",
+    "biome": "urban"
+  },
+  {
+    "id": "K018021",
+    "row": 18,
+    "col": 21,
+    "x_km": 21.5,
+    "y_km": 18.5,
+    "region": "kalo_city",
+    "biome": "urban"
+  },
+  {
+    "id": "K018022",
+    "row": 18,
+    "col": 22,
+    "x_km": 22.5,
+    "y_km": 18.5,
+    "region": "iron_ridge",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K018023",
+    "row": 18,
+    "col": 23,
+    "x_km": 23.5,
+    "y_km": 18.5,
+    "region": "iron_ridge",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K018024",
+    "row": 18,
+    "col": 24,
+    "x_km": 24.5,
+    "y_km": 18.5,
+    "region": "iron_ridge",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K018025",
+    "row": 18,
+    "col": 25,
+    "x_km": 25.5,
+    "y_km": 18.5,
+    "region": "iron_ridge",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K018026",
+    "row": 18,
+    "col": 26,
+    "x_km": 26.5,
+    "y_km": 18.5,
+    "region": "eastport",
+    "biome": "coastal"
+  },
+  {
+    "id": "K018027",
+    "row": 18,
+    "col": 27,
+    "x_km": 27.5,
+    "y_km": 18.5,
+    "region": "eastport",
+    "biome": "coastal"
+  },
+  {
+    "id": "K018028",
+    "row": 18,
+    "col": 28,
+    "x_km": 28.5,
+    "y_km": 18.5,
+    "region": "eastport",
+    "biome": "coastal"
+  },
+  {
+    "id": "K018029",
+    "row": 18,
+    "col": 29,
+    "x_km": 29.5,
+    "y_km": 18.5,
+    "region": "eastport",
+    "biome": "coastal"
+  },
+  {
+    "id": "K019000",
+    "row": 19,
+    "col": 0,
+    "x_km": 0.5,
+    "y_km": 19.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K019001",
+    "row": 19,
+    "col": 1,
+    "x_km": 1.5,
+    "y_km": 19.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K019002",
+    "row": 19,
+    "col": 2,
+    "x_km": 2.5,
+    "y_km": 19.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K019003",
+    "row": 19,
+    "col": 3,
+    "x_km": 3.5,
+    "y_km": 19.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K019004",
+    "row": 19,
+    "col": 4,
+    "x_km": 4.5,
+    "y_km": 19.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K019005",
+    "row": 19,
+    "col": 5,
+    "x_km": 5.5,
+    "y_km": 19.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K019006",
+    "row": 19,
+    "col": 6,
+    "x_km": 6.5,
+    "y_km": 19.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K019007",
+    "row": 19,
+    "col": 7,
+    "x_km": 7.5,
+    "y_km": 19.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K019008",
+    "row": 19,
+    "col": 8,
+    "x_km": 8.5,
+    "y_km": 19.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K019009",
+    "row": 19,
+    "col": 9,
+    "x_km": 9.5,
+    "y_km": 19.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K019010",
+    "row": 19,
+    "col": 10,
+    "x_km": 10.5,
+    "y_km": 19.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K019011",
+    "row": 19,
+    "col": 11,
+    "x_km": 11.5,
+    "y_km": 19.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K019012",
+    "row": 19,
+    "col": 12,
+    "x_km": 12.5,
+    "y_km": 19.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K019013",
+    "row": 19,
+    "col": 13,
+    "x_km": 13.5,
+    "y_km": 19.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K019014",
+    "row": 19,
+    "col": 14,
+    "x_km": 14.5,
+    "y_km": 19.5,
+    "region": "ndera_forest",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K019015",
+    "row": 19,
+    "col": 15,
+    "x_km": 15.5,
+    "y_km": 19.5,
+    "region": "kalo_city",
+    "biome": "urban"
+  },
+  {
+    "id": "K019016",
+    "row": 19,
+    "col": 16,
+    "x_km": 16.5,
+    "y_km": 19.5,
+    "region": "kalo_city",
+    "biome": "urban"
+  },
+  {
+    "id": "K019017",
+    "row": 19,
+    "col": 17,
+    "x_km": 17.5,
+    "y_km": 19.5,
+    "region": "iron_ridge",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K019018",
+    "row": 19,
+    "col": 18,
+    "x_km": 18.5,
+    "y_km": 19.5,
+    "region": "iron_ridge",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K019019",
+    "row": 19,
+    "col": 19,
+    "x_km": 19.5,
+    "y_km": 19.5,
+    "region": "iron_ridge",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K019020",
+    "row": 19,
+    "col": 20,
+    "x_km": 20.5,
+    "y_km": 19.5,
+    "region": "iron_ridge",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K019021",
+    "row": 19,
+    "col": 21,
+    "x_km": 21.5,
+    "y_km": 19.5,
+    "region": "iron_ridge",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K019022",
+    "row": 19,
+    "col": 22,
+    "x_km": 22.5,
+    "y_km": 19.5,
+    "region": "iron_ridge",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K019023",
+    "row": 19,
+    "col": 23,
+    "x_km": 23.5,
+    "y_km": 19.5,
+    "region": "iron_ridge",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K019024",
+    "row": 19,
+    "col": 24,
+    "x_km": 24.5,
+    "y_km": 19.5,
+    "region": "iron_ridge",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K019025",
+    "row": 19,
+    "col": 25,
+    "x_km": 25.5,
+    "y_km": 19.5,
+    "region": "iron_ridge",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K019026",
+    "row": 19,
+    "col": 26,
+    "x_km": 26.5,
+    "y_km": 19.5,
+    "region": "iron_ridge",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K019027",
+    "row": 19,
+    "col": 27,
+    "x_km": 27.5,
+    "y_km": 19.5,
+    "region": "iron_ridge",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K019028",
+    "row": 19,
+    "col": 28,
+    "x_km": 28.5,
+    "y_km": 19.5,
+    "region": "iron_ridge",
+    "biome": "montane_forest"
+  },
+  {
+    "id": "K019029",
+    "row": 19,
+    "col": 29,
+    "x_km": 29.5,
+    "y_km": 19.5,
+    "region": "eastport",
+    "biome": "coastal"
+  },
+  {
+    "id": "K020000",
+    "row": 20,
+    "col": 0,
+    "x_km": 0.5,
+    "y_km": 20.5,
+    "region": "kivala_highlands",
+    "biome": "montane"
+  },
+  {
+    "id": "K020001",
+    "row": 20,
+    "col": 1,
+    "x_km": 1.5,
+    "y_km": 20.5,
+    "region": "kivala_highlands",
+    "biome": "montane"
+  },
+  {
+    "id": "K020002",
+    "row": 20,
+    "col": 2,
+    "x_km": 2.5,
+    "y_km": 20.5,
+    "region": "kivala_highlands",
+    "biome": "montane"
+  },
+  {
+    "id": "K020003",
+    "row": 20,
+    "col": 3,
+    "x_km": 3.5,
+    "y_km": 20.5,
+    "region": "kivala_highlands",
+    "biome": "montane"
+  },
+  {
+    "id": "K020004",
+    "row": 20,
+    "col": 4,
+    "x_km": 4.5,
+    "y_km": 20.5,
+    "region": "kivala_highlands",
+    "biome": "montane"
+  },
+  {
+    "id": "K020005",
+    "row": 20,
+    "col": 5,
+    "x_km": 5.5,
+    "y_km": 20.5,
+    "region": "kivala_highlands",
+    "biome": "montane"
+  },
+  {
+    "id": "K020006",
+    "row": 20,
+    "col": 6,
+    "x_km": 6.5,
+    "y_km": 20.5,
+    "region": "kivala_highlands",
+    "biome": "montane"
+  },
+  {
+    "id": "K020007",
+    "row": 20,
+    "col": 7,
+    "x_km": 7.5,
+    "y_km": 20.5,
+    "region": "kivala_highlands",
+    "biome": "montane"
+  },
+  {
+    "id": "K020008",
+    "row": 20,
+    "col": 8,
+    "x_km": 8.5,
+    "y_km": 20.5,
+    "region": "kivala_highlands",
+    "biome": "montane"
+  },
+  {
+    "id": "K020009",
+    "row": 20,
+    "col": 9,
+    "x_km": 9.5,
+    "y_km": 20.5,
+    "region": "kivala_highlands",
+    "biome": "montane"
+  },
+  {
+    "id": "K020010",
+    "row": 20,
+    "col": 10,
+    "x_km": 10.5,
+    "y_km": 20.5,
+    "region": "kivala_highlands",
+    "biome": "montane"
+  },
+  {
+    "id": "K020011",
+    "row": 20,
+    "col": 11,
+    "x_km": 11.5,
+    "y_km": 20.5,
+    "region": "kivala_highlands",
+    "biome": "montane"
+  },
+  {
+    "id": "K020012",
+    "row": 20,
+    "col": 12,
+    "x_km": 12.5,
+    "y_km": 20.5,
+    "region": "kivala_highlands",
+    "biome": "montane"
+  },
+  {
+    "id": "K020013",
+    "row": 20,
+    "col": 13,
+    "x_km": 13.5,
+    "y_km": 20.5,
+    "region": "kivala_highlands",
+    "biome": "montane"
+  },
+  {
+    "id": "K020014",
+    "row": 20,
+    "col": 14,
+    "x_km": 14.5,
+    "y_km": 20.5,
+    "region": "kivala_highlands",
+    "biome": "montane"
+  },
+  {
+    "id": "K020015",
+    "row": 20,
+    "col": 15,
+    "x_km": 15.5,
+    "y_km": 20.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K020016",
+    "row": 20,
+    "col": 16,
+    "x_km": 16.5,
+    "y_km": 20.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K020017",
+    "row": 20,
+    "col": 17,
+    "x_km": 17.5,
+    "y_km": 20.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K020018",
+    "row": 20,
+    "col": 18,
+    "x_km": 18.5,
+    "y_km": 20.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K020019",
+    "row": 20,
+    "col": 19,
+    "x_km": 19.5,
+    "y_km": 20.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K020020",
+    "row": 20,
+    "col": 20,
+    "x_km": 20.5,
+    "y_km": 20.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K020021",
+    "row": 20,
+    "col": 21,
+    "x_km": 21.5,
+    "y_km": 20.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K020022",
+    "row": 20,
+    "col": 22,
+    "x_km": 22.5,
+    "y_km": 20.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K020023",
+    "row": 20,
+    "col": 23,
+    "x_km": 23.5,
+    "y_km": 20.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K020024",
+    "row": 20,
+    "col": 24,
+    "x_km": 24.5,
+    "y_km": 20.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K020025",
+    "row": 20,
+    "col": 25,
+    "x_km": 25.5,
+    "y_km": 20.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K020026",
+    "row": 20,
+    "col": 26,
+    "x_km": 26.5,
+    "y_km": 20.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K020027",
+    "row": 20,
+    "col": 27,
+    "x_km": 27.5,
+    "y_km": 20.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K020028",
+    "row": 20,
+    "col": 28,
+    "x_km": 28.5,
+    "y_km": 20.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K020029",
+    "row": 20,
+    "col": 29,
+    "x_km": 29.5,
+    "y_km": 20.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K021000",
+    "row": 21,
+    "col": 0,
+    "x_km": 0.5,
+    "y_km": 21.5,
+    "region": "kivala_highlands",
+    "biome": "montane"
+  },
+  {
+    "id": "K021001",
+    "row": 21,
+    "col": 1,
+    "x_km": 1.5,
+    "y_km": 21.5,
+    "region": "kivala_highlands",
+    "biome": "montane"
+  },
+  {
+    "id": "K021002",
+    "row": 21,
+    "col": 2,
+    "x_km": 2.5,
+    "y_km": 21.5,
+    "region": "kivala_highlands",
+    "biome": "montane"
+  },
+  {
+    "id": "K021003",
+    "row": 21,
+    "col": 3,
+    "x_km": 3.5,
+    "y_km": 21.5,
+    "region": "kivala_highlands",
+    "biome": "montane"
+  },
+  {
+    "id": "K021004",
+    "row": 21,
+    "col": 4,
+    "x_km": 4.5,
+    "y_km": 21.5,
+    "region": "kivala_highlands",
+    "biome": "montane"
+  },
+  {
+    "id": "K021005",
+    "row": 21,
+    "col": 5,
+    "x_km": 5.5,
+    "y_km": 21.5,
+    "region": "kivala_highlands",
+    "biome": "montane"
+  },
+  {
+    "id": "K021006",
+    "row": 21,
+    "col": 6,
+    "x_km": 6.5,
+    "y_km": 21.5,
+    "region": "kivala_highlands",
+    "biome": "montane"
+  },
+  {
+    "id": "K021007",
+    "row": 21,
+    "col": 7,
+    "x_km": 7.5,
+    "y_km": 21.5,
+    "region": "kivala_highlands",
+    "biome": "montane"
+  },
+  {
+    "id": "K021008",
+    "row": 21,
+    "col": 8,
+    "x_km": 8.5,
+    "y_km": 21.5,
+    "region": "kivala_highlands",
+    "biome": "montane"
+  },
+  {
+    "id": "K021009",
+    "row": 21,
+    "col": 9,
+    "x_km": 9.5,
+    "y_km": 21.5,
+    "region": "kivala_highlands",
+    "biome": "montane"
+  },
+  {
+    "id": "K021010",
+    "row": 21,
+    "col": 10,
+    "x_km": 10.5,
+    "y_km": 21.5,
+    "region": "kivala_highlands",
+    "biome": "montane"
+  },
+  {
+    "id": "K021011",
+    "row": 21,
+    "col": 11,
+    "x_km": 11.5,
+    "y_km": 21.5,
+    "region": "kivala_highlands",
+    "biome": "montane"
+  },
+  {
+    "id": "K021012",
+    "row": 21,
+    "col": 12,
+    "x_km": 12.5,
+    "y_km": 21.5,
+    "region": "kivala_highlands",
+    "biome": "montane"
+  },
+  {
+    "id": "K021013",
+    "row": 21,
+    "col": 13,
+    "x_km": 13.5,
+    "y_km": 21.5,
+    "region": "kivala_highlands",
+    "biome": "montane"
+  },
+  {
+    "id": "K021014",
+    "row": 21,
+    "col": 14,
+    "x_km": 14.5,
+    "y_km": 21.5,
+    "region": "kivala_highlands",
+    "biome": "montane"
+  },
+  {
+    "id": "K021015",
+    "row": 21,
+    "col": 15,
+    "x_km": 15.5,
+    "y_km": 21.5,
+    "region": "kivala_highlands",
+    "biome": "montane"
+  },
+  {
+    "id": "K021016",
+    "row": 21,
+    "col": 16,
+    "x_km": 16.5,
+    "y_km": 21.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K021017",
+    "row": 21,
+    "col": 17,
+    "x_km": 17.5,
+    "y_km": 21.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K021018",
+    "row": 21,
+    "col": 18,
+    "x_km": 18.5,
+    "y_km": 21.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K021019",
+    "row": 21,
+    "col": 19,
+    "x_km": 19.5,
+    "y_km": 21.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K021020",
+    "row": 21,
+    "col": 20,
+    "x_km": 20.5,
+    "y_km": 21.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K021021",
+    "row": 21,
+    "col": 21,
+    "x_km": 21.5,
+    "y_km": 21.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K021022",
+    "row": 21,
+    "col": 22,
+    "x_km": 22.5,
+    "y_km": 21.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K021023",
+    "row": 21,
+    "col": 23,
+    "x_km": 23.5,
+    "y_km": 21.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K021024",
+    "row": 21,
+    "col": 24,
+    "x_km": 24.5,
+    "y_km": 21.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K021025",
+    "row": 21,
+    "col": 25,
+    "x_km": 25.5,
+    "y_km": 21.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K021026",
+    "row": 21,
+    "col": 26,
+    "x_km": 26.5,
+    "y_km": 21.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K021027",
+    "row": 21,
+    "col": 27,
+    "x_km": 27.5,
+    "y_km": 21.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K021028",
+    "row": 21,
+    "col": 28,
+    "x_km": 28.5,
+    "y_km": 21.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K021029",
+    "row": 21,
+    "col": 29,
+    "x_km": 29.5,
+    "y_km": 21.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K022000",
+    "row": 22,
+    "col": 0,
+    "x_km": 0.5,
+    "y_km": 22.5,
+    "region": "kivala_highlands",
+    "biome": "montane"
+  },
+  {
+    "id": "K022001",
+    "row": 22,
+    "col": 1,
+    "x_km": 1.5,
+    "y_km": 22.5,
+    "region": "kivala_highlands",
+    "biome": "montane"
+  },
+  {
+    "id": "K022002",
+    "row": 22,
+    "col": 2,
+    "x_km": 2.5,
+    "y_km": 22.5,
+    "region": "kivala_highlands",
+    "biome": "montane"
+  },
+  {
+    "id": "K022003",
+    "row": 22,
+    "col": 3,
+    "x_km": 3.5,
+    "y_km": 22.5,
+    "region": "kivala_highlands",
+    "biome": "montane"
+  },
+  {
+    "id": "K022004",
+    "row": 22,
+    "col": 4,
+    "x_km": 4.5,
+    "y_km": 22.5,
+    "region": "kivala_highlands",
+    "biome": "montane"
+  },
+  {
+    "id": "K022005",
+    "row": 22,
+    "col": 5,
+    "x_km": 5.5,
+    "y_km": 22.5,
+    "region": "kivala_highlands",
+    "biome": "montane"
+  },
+  {
+    "id": "K022006",
+    "row": 22,
+    "col": 6,
+    "x_km": 6.5,
+    "y_km": 22.5,
+    "region": "kivala_highlands",
+    "biome": "montane"
+  },
+  {
+    "id": "K022007",
+    "row": 22,
+    "col": 7,
+    "x_km": 7.5,
+    "y_km": 22.5,
+    "region": "kivala_highlands",
+    "biome": "montane"
+  },
+  {
+    "id": "K022008",
+    "row": 22,
+    "col": 8,
+    "x_km": 8.5,
+    "y_km": 22.5,
+    "region": "kivala_highlands",
+    "biome": "montane"
+  },
+  {
+    "id": "K022009",
+    "row": 22,
+    "col": 9,
+    "x_km": 9.5,
+    "y_km": 22.5,
+    "region": "kivala_highlands",
+    "biome": "montane"
+  },
+  {
+    "id": "K022010",
+    "row": 22,
+    "col": 10,
+    "x_km": 10.5,
+    "y_km": 22.5,
+    "region": "kivala_highlands",
+    "biome": "montane"
+  },
+  {
+    "id": "K022011",
+    "row": 22,
+    "col": 11,
+    "x_km": 11.5,
+    "y_km": 22.5,
+    "region": "kivala_highlands",
+    "biome": "montane"
+  },
+  {
+    "id": "K022012",
+    "row": 22,
+    "col": 12,
+    "x_km": 12.5,
+    "y_km": 22.5,
+    "region": "kivala_highlands",
+    "biome": "montane"
+  },
+  {
+    "id": "K022013",
+    "row": 22,
+    "col": 13,
+    "x_km": 13.5,
+    "y_km": 22.5,
+    "region": "kivala_highlands",
+    "biome": "montane"
+  },
+  {
+    "id": "K022014",
+    "row": 22,
+    "col": 14,
+    "x_km": 14.5,
+    "y_km": 22.5,
+    "region": "kivala_highlands",
+    "biome": "montane"
+  },
+  {
+    "id": "K022015",
+    "row": 22,
+    "col": 15,
+    "x_km": 15.5,
+    "y_km": 22.5,
+    "region": "kivala_highlands",
+    "biome": "montane"
+  },
+  {
+    "id": "K022016",
+    "row": 22,
+    "col": 16,
+    "x_km": 16.5,
+    "y_km": 22.5,
+    "region": "kivala_highlands",
+    "biome": "montane"
+  },
+  {
+    "id": "K022017",
+    "row": 22,
+    "col": 17,
+    "x_km": 17.5,
+    "y_km": 22.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K022018",
+    "row": 22,
+    "col": 18,
+    "x_km": 18.5,
+    "y_km": 22.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K022019",
+    "row": 22,
+    "col": 19,
+    "x_km": 19.5,
+    "y_km": 22.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K022020",
+    "row": 22,
+    "col": 20,
+    "x_km": 20.5,
+    "y_km": 22.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K022021",
+    "row": 22,
+    "col": 21,
+    "x_km": 21.5,
+    "y_km": 22.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K022022",
+    "row": 22,
+    "col": 22,
+    "x_km": 22.5,
+    "y_km": 22.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K022023",
+    "row": 22,
+    "col": 23,
+    "x_km": 23.5,
+    "y_km": 22.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K022024",
+    "row": 22,
+    "col": 24,
+    "x_km": 24.5,
+    "y_km": 22.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K022025",
+    "row": 22,
+    "col": 25,
+    "x_km": 25.5,
+    "y_km": 22.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K022026",
+    "row": 22,
+    "col": 26,
+    "x_km": 26.5,
+    "y_km": 22.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K022027",
+    "row": 22,
+    "col": 27,
+    "x_km": 27.5,
+    "y_km": 22.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K022028",
+    "row": 22,
+    "col": 28,
+    "x_km": 28.5,
+    "y_km": 22.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K022029",
+    "row": 22,
+    "col": 29,
+    "x_km": 29.5,
+    "y_km": 22.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K023000",
+    "row": 23,
+    "col": 0,
+    "x_km": 0.5,
+    "y_km": 23.5,
+    "region": "kivala_highlands",
+    "biome": "montane"
+  },
+  {
+    "id": "K023001",
+    "row": 23,
+    "col": 1,
+    "x_km": 1.5,
+    "y_km": 23.5,
+    "region": "kivala_highlands",
+    "biome": "montane"
+  },
+  {
+    "id": "K023002",
+    "row": 23,
+    "col": 2,
+    "x_km": 2.5,
+    "y_km": 23.5,
+    "region": "kivala_highlands",
+    "biome": "montane"
+  },
+  {
+    "id": "K023003",
+    "row": 23,
+    "col": 3,
+    "x_km": 3.5,
+    "y_km": 23.5,
+    "region": "kivala_highlands",
+    "biome": "montane"
+  },
+  {
+    "id": "K023004",
+    "row": 23,
+    "col": 4,
+    "x_km": 4.5,
+    "y_km": 23.5,
+    "region": "kivala_highlands",
+    "biome": "montane"
+  },
+  {
+    "id": "K023005",
+    "row": 23,
+    "col": 5,
+    "x_km": 5.5,
+    "y_km": 23.5,
+    "region": "kivala_highlands",
+    "biome": "montane"
+  },
+  {
+    "id": "K023006",
+    "row": 23,
+    "col": 6,
+    "x_km": 6.5,
+    "y_km": 23.5,
+    "region": "kivala_highlands",
+    "biome": "montane"
+  },
+  {
+    "id": "K023007",
+    "row": 23,
+    "col": 7,
+    "x_km": 7.5,
+    "y_km": 23.5,
+    "region": "kivala_highlands",
+    "biome": "montane"
+  },
+  {
+    "id": "K023008",
+    "row": 23,
+    "col": 8,
+    "x_km": 8.5,
+    "y_km": 23.5,
+    "region": "kivala_highlands",
+    "biome": "montane"
+  },
+  {
+    "id": "K023009",
+    "row": 23,
+    "col": 9,
+    "x_km": 9.5,
+    "y_km": 23.5,
+    "region": "kivala_highlands",
+    "biome": "montane"
+  },
+  {
+    "id": "K023010",
+    "row": 23,
+    "col": 10,
+    "x_km": 10.5,
+    "y_km": 23.5,
+    "region": "kivala_highlands",
+    "biome": "montane"
+  },
+  {
+    "id": "K023011",
+    "row": 23,
+    "col": 11,
+    "x_km": 11.5,
+    "y_km": 23.5,
+    "region": "kivala_highlands",
+    "biome": "montane"
+  },
+  {
+    "id": "K023012",
+    "row": 23,
+    "col": 12,
+    "x_km": 12.5,
+    "y_km": 23.5,
+    "region": "kivala_highlands",
+    "biome": "montane"
+  },
+  {
+    "id": "K023013",
+    "row": 23,
+    "col": 13,
+    "x_km": 13.5,
+    "y_km": 23.5,
+    "region": "kivala_highlands",
+    "biome": "montane"
+  },
+  {
+    "id": "K023014",
+    "row": 23,
+    "col": 14,
+    "x_km": 14.5,
+    "y_km": 23.5,
+    "region": "kivala_highlands",
+    "biome": "montane"
+  },
+  {
+    "id": "K023015",
+    "row": 23,
+    "col": 15,
+    "x_km": 15.5,
+    "y_km": 23.5,
+    "region": "kivala_highlands",
+    "biome": "montane"
+  },
+  {
+    "id": "K023016",
+    "row": 23,
+    "col": 16,
+    "x_km": 16.5,
+    "y_km": 23.5,
+    "region": "kivala_highlands",
+    "biome": "montane"
+  },
+  {
+    "id": "K023017",
+    "row": 23,
+    "col": 17,
+    "x_km": 17.5,
+    "y_km": 23.5,
+    "region": "kivala_highlands",
+    "biome": "montane"
+  },
+  {
+    "id": "K023018",
+    "row": 23,
+    "col": 18,
+    "x_km": 18.5,
+    "y_km": 23.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K023019",
+    "row": 23,
+    "col": 19,
+    "x_km": 19.5,
+    "y_km": 23.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K023020",
+    "row": 23,
+    "col": 20,
+    "x_km": 20.5,
+    "y_km": 23.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K023021",
+    "row": 23,
+    "col": 21,
+    "x_km": 21.5,
+    "y_km": 23.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K023022",
+    "row": 23,
+    "col": 22,
+    "x_km": 22.5,
+    "y_km": 23.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K023023",
+    "row": 23,
+    "col": 23,
+    "x_km": 23.5,
+    "y_km": 23.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K023024",
+    "row": 23,
+    "col": 24,
+    "x_km": 24.5,
+    "y_km": 23.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K023025",
+    "row": 23,
+    "col": 25,
+    "x_km": 25.5,
+    "y_km": 23.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K023026",
+    "row": 23,
+    "col": 26,
+    "x_km": 26.5,
+    "y_km": 23.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K023027",
+    "row": 23,
+    "col": 27,
+    "x_km": 27.5,
+    "y_km": 23.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K023028",
+    "row": 23,
+    "col": 28,
+    "x_km": 28.5,
+    "y_km": 23.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K023029",
+    "row": 23,
+    "col": 29,
+    "x_km": 29.5,
+    "y_km": 23.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K024000",
+    "row": 24,
+    "col": 0,
+    "x_km": 0.5,
+    "y_km": 24.5,
+    "region": "kivala_highlands",
+    "biome": "montane"
+  },
+  {
+    "id": "K024001",
+    "row": 24,
+    "col": 1,
+    "x_km": 1.5,
+    "y_km": 24.5,
+    "region": "kivala_highlands",
+    "biome": "montane"
+  },
+  {
+    "id": "K024002",
+    "row": 24,
+    "col": 2,
+    "x_km": 2.5,
+    "y_km": 24.5,
+    "region": "kivala_highlands",
+    "biome": "montane"
+  },
+  {
+    "id": "K024003",
+    "row": 24,
+    "col": 3,
+    "x_km": 3.5,
+    "y_km": 24.5,
+    "region": "kivala_highlands",
+    "biome": "montane"
+  },
+  {
+    "id": "K024004",
+    "row": 24,
+    "col": 4,
+    "x_km": 4.5,
+    "y_km": 24.5,
+    "region": "kivala_highlands",
+    "biome": "montane"
+  },
+  {
+    "id": "K024005",
+    "row": 24,
+    "col": 5,
+    "x_km": 5.5,
+    "y_km": 24.5,
+    "region": "kivala_highlands",
+    "biome": "montane"
+  },
+  {
+    "id": "K024006",
+    "row": 24,
+    "col": 6,
+    "x_km": 6.5,
+    "y_km": 24.5,
+    "region": "kivala_highlands",
+    "biome": "montane"
+  },
+  {
+    "id": "K024007",
+    "row": 24,
+    "col": 7,
+    "x_km": 7.5,
+    "y_km": 24.5,
+    "region": "kivala_highlands",
+    "biome": "montane"
+  },
+  {
+    "id": "K024008",
+    "row": 24,
+    "col": 8,
+    "x_km": 8.5,
+    "y_km": 24.5,
+    "region": "kivala_highlands",
+    "biome": "montane"
+  },
+  {
+    "id": "K024009",
+    "row": 24,
+    "col": 9,
+    "x_km": 9.5,
+    "y_km": 24.5,
+    "region": "kivala_highlands",
+    "biome": "montane"
+  },
+  {
+    "id": "K024010",
+    "row": 24,
+    "col": 10,
+    "x_km": 10.5,
+    "y_km": 24.5,
+    "region": "kivala_highlands",
+    "biome": "montane"
+  },
+  {
+    "id": "K024011",
+    "row": 24,
+    "col": 11,
+    "x_km": 11.5,
+    "y_km": 24.5,
+    "region": "kivala_highlands",
+    "biome": "montane"
+  },
+  {
+    "id": "K024012",
+    "row": 24,
+    "col": 12,
+    "x_km": 12.5,
+    "y_km": 24.5,
+    "region": "kivala_highlands",
+    "biome": "montane"
+  },
+  {
+    "id": "K024013",
+    "row": 24,
+    "col": 13,
+    "x_km": 13.5,
+    "y_km": 24.5,
+    "region": "kivala_highlands",
+    "biome": "montane"
+  },
+  {
+    "id": "K024014",
+    "row": 24,
+    "col": 14,
+    "x_km": 14.5,
+    "y_km": 24.5,
+    "region": "kivala_highlands",
+    "biome": "montane"
+  },
+  {
+    "id": "K024015",
+    "row": 24,
+    "col": 15,
+    "x_km": 15.5,
+    "y_km": 24.5,
+    "region": "kivala_highlands",
+    "biome": "montane"
+  },
+  {
+    "id": "K024016",
+    "row": 24,
+    "col": 16,
+    "x_km": 16.5,
+    "y_km": 24.5,
+    "region": "kivala_highlands",
+    "biome": "montane"
+  },
+  {
+    "id": "K024017",
+    "row": 24,
+    "col": 17,
+    "x_km": 17.5,
+    "y_km": 24.5,
+    "region": "kivala_highlands",
+    "biome": "montane"
+  },
+  {
+    "id": "K024018",
+    "row": 24,
+    "col": 18,
+    "x_km": 18.5,
+    "y_km": 24.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K024019",
+    "row": 24,
+    "col": 19,
+    "x_km": 19.5,
+    "y_km": 24.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K024020",
+    "row": 24,
+    "col": 20,
+    "x_km": 20.5,
+    "y_km": 24.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K024021",
+    "row": 24,
+    "col": 21,
+    "x_km": 21.5,
+    "y_km": 24.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K024022",
+    "row": 24,
+    "col": 22,
+    "x_km": 22.5,
+    "y_km": 24.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K024023",
+    "row": 24,
+    "col": 23,
+    "x_km": 23.5,
+    "y_km": 24.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K024024",
+    "row": 24,
+    "col": 24,
+    "x_km": 24.5,
+    "y_km": 24.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K024025",
+    "row": 24,
+    "col": 25,
+    "x_km": 25.5,
+    "y_km": 24.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K024026",
+    "row": 24,
+    "col": 26,
+    "x_km": 26.5,
+    "y_km": 24.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K024027",
+    "row": 24,
+    "col": 27,
+    "x_km": 27.5,
+    "y_km": 24.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K024028",
+    "row": 24,
+    "col": 28,
+    "x_km": 28.5,
+    "y_km": 24.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K024029",
+    "row": 24,
+    "col": 29,
+    "x_km": 29.5,
+    "y_km": 24.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K025000",
+    "row": 25,
+    "col": 0,
+    "x_km": 0.5,
+    "y_km": 25.5,
+    "region": "kivala_highlands",
+    "biome": "highland"
+  },
+  {
+    "id": "K025001",
+    "row": 25,
+    "col": 1,
+    "x_km": 1.5,
+    "y_km": 25.5,
+    "region": "kivala_highlands",
+    "biome": "highland"
+  },
+  {
+    "id": "K025002",
+    "row": 25,
+    "col": 2,
+    "x_km": 2.5,
+    "y_km": 25.5,
+    "region": "kivala_highlands",
+    "biome": "highland"
+  },
+  {
+    "id": "K025003",
+    "row": 25,
+    "col": 3,
+    "x_km": 3.5,
+    "y_km": 25.5,
+    "region": "kivala_highlands",
+    "biome": "highland"
+  },
+  {
+    "id": "K025004",
+    "row": 25,
+    "col": 4,
+    "x_km": 4.5,
+    "y_km": 25.5,
+    "region": "kivala_highlands",
+    "biome": "highland"
+  },
+  {
+    "id": "K025005",
+    "row": 25,
+    "col": 5,
+    "x_km": 5.5,
+    "y_km": 25.5,
+    "region": "kivala_highlands",
+    "biome": "highland"
+  },
+  {
+    "id": "K025006",
+    "row": 25,
+    "col": 6,
+    "x_km": 6.5,
+    "y_km": 25.5,
+    "region": "kivala_highlands",
+    "biome": "highland"
+  },
+  {
+    "id": "K025007",
+    "row": 25,
+    "col": 7,
+    "x_km": 7.5,
+    "y_km": 25.5,
+    "region": "kivala_highlands",
+    "biome": "highland"
+  },
+  {
+    "id": "K025008",
+    "row": 25,
+    "col": 8,
+    "x_km": 8.5,
+    "y_km": 25.5,
+    "region": "kivala_highlands",
+    "biome": "highland"
+  },
+  {
+    "id": "K025009",
+    "row": 25,
+    "col": 9,
+    "x_km": 9.5,
+    "y_km": 25.5,
+    "region": "kivala_highlands",
+    "biome": "highland"
+  },
+  {
+    "id": "K025010",
+    "row": 25,
+    "col": 10,
+    "x_km": 10.5,
+    "y_km": 25.5,
+    "region": "kivala_highlands",
+    "biome": "highland"
+  },
+  {
+    "id": "K025011",
+    "row": 25,
+    "col": 11,
+    "x_km": 11.5,
+    "y_km": 25.5,
+    "region": "kivala_highlands",
+    "biome": "highland"
+  },
+  {
+    "id": "K025012",
+    "row": 25,
+    "col": 12,
+    "x_km": 12.5,
+    "y_km": 25.5,
+    "region": "kivala_highlands",
+    "biome": "highland"
+  },
+  {
+    "id": "K025013",
+    "row": 25,
+    "col": 13,
+    "x_km": 13.5,
+    "y_km": 25.5,
+    "region": "kivala_highlands",
+    "biome": "highland"
+  },
+  {
+    "id": "K025014",
+    "row": 25,
+    "col": 14,
+    "x_km": 14.5,
+    "y_km": 25.5,
+    "region": "kivala_highlands",
+    "biome": "highland"
+  },
+  {
+    "id": "K025015",
+    "row": 25,
+    "col": 15,
+    "x_km": 15.5,
+    "y_km": 25.5,
+    "region": "kivala_highlands",
+    "biome": "highland"
+  },
+  {
+    "id": "K025016",
+    "row": 25,
+    "col": 16,
+    "x_km": 16.5,
+    "y_km": 25.5,
+    "region": "kivala_highlands",
+    "biome": "highland"
+  },
+  {
+    "id": "K025017",
+    "row": 25,
+    "col": 17,
+    "x_km": 17.5,
+    "y_km": 25.5,
+    "region": "kivala_highlands",
+    "biome": "highland"
+  },
+  {
+    "id": "K025018",
+    "row": 25,
+    "col": 18,
+    "x_km": 18.5,
+    "y_km": 25.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K025019",
+    "row": 25,
+    "col": 19,
+    "x_km": 19.5,
+    "y_km": 25.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K025020",
+    "row": 25,
+    "col": 20,
+    "x_km": 20.5,
+    "y_km": 25.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K025021",
+    "row": 25,
+    "col": 21,
+    "x_km": 21.5,
+    "y_km": 25.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K025022",
+    "row": 25,
+    "col": 22,
+    "x_km": 22.5,
+    "y_km": 25.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K025023",
+    "row": 25,
+    "col": 23,
+    "x_km": 23.5,
+    "y_km": 25.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K025024",
+    "row": 25,
+    "col": 24,
+    "x_km": 24.5,
+    "y_km": 25.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K025025",
+    "row": 25,
+    "col": 25,
+    "x_km": 25.5,
+    "y_km": 25.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K025026",
+    "row": 25,
+    "col": 26,
+    "x_km": 26.5,
+    "y_km": 25.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K025027",
+    "row": 25,
+    "col": 27,
+    "x_km": 27.5,
+    "y_km": 25.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K025028",
+    "row": 25,
+    "col": 28,
+    "x_km": 28.5,
+    "y_km": 25.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K025029",
+    "row": 25,
+    "col": 29,
+    "x_km": 29.5,
+    "y_km": 25.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K026000",
+    "row": 26,
+    "col": 0,
+    "x_km": 0.5,
+    "y_km": 26.5,
+    "region": "kivala_highlands",
+    "biome": "highland"
+  },
+  {
+    "id": "K026001",
+    "row": 26,
+    "col": 1,
+    "x_km": 1.5,
+    "y_km": 26.5,
+    "region": "kivala_highlands",
+    "biome": "highland"
+  },
+  {
+    "id": "K026002",
+    "row": 26,
+    "col": 2,
+    "x_km": 2.5,
+    "y_km": 26.5,
+    "region": "kivala_highlands",
+    "biome": "highland"
+  },
+  {
+    "id": "K026003",
+    "row": 26,
+    "col": 3,
+    "x_km": 3.5,
+    "y_km": 26.5,
+    "region": "kivala_highlands",
+    "biome": "highland"
+  },
+  {
+    "id": "K026004",
+    "row": 26,
+    "col": 4,
+    "x_km": 4.5,
+    "y_km": 26.5,
+    "region": "kivala_highlands",
+    "biome": "highland"
+  },
+  {
+    "id": "K026005",
+    "row": 26,
+    "col": 5,
+    "x_km": 5.5,
+    "y_km": 26.5,
+    "region": "kivala_highlands",
+    "biome": "highland"
+  },
+  {
+    "id": "K026006",
+    "row": 26,
+    "col": 6,
+    "x_km": 6.5,
+    "y_km": 26.5,
+    "region": "kivala_highlands",
+    "biome": "highland"
+  },
+  {
+    "id": "K026007",
+    "row": 26,
+    "col": 7,
+    "x_km": 7.5,
+    "y_km": 26.5,
+    "region": "kivala_highlands",
+    "biome": "highland"
+  },
+  {
+    "id": "K026008",
+    "row": 26,
+    "col": 8,
+    "x_km": 8.5,
+    "y_km": 26.5,
+    "region": "kivala_highlands",
+    "biome": "highland"
+  },
+  {
+    "id": "K026009",
+    "row": 26,
+    "col": 9,
+    "x_km": 9.5,
+    "y_km": 26.5,
+    "region": "kivala_highlands",
+    "biome": "highland"
+  },
+  {
+    "id": "K026010",
+    "row": 26,
+    "col": 10,
+    "x_km": 10.5,
+    "y_km": 26.5,
+    "region": "kivala_highlands",
+    "biome": "highland"
+  },
+  {
+    "id": "K026011",
+    "row": 26,
+    "col": 11,
+    "x_km": 11.5,
+    "y_km": 26.5,
+    "region": "kivala_highlands",
+    "biome": "highland"
+  },
+  {
+    "id": "K026012",
+    "row": 26,
+    "col": 12,
+    "x_km": 12.5,
+    "y_km": 26.5,
+    "region": "kivala_highlands",
+    "biome": "highland"
+  },
+  {
+    "id": "K026013",
+    "row": 26,
+    "col": 13,
+    "x_km": 13.5,
+    "y_km": 26.5,
+    "region": "kivala_highlands",
+    "biome": "highland"
+  },
+  {
+    "id": "K026014",
+    "row": 26,
+    "col": 14,
+    "x_km": 14.5,
+    "y_km": 26.5,
+    "region": "kivala_highlands",
+    "biome": "highland"
+  },
+  {
+    "id": "K026015",
+    "row": 26,
+    "col": 15,
+    "x_km": 15.5,
+    "y_km": 26.5,
+    "region": "kivala_highlands",
+    "biome": "highland"
+  },
+  {
+    "id": "K026016",
+    "row": 26,
+    "col": 16,
+    "x_km": 16.5,
+    "y_km": 26.5,
+    "region": "kivala_highlands",
+    "biome": "highland"
+  },
+  {
+    "id": "K026017",
+    "row": 26,
+    "col": 17,
+    "x_km": 17.5,
+    "y_km": 26.5,
+    "region": "kivala_highlands",
+    "biome": "highland"
+  },
+  {
+    "id": "K026018",
+    "row": 26,
+    "col": 18,
+    "x_km": 18.5,
+    "y_km": 26.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K026019",
+    "row": 26,
+    "col": 19,
+    "x_km": 19.5,
+    "y_km": 26.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K026020",
+    "row": 26,
+    "col": 20,
+    "x_km": 20.5,
+    "y_km": 26.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K026021",
+    "row": 26,
+    "col": 21,
+    "x_km": 21.5,
+    "y_km": 26.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K026022",
+    "row": 26,
+    "col": 22,
+    "x_km": 22.5,
+    "y_km": 26.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K026023",
+    "row": 26,
+    "col": 23,
+    "x_km": 23.5,
+    "y_km": 26.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K026024",
+    "row": 26,
+    "col": 24,
+    "x_km": 24.5,
+    "y_km": 26.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K026025",
+    "row": 26,
+    "col": 25,
+    "x_km": 25.5,
+    "y_km": 26.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K026026",
+    "row": 26,
+    "col": 26,
+    "x_km": 26.5,
+    "y_km": 26.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K026027",
+    "row": 26,
+    "col": 27,
+    "x_km": 27.5,
+    "y_km": 26.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K026028",
+    "row": 26,
+    "col": 28,
+    "x_km": 28.5,
+    "y_km": 26.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K026029",
+    "row": 26,
+    "col": 29,
+    "x_km": 29.5,
+    "y_km": 26.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K027000",
+    "row": 27,
+    "col": 0,
+    "x_km": 0.5,
+    "y_km": 27.5,
+    "region": "kivala_highlands",
+    "biome": "highland"
+  },
+  {
+    "id": "K027001",
+    "row": 27,
+    "col": 1,
+    "x_km": 1.5,
+    "y_km": 27.5,
+    "region": "kivala_highlands",
+    "biome": "highland"
+  },
+  {
+    "id": "K027002",
+    "row": 27,
+    "col": 2,
+    "x_km": 2.5,
+    "y_km": 27.5,
+    "region": "kivala_highlands",
+    "biome": "highland"
+  },
+  {
+    "id": "K027003",
+    "row": 27,
+    "col": 3,
+    "x_km": 3.5,
+    "y_km": 27.5,
+    "region": "kivala_highlands",
+    "biome": "highland"
+  },
+  {
+    "id": "K027004",
+    "row": 27,
+    "col": 4,
+    "x_km": 4.5,
+    "y_km": 27.5,
+    "region": "kivala_highlands",
+    "biome": "highland"
+  },
+  {
+    "id": "K027005",
+    "row": 27,
+    "col": 5,
+    "x_km": 5.5,
+    "y_km": 27.5,
+    "region": "kivala_highlands",
+    "biome": "highland"
+  },
+  {
+    "id": "K027006",
+    "row": 27,
+    "col": 6,
+    "x_km": 6.5,
+    "y_km": 27.5,
+    "region": "kivala_highlands",
+    "biome": "highland"
+  },
+  {
+    "id": "K027007",
+    "row": 27,
+    "col": 7,
+    "x_km": 7.5,
+    "y_km": 27.5,
+    "region": "kivala_highlands",
+    "biome": "highland"
+  },
+  {
+    "id": "K027008",
+    "row": 27,
+    "col": 8,
+    "x_km": 8.5,
+    "y_km": 27.5,
+    "region": "kivala_highlands",
+    "biome": "highland"
+  },
+  {
+    "id": "K027009",
+    "row": 27,
+    "col": 9,
+    "x_km": 9.5,
+    "y_km": 27.5,
+    "region": "kivala_highlands",
+    "biome": "highland"
+  },
+  {
+    "id": "K027010",
+    "row": 27,
+    "col": 10,
+    "x_km": 10.5,
+    "y_km": 27.5,
+    "region": "kivala_highlands",
+    "biome": "highland"
+  },
+  {
+    "id": "K027011",
+    "row": 27,
+    "col": 11,
+    "x_km": 11.5,
+    "y_km": 27.5,
+    "region": "kivala_highlands",
+    "biome": "highland"
+  },
+  {
+    "id": "K027012",
+    "row": 27,
+    "col": 12,
+    "x_km": 12.5,
+    "y_km": 27.5,
+    "region": "kivala_highlands",
+    "biome": "highland"
+  },
+  {
+    "id": "K027013",
+    "row": 27,
+    "col": 13,
+    "x_km": 13.5,
+    "y_km": 27.5,
+    "region": "kivala_highlands",
+    "biome": "highland"
+  },
+  {
+    "id": "K027014",
+    "row": 27,
+    "col": 14,
+    "x_km": 14.5,
+    "y_km": 27.5,
+    "region": "kivala_highlands",
+    "biome": "highland"
+  },
+  {
+    "id": "K027015",
+    "row": 27,
+    "col": 15,
+    "x_km": 15.5,
+    "y_km": 27.5,
+    "region": "kivala_highlands",
+    "biome": "highland"
+  },
+  {
+    "id": "K027016",
+    "row": 27,
+    "col": 16,
+    "x_km": 16.5,
+    "y_km": 27.5,
+    "region": "kivala_highlands",
+    "biome": "highland"
+  },
+  {
+    "id": "K027017",
+    "row": 27,
+    "col": 17,
+    "x_km": 17.5,
+    "y_km": 27.5,
+    "region": "kivala_highlands",
+    "biome": "highland"
+  },
+  {
+    "id": "K027018",
+    "row": 27,
+    "col": 18,
+    "x_km": 18.5,
+    "y_km": 27.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K027019",
+    "row": 27,
+    "col": 19,
+    "x_km": 19.5,
+    "y_km": 27.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K027020",
+    "row": 27,
+    "col": 20,
+    "x_km": 20.5,
+    "y_km": 27.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K027021",
+    "row": 27,
+    "col": 21,
+    "x_km": 21.5,
+    "y_km": 27.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K027022",
+    "row": 27,
+    "col": 22,
+    "x_km": 22.5,
+    "y_km": 27.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K027023",
+    "row": 27,
+    "col": 23,
+    "x_km": 23.5,
+    "y_km": 27.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K027024",
+    "row": 27,
+    "col": 24,
+    "x_km": 24.5,
+    "y_km": 27.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K027025",
+    "row": 27,
+    "col": 25,
+    "x_km": 25.5,
+    "y_km": 27.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K027026",
+    "row": 27,
+    "col": 26,
+    "x_km": 26.5,
+    "y_km": 27.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K027027",
+    "row": 27,
+    "col": 27,
+    "x_km": 27.5,
+    "y_km": 27.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K027028",
+    "row": 27,
+    "col": 28,
+    "x_km": 28.5,
+    "y_km": 27.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K027029",
+    "row": 27,
+    "col": 29,
+    "x_km": 29.5,
+    "y_km": 27.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K028000",
+    "row": 28,
+    "col": 0,
+    "x_km": 0.5,
+    "y_km": 28.5,
+    "region": "kivala_highlands",
+    "biome": "highland"
+  },
+  {
+    "id": "K028001",
+    "row": 28,
+    "col": 1,
+    "x_km": 1.5,
+    "y_km": 28.5,
+    "region": "kivala_highlands",
+    "biome": "highland"
+  },
+  {
+    "id": "K028002",
+    "row": 28,
+    "col": 2,
+    "x_km": 2.5,
+    "y_km": 28.5,
+    "region": "kivala_highlands",
+    "biome": "highland"
+  },
+  {
+    "id": "K028003",
+    "row": 28,
+    "col": 3,
+    "x_km": 3.5,
+    "y_km": 28.5,
+    "region": "kivala_highlands",
+    "biome": "highland"
+  },
+  {
+    "id": "K028004",
+    "row": 28,
+    "col": 4,
+    "x_km": 4.5,
+    "y_km": 28.5,
+    "region": "kivala_highlands",
+    "biome": "highland"
+  },
+  {
+    "id": "K028005",
+    "row": 28,
+    "col": 5,
+    "x_km": 5.5,
+    "y_km": 28.5,
+    "region": "kivala_highlands",
+    "biome": "highland"
+  },
+  {
+    "id": "K028006",
+    "row": 28,
+    "col": 6,
+    "x_km": 6.5,
+    "y_km": 28.5,
+    "region": "kivala_highlands",
+    "biome": "highland"
+  },
+  {
+    "id": "K028007",
+    "row": 28,
+    "col": 7,
+    "x_km": 7.5,
+    "y_km": 28.5,
+    "region": "kivala_highlands",
+    "biome": "highland"
+  },
+  {
+    "id": "K028008",
+    "row": 28,
+    "col": 8,
+    "x_km": 8.5,
+    "y_km": 28.5,
+    "region": "kivala_highlands",
+    "biome": "highland"
+  },
+  {
+    "id": "K028009",
+    "row": 28,
+    "col": 9,
+    "x_km": 9.5,
+    "y_km": 28.5,
+    "region": "kivala_highlands",
+    "biome": "highland"
+  },
+  {
+    "id": "K028010",
+    "row": 28,
+    "col": 10,
+    "x_km": 10.5,
+    "y_km": 28.5,
+    "region": "kivala_highlands",
+    "biome": "highland"
+  },
+  {
+    "id": "K028011",
+    "row": 28,
+    "col": 11,
+    "x_km": 11.5,
+    "y_km": 28.5,
+    "region": "kivala_highlands",
+    "biome": "highland"
+  },
+  {
+    "id": "K028012",
+    "row": 28,
+    "col": 12,
+    "x_km": 12.5,
+    "y_km": 28.5,
+    "region": "kivala_highlands",
+    "biome": "highland"
+  },
+  {
+    "id": "K028013",
+    "row": 28,
+    "col": 13,
+    "x_km": 13.5,
+    "y_km": 28.5,
+    "region": "kivala_highlands",
+    "biome": "highland"
+  },
+  {
+    "id": "K028014",
+    "row": 28,
+    "col": 14,
+    "x_km": 14.5,
+    "y_km": 28.5,
+    "region": "kivala_highlands",
+    "biome": "highland"
+  },
+  {
+    "id": "K028015",
+    "row": 28,
+    "col": 15,
+    "x_km": 15.5,
+    "y_km": 28.5,
+    "region": "kivala_highlands",
+    "biome": "highland"
+  },
+  {
+    "id": "K028016",
+    "row": 28,
+    "col": 16,
+    "x_km": 16.5,
+    "y_km": 28.5,
+    "region": "kivala_highlands",
+    "biome": "highland"
+  },
+  {
+    "id": "K028017",
+    "row": 28,
+    "col": 17,
+    "x_km": 17.5,
+    "y_km": 28.5,
+    "region": "kivala_highlands",
+    "biome": "highland"
+  },
+  {
+    "id": "K028018",
+    "row": 28,
+    "col": 18,
+    "x_km": 18.5,
+    "y_km": 28.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K028019",
+    "row": 28,
+    "col": 19,
+    "x_km": 19.5,
+    "y_km": 28.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K028020",
+    "row": 28,
+    "col": 20,
+    "x_km": 20.5,
+    "y_km": 28.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K028021",
+    "row": 28,
+    "col": 21,
+    "x_km": 21.5,
+    "y_km": 28.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K028022",
+    "row": 28,
+    "col": 22,
+    "x_km": 22.5,
+    "y_km": 28.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K028023",
+    "row": 28,
+    "col": 23,
+    "x_km": 23.5,
+    "y_km": 28.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K028024",
+    "row": 28,
+    "col": 24,
+    "x_km": 24.5,
+    "y_km": 28.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K028025",
+    "row": 28,
+    "col": 25,
+    "x_km": 25.5,
+    "y_km": 28.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K028026",
+    "row": 28,
+    "col": 26,
+    "x_km": 26.5,
+    "y_km": 28.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K028027",
+    "row": 28,
+    "col": 27,
+    "x_km": 27.5,
+    "y_km": 28.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K028028",
+    "row": 28,
+    "col": 28,
+    "x_km": 28.5,
+    "y_km": 28.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K028029",
+    "row": 28,
+    "col": 29,
+    "x_km": 29.5,
+    "y_km": 28.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K029000",
+    "row": 29,
+    "col": 0,
+    "x_km": 0.5,
+    "y_km": 29.5,
+    "region": "kivala_highlands",
+    "biome": "highland"
+  },
+  {
+    "id": "K029001",
+    "row": 29,
+    "col": 1,
+    "x_km": 1.5,
+    "y_km": 29.5,
+    "region": "kivala_highlands",
+    "biome": "highland"
+  },
+  {
+    "id": "K029002",
+    "row": 29,
+    "col": 2,
+    "x_km": 2.5,
+    "y_km": 29.5,
+    "region": "kivala_highlands",
+    "biome": "highland"
+  },
+  {
+    "id": "K029003",
+    "row": 29,
+    "col": 3,
+    "x_km": 3.5,
+    "y_km": 29.5,
+    "region": "kivala_highlands",
+    "biome": "highland"
+  },
+  {
+    "id": "K029004",
+    "row": 29,
+    "col": 4,
+    "x_km": 4.5,
+    "y_km": 29.5,
+    "region": "kivala_highlands",
+    "biome": "highland"
+  },
+  {
+    "id": "K029005",
+    "row": 29,
+    "col": 5,
+    "x_km": 5.5,
+    "y_km": 29.5,
+    "region": "kivala_highlands",
+    "biome": "highland"
+  },
+  {
+    "id": "K029006",
+    "row": 29,
+    "col": 6,
+    "x_km": 6.5,
+    "y_km": 29.5,
+    "region": "kivala_highlands",
+    "biome": "highland"
+  },
+  {
+    "id": "K029007",
+    "row": 29,
+    "col": 7,
+    "x_km": 7.5,
+    "y_km": 29.5,
+    "region": "kivala_highlands",
+    "biome": "highland"
+  },
+  {
+    "id": "K029008",
+    "row": 29,
+    "col": 8,
+    "x_km": 8.5,
+    "y_km": 29.5,
+    "region": "kivala_highlands",
+    "biome": "highland"
+  },
+  {
+    "id": "K029009",
+    "row": 29,
+    "col": 9,
+    "x_km": 9.5,
+    "y_km": 29.5,
+    "region": "kivala_highlands",
+    "biome": "highland"
+  },
+  {
+    "id": "K029010",
+    "row": 29,
+    "col": 10,
+    "x_km": 10.5,
+    "y_km": 29.5,
+    "region": "kivala_highlands",
+    "biome": "highland"
+  },
+  {
+    "id": "K029011",
+    "row": 29,
+    "col": 11,
+    "x_km": 11.5,
+    "y_km": 29.5,
+    "region": "kivala_highlands",
+    "biome": "highland"
+  },
+  {
+    "id": "K029012",
+    "row": 29,
+    "col": 12,
+    "x_km": 12.5,
+    "y_km": 29.5,
+    "region": "kivala_highlands",
+    "biome": "highland"
+  },
+  {
+    "id": "K029013",
+    "row": 29,
+    "col": 13,
+    "x_km": 13.5,
+    "y_km": 29.5,
+    "region": "kivala_highlands",
+    "biome": "highland"
+  },
+  {
+    "id": "K029014",
+    "row": 29,
+    "col": 14,
+    "x_km": 14.5,
+    "y_km": 29.5,
+    "region": "kivala_highlands",
+    "biome": "highland"
+  },
+  {
+    "id": "K029015",
+    "row": 29,
+    "col": 15,
+    "x_km": 15.5,
+    "y_km": 29.5,
+    "region": "kivala_highlands",
+    "biome": "highland"
+  },
+  {
+    "id": "K029016",
+    "row": 29,
+    "col": 16,
+    "x_km": 16.5,
+    "y_km": 29.5,
+    "region": "kivala_highlands",
+    "biome": "highland"
+  },
+  {
+    "id": "K029017",
+    "row": 29,
+    "col": 17,
+    "x_km": 17.5,
+    "y_km": 29.5,
+    "region": "kivala_highlands",
+    "biome": "highland"
+  },
+  {
+    "id": "K029018",
+    "row": 29,
+    "col": 18,
+    "x_km": 18.5,
+    "y_km": 29.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K029019",
+    "row": 29,
+    "col": 19,
+    "x_km": 19.5,
+    "y_km": 29.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K029020",
+    "row": 29,
+    "col": 20,
+    "x_km": 20.5,
+    "y_km": 29.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K029021",
+    "row": 29,
+    "col": 21,
+    "x_km": 21.5,
+    "y_km": 29.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K029022",
+    "row": 29,
+    "col": 22,
+    "x_km": 22.5,
+    "y_km": 29.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K029023",
+    "row": 29,
+    "col": 23,
+    "x_km": 23.5,
+    "y_km": 29.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K029024",
+    "row": 29,
+    "col": 24,
+    "x_km": 24.5,
+    "y_km": 29.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K029025",
+    "row": 29,
+    "col": 25,
+    "x_km": 25.5,
+    "y_km": 29.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K029026",
+    "row": 29,
+    "col": 26,
+    "x_km": 26.5,
+    "y_km": 29.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K029027",
+    "row": 29,
+    "col": 27,
+    "x_km": 27.5,
+    "y_km": 29.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K029028",
+    "row": 29,
+    "col": 28,
+    "x_km": 28.5,
+    "y_km": 29.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  },
+  {
+    "id": "K029029",
+    "row": 29,
+    "col": 29,
+    "x_km": 29.5,
+    "y_km": 29.5,
+    "region": "iron_ridge",
+    "biome": "montane"
+  }
+]

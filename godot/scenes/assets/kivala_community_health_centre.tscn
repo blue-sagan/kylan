@@ -1,0 +1,81 @@
+[gd_scene load_steps=14 format=3]
+
+[ext_resource type="PackedScene" path="res://assets/architecture/kivala_health_centre/kivala_community_health_centre.glb" id="1_model"]
+[ext_resource type="PackedScene" path="res://assets/architecture/kivala_health_centre/kivala_community_health_centre_lod1.glb" id="2_lod1"]
+[ext_resource type="Script" path="res://scripts/health_centre_lod.gd" id="3_lod_controller"]
+
+[sub_resource type="BoxShape3D" id="Foundation"]
+size = Vector3(11.6, 0.36, 9.2)
+[sub_resource type="BoxShape3D" id="SideBay"]
+size = Vector3(0.18, 3.35, 0.7)
+[sub_resource type="BoxShape3D" id="SideLintel"]
+size = Vector3(0.18, 0.95, 1.3)
+[sub_resource type="BoxShape3D" id="SideSill"]
+size = Vector3(0.18, 1.35, 1.3)
+[sub_resource type="BoxShape3D" id="FrontPier"]
+size = Vector3(2.8, 3.2, 0.18)
+[sub_resource type="BoxShape3D" id="FrontLintel"]
+size = Vector3(5.2, 0.5, 0.18)
+[sub_resource type="BoxShape3D" id="RearWall"]
+size = Vector3(5.8, 3.35, 0.18)
+[sub_resource type="BoxShape3D" id="Partition"]
+size = Vector3(0.14, 2.75, 5.6)
+
+[node name="KivalaCommunityHealthCentre" type="Node3D"]
+metadata/asset_id = "KYL-ARCH-CIVIC-HEALTH-001"
+metadata/entrance_clear_width_m = 2.2
+metadata/accessible_ramp = true
+metadata/asset_category = "civic/health"
+[node name="Visual" type="Node3D" parent="."]
+script = ExtResource("3_lod_controller")
+[node name="LOD0" parent="Visual" instance=ExtResource("1_model")]
+[node name="LOD1" parent="Visual" instance=ExtResource("2_lod1")]
+[node name="Collision" type="StaticBody3D" parent="."]
+[node name="Foundation" type="CollisionShape3D" parent="Collision"]
+position = Vector3(0, 0.18, 0)
+shape = SubResource("Foundation")
+[node name="LeftSideBayA" type="CollisionShape3D" parent="Collision"]
+position = Vector3(-5.34, 1.85, -3.65)
+shape = SubResource("SideBay")
+[node name="RightSideBayA" type="CollisionShape3D" parent="Collision"]
+position = Vector3(5.34, 1.85, -3.65)
+shape = SubResource("SideBay")
+[node name="LeftSideBayB" type="CollisionShape3D" parent="Collision"]
+position = Vector3(-5.34, 1.85, -1.58)
+shape = SubResource("SideBay")
+[node name="RightSideBayB" type="CollisionShape3D" parent="Collision"]
+position = Vector3(5.34, 1.85, -1.58)
+shape = SubResource("SideBay")
+[node name="LeftSideBayC" type="CollisionShape3D" parent="Collision"]
+position = Vector3(-5.34, 1.85, 0.60)
+shape = SubResource("SideBay")
+[node name="RightSideBayC" type="CollisionShape3D" parent="Collision"]
+position = Vector3(5.34, 1.85, 0.60)
+shape = SubResource("SideBay")
+[node name="LeftSideBayD" type="CollisionShape3D" parent="Collision"]
+position = Vector3(-5.34, 1.85, 3.15)
+shape = SubResource("SideBay")
+[node name="RightSideBayD" type="CollisionShape3D" parent="Collision"]
+position = Vector3(5.34, 1.85, 3.15)
+shape = SubResource("SideBay")
+[node name="FrontLeftPier" type="CollisionShape3D" parent="Collision"]
+position = Vector3(-4.0, 1.8, -3.98)
+shape = SubResource("FrontPier")
+[node name="FrontRightPier" type="CollisionShape3D" parent="Collision"]
+position = Vector3(4.0, 1.8, -3.98)
+shape = SubResource("FrontPier")
+[node name="FrontLintel" type="CollisionShape3D" parent="Collision"]
+position = Vector3(0, 3.15, -3.98)
+shape = SubResource("FrontLintel")
+[node name="RearLeftWall" type="CollisionShape3D" parent="Collision"]
+position = Vector3(-2.5, 1.85, 3.98)
+shape = SubResource("RearWall")
+[node name="RearRightWall" type="CollisionShape3D" parent="Collision"]
+position = Vector3(3.7, 1.85, 3.98)
+shape = SubResource("RearWall")
+[node name="WestPartition" type="CollisionShape3D" parent="Collision"]
+position = Vector3(-1.8, 1.75, 1.05)
+shape = SubResource("Partition")
+[node name="EastPartition" type="CollisionShape3D" parent="Collision"]
+position = Vector3(1.8, 1.75, 1.05)
+shape = SubResource("Partition")

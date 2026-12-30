@@ -1,0 +1,172 @@
+[gd_scene load_steps=8 format=3]
+
+[ext_resource type="PackedScene" path="res://assets/vehicles/kivala_executive_suv/kivala_executive_suv_body.glb" id="1_body"]
+[ext_resource type="PackedScene" path="res://assets/vehicles/kivala_executive_suv/kivala_executive_suv_body_lod1.glb" id="2_body_lod1"]
+[ext_resource type="PackedScene" path="res://assets/vehicles/kivala_executive_suv/kivala_executive_suv_wheel.glb" id="3_wheel"]
+[ext_resource type="Script" path="res://scripts/kivala_executive_suv_controller.gd" id="4_controller"]
+
+[sub_resource type="BoxShape3D" id="Box_chassis"]
+size = Vector3(2.05, 1.25, 4.5)
+
+[sub_resource type="StandardMaterial3D" id="WheelLOD_Rubber"]
+albedo_color = Color(0.025, 0.028, 0.03, 1)
+metallic = 0.0
+roughness = 0.92
+
+[sub_resource type="CylinderMesh" id="WheelLOD_Cylinder"]
+material = SubResource("WheelLOD_Rubber")
+height = 0.13
+radial_segments = 16
+rings = 1
+radius = 0.437
+
+[node name="KivalaExecutiveSUV" type="VehicleBody3D" groups=["drivable_vehicles"]]
+mass = 2150.0
+linear_damp = 0.16
+angular_damp = 0.85
+script = ExtResource("4_controller")
+metadata/asset_id = "KYL-VEH-LUX-SUV-001"
+metadata/vehicle_brand = "Kivala Motors"
+metadata/vehicle_model = "Executive LX 7-seat SUV"
+
+[node name="Collision" type="CollisionShape3D" parent="."]
+position = Vector3(0, 0.93, 0)
+shape = SubResource("Box_chassis")
+
+[node name="BodyVisual" parent="." instance=ExtResource("1_body")]
+scale = Vector3(2.5, 2.5, 2.5)
+
+[node name="BodyVisualLOD1" parent="." instance=ExtResource("2_body_lod1")]
+scale = Vector3(2.5, 2.5, 2.5)
+
+[node name="FrontLeftWheel" type="VehicleWheel3D" parent="."]
+position = Vector3(-0.868, 0.43, -1.49)
+wheel_radius = 0.437
+wheel_rest_length = 0.2
+suspension_travel = 0.25
+suspension_stiffness = 28.0
+damping_compression = 4.6
+damping_relaxation = 4.6
+wheel_friction_slip = 3.1
+wheel_roll_influence = 0.12
+use_as_traction = true
+use_as_steering = true
+
+[node name="WheelVisual" parent="FrontLeftWheel" instance=ExtResource("3_wheel")]
+scale = Vector3(2.5, 2.5, 2.5)
+
+[node name="WheelVisualLOD1" type="Node3D" parent="FrontLeftWheel"]
+rotation_degrees = Vector3(0, 0, 90)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="FrontLeftWheel/WheelVisualLOD1"]
+mesh = SubResource("WheelLOD_Cylinder")
+
+[node name="FrontRightWheel" type="VehicleWheel3D" parent="."]
+position = Vector3(0.868, 0.43, -1.49)
+wheel_radius = 0.437
+wheel_rest_length = 0.2
+suspension_travel = 0.25
+suspension_stiffness = 28.0
+damping_compression = 4.6
+damping_relaxation = 4.6
+wheel_friction_slip = 3.1
+wheel_roll_influence = 0.12
+use_as_traction = true
+use_as_steering = true
+
+[node name="WheelVisual" parent="FrontRightWheel" instance=ExtResource("3_wheel")]
+scale = Vector3(2.5, 2.5, 2.5)
+
+[node name="WheelVisualLOD1" type="Node3D" parent="FrontRightWheel"]
+rotation_degrees = Vector3(0, 0, 90)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="FrontRightWheel/WheelVisualLOD1"]
+mesh = SubResource("WheelLOD_Cylinder")
+
+[node name="RearLeftWheel" type="VehicleWheel3D" parent="."]
+position = Vector3(-0.868, 0.43, 1.49)
+wheel_radius = 0.437
+wheel_rest_length = 0.2
+suspension_travel = 0.25
+suspension_stiffness = 28.0
+damping_compression = 4.6
+damping_relaxation = 4.6
+wheel_friction_slip = 3.1
+wheel_roll_influence = 0.12
+use_as_traction = true
+use_as_steering = false
+
+[node name="WheelVisual" parent="RearLeftWheel" instance=ExtResource("3_wheel")]
+scale = Vector3(2.5, 2.5, 2.5)
+
+[node name="WheelVisualLOD1" type="Node3D" parent="RearLeftWheel"]
+rotation_degrees = Vector3(0, 0, 90)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="RearLeftWheel/WheelVisualLOD1"]
+mesh = SubResource("WheelLOD_Cylinder")
+
+[node name="RearRightWheel" type="VehicleWheel3D" parent="."]
+position = Vector3(0.868, 0.43, 1.49)
+wheel_radius = 0.437
+wheel_rest_length = 0.2
+suspension_travel = 0.25
+suspension_stiffness = 28.0
+damping_compression = 4.6
+damping_relaxation = 4.6
+wheel_friction_slip = 3.1
+wheel_roll_influence = 0.12
+use_as_traction = true
+use_as_steering = false
+
+[node name="WheelVisual" parent="RearRightWheel" instance=ExtResource("3_wheel")]
+scale = Vector3(2.5, 2.5, 2.5)
+
+[node name="WheelVisualLOD1" type="Node3D" parent="RearRightWheel"]
+rotation_degrees = Vector3(0, 0, 90)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="RearRightWheel/WheelVisualLOD1"]
+mesh = SubResource("WheelLOD_Cylinder")
+
+[node name="CameraRig" type="SpringArm3D" parent="."]
+position = Vector3(0, 2.65, 0.55)
+rotation_degrees = Vector3(0, 180, 0)
+spring_length = 6.5
+collision_mask = 1
+
+[node name="Camera3D" type="Camera3D" parent="CameraRig"]
+current = false
+fov = 74.0
+
+[node name="Headlights" type="Node3D" parent="."]
+
+[node name="LeftHeadlight" type="SpotLight3D" parent="Headlights"]
+position = Vector3(-0.82, 1.2, -2.22)
+light_color = Color(1, 0.9, 0.72, 1)
+light_energy = 2.0
+spot_range = 36.0
+spot_angle = 34.0
+shadow_enabled = false
+
+[node name="RightHeadlight" type="SpotLight3D" parent="Headlights"]
+position = Vector3(0.82, 1.2, -2.22)
+light_color = Color(1, 0.9, 0.72, 1)
+light_energy = 2.0
+spot_range = 36.0
+spot_angle = 34.0
+shadow_enabled = false
+
+[node name="BrakeLights" type="Node3D" parent="."]
+
+[node name="LeftBrakeLight" type="OmniLight3D" parent="BrakeLights"]
+position = Vector3(-0.78, 1.15, 2.25)
+light_color = Color(0.9, 0.015, 0.01, 1)
+light_energy = 0.9
+omni_range = 4.0
+shadow_enabled = false
+
+[node name="RightBrakeLight" type="OmniLight3D" parent="BrakeLights"]
+position = Vector3(0.78, 1.15, 2.25)
+light_color = Color(0.9, 0.015, 0.01, 1)
+light_energy = 0.9
+omni_range = 4.0
+shadow_enabled = false

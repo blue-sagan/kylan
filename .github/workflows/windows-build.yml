@@ -1,0 +1,168 @@
+name: KYLAN Windows Build
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - "deploy/**"
+    paths:
+      - "godot/**"
+      - "rust/**"
+      - "world/**"
+      - "tests/**"
+      - "build.ps1"
+      - ".github/workflows/windows-build.yml"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: kylan-windows-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  windows-build:
+    runs-on: windows-latest
+    timeout-minutes: 90
+    steps:
+      - name: Checkout source
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Set up Rust
+        uses: dtolnay/rust-toolchain@stable
+
+      - name: Cache Rust dependencies
+        uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: rust
+
+      - name: Download Godot 4.8
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = "Stop"
+          $version = "4.8-stable"
+          $base = "https://github.com/godotengine/godot/releases/download/$version"
+          $work = Join-Path $env:RUNNER_TEMP "godot-4.8"
+          New-Item -ItemType Directory -Force -Path $work | Out-Null
+          Invoke-WebRequest "$base/Godot_v4.8-stable_win64_console.exe.zip" -OutFile "$work/godot.zip"
+          Expand-Archive "$work/godot.zip" -DestinationPath "$work/bin" -Force
+          $exe = Get-ChildItem "$work/bin" -Filter "Godot_v4.8-stable_win64_console.exe" -Recurse | Select-Object -First 1
+          if (-not $exe) { throw "Godot 4.8 console executable was not found in the release archive." }
+          "GODOT_EXE=$($exe.FullName)" | Out-File -FilePath $env:GITHUB_ENV -Append -Encoding utf8
+
+      - name: Install Godot 4.8 export templates
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = "Stop"
+          $url = "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_export_templates.tpz"
+          $archive = Join-Path $env:RUNNER_TEMP "godot-templates.tpz"
+          $extract = Join-Path $env:RUNNER_TEMP "godot-templates"
+          Invoke-WebRequest $url -OutFile $archive
+          Expand-Archive $archive -DestinationPath $extract -Force
+          $templateRoot = Join-Path $env:APPDATA "Godot\export_templates\4.8.stable"
+          New-Item -ItemType Directory -Force -Path $templateRoot | Out-Null
+          $source = Join-Path $extract "templates"
+          if (-not (Test-Path $source)) { throw "Godot export templates archive has no templates directory." }
+          Copy-Item (Join-Path $source "*") $templateRoot -Recurse -Force
+
+      - name: Fetch locked Rust dependencies
+        working-directory: rust
+        run: cargo fetch --locked
+
+      - name: Build debug GDExtension for verification
+        working-directory: rust
+        run: cargo build --locked
+
+      - name: Import Godot project resources
+        shell: pwsh
+        run: |
+          & $env:GODOT_EXE --headless --editor --path godot --quit
+          if ($LASTEXITCODE -ne 0) { throw "Godot resource import failed with exit code $LASTEXITCODE." }
+
+      - name: Run project verification suite
+        shell: pwsh
+        run: |
+          & .\build.ps1 -GodotExe $env:GODOT_EXE
+          if ($LASTEXITCODE -ne 0) { throw "KYLAN verification suite failed." }
+
+      - name: Build optimized Rust GDExtension
+        working-directory: rust
+        run: cargo build --release --locked
+
+      - name: Prepare Windows export
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = "Stop"
+          $bin = Join-Path $PWD "godot\bin"
+          New-Item -ItemType Directory -Force -Path $bin | Out-Null
+          Copy-Item "rust\target\release\kylan_game.dll" (Join-Path $bin "kylan_game.dll") -Force
+          $manifest = "godot\kylan.gdextension"
+          $content = Get-Content $manifest -Raw
+          $content = $content.Replace('windows.release.x86_64 = "res://../rust/target/release/kylan_game.dll"', 'windows.release.x86_64 = "res://bin/kylan_game.dll"')
+          Set-Content -Path $manifest -Value $content -Encoding utf8
+          if (-not (Select-String -Path $manifest -SimpleMatch 'windows.release.x86_64 = "res://bin/kylan_game.dll"' -Quiet)) {
+            throw "Release GDExtension export path was not updated."
+          }
+          $preset = @"
+          [preset.0]
+          name="Windows Desktop"
+          platform="Windows Desktop"
+          runnable=true
+          dedicated_server=false
+          custom_features=""
+          export_filter="all_resources"
+          include_filter=""
+          exclude_filter=""
+          export_path="build/KYLAN.exe"
+          encryption_include_filters=""
+          encryption_exclude_filters=""
+          encrypt_pck=false
+          encrypt_directory=false
+
+          [preset.0.options]
+          custom_template/debug=""
+          custom_template/release=""
+          debug/export_console_wrapper=1
+          binary_format/architecture="x86_64"
+          texture_format/bptc=false
+          texture_format/s3tc=true
+          texture_format/etc=false
+          texture_format/etc2=false
+          texture_format/no_bptc_fallbacks=true
+          "@
+          Set-Content -Path "godot\export_presets.cfg" -Value $preset -Encoding utf8
+          New-Item -ItemType Directory -Force -Path "godot\build" | Out-Null
+
+      - name: Export KYLAN for Windows
+        shell: pwsh
+        run: |
+          & $env:GODOT_EXE --headless --path godot --export-release "Windows Desktop" godot/build/KYLAN.exe
+          if ($LASTEXITCODE -ne 0) { throw "Windows export failed with exit code $LASTEXITCODE." }
+          if (-not (Test-Path "godot\build\KYLAN.exe")) { throw "KYLAN.exe was not produced." }
+          if (-not (Test-Path "godot\build\KYLAN.pck")) { throw "KYLAN.pck was not produced." }
+
+      - name: Package release
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = "Stop"
+          $readme = @"
+          KYLAN: Shadows of Kivala
+          Windows 64-bit build produced by GitHub Actions.
+          Run KYLAN.exe from this folder. Keep KYLAN.pck beside the executable.
+          This is a development build; final compatibility and performance checks must be completed on the target Intel UHD 620 / 8 GB PC.
+          "@
+          Set-Content -Path "godot\build\README.txt" -Value $readme -Encoding utf8
+          Compress-Archive -Path "godot\build\KYLAN.exe","godot\build\KYLAN.pck","godot\build\README.txt" -DestinationPath "KYLAN-Windows-x86_64.zip" -Force
+
+      - name: Upload Windows build artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: KYLAN-Windows-x86_64
+          path: KYLAN-Windows-x86_64.zip
+          if-no-files-found: error
+          retention-days: 30

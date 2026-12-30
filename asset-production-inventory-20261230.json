@@ -1,0 +1,18 @@
+﻿{
+    "generated_at":  "2026-12-30T10:45:02.5645632+03:00",
+    "asset_id":  "KYL-VEH-MINIBUS-001",
+    "name":  "Mwangaza 14-seat Commuter",
+    "blend_source_exists":  true,
+    "glb_exports":  3,
+    "texture_maps":  22,
+    "preview_exists":  true,
+    "godot_scene_exists":  true,
+    "main_scene_deployment_integrated":  true,
+    "dedicated_godot_tests":  3,
+    "full_verification_godot_tests":  72,
+    "full_verification_python_checks":  3,
+    "full_verification_rust_checks":  2,
+    "full_verification_failures":  0,
+    "full_verification_success":  true,
+    "verification_log":  "verification-after-minibus-20261230.log"
+}

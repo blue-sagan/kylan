@@ -1,0 +1,46 @@
+[gd_scene load_steps=7 format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/assets/wildlife/african_lion_cc0.tscn" id="1_lion"]
+[ext_resource type="Script" path="res://tests/african_lion_cc0_showcase.gd" id="2_camera"]
+
+[sub_resource type="Environment" id="Environment_showcase"]
+background_mode = 1
+background_color = Color(0.12, 0.16, 0.18, 1)
+ambient_light_source = 1
+ambient_light_color = Color(0.72, 0.76, 0.78, 1)
+ambient_light_energy = 1.15
+
+[sub_resource type="PlaneMesh" id="Ground_mesh"]
+size = Vector2(40, 40)
+
+[sub_resource type="StandardMaterial3D" id="Ground_material"]
+albedo_color = Color(0.27, 0.29, 0.24, 1)
+roughness = 0.92
+
+[node name="AfricanLionCC0Showcase" type="Node3D"]
+script = ExtResource("2_camera")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_showcase")
+
+[node name="Ground" type="MeshInstance3D" parent="."]
+mesh = SubResource("Ground_mesh")
+material_override = SubResource("Ground_material")
+
+[node name="KeyLight" type="DirectionalLight3D" parent="."]
+rotation_degrees = Vector3(-48, -28, 0)
+light_energy = 1.8
+shadow_enabled = false
+
+[node name="FillLight" type="OmniLight3D" parent="."]
+position = Vector3(3, 4, 5)
+light_energy = 2.2
+omni_range = 18.0
+shadow_enabled = false
+
+[node name="Camera3D" type="Camera3D" parent="."]
+position = Vector3(2.8, 2.2, 3.5)
+fov = 38.0
+current = true
+
+[node name="AfricanLion" parent="." instance=ExtResource("1_lion")]

@@ -1,0 +1,1058 @@
+[
+  {
+    "id": "M01_BLACKOUT_ATOLL",
+    "title": "Dead Signal",
+    "act": 1,
+    "act_title": "THE SILENT TIDE",
+    "region_label": "Kylan Atoll, Mvua Coast",
+    "region_id": "kylan_atoll_mvua_coast",
+    "characters": [
+      "Jabari",
+      "Amina (radio)",
+      "IRG contractors"
+    ],
+    "story": "An interrupted call from Amina leads Jabari to the seized coastal relay. He recovers a partial encrypted file and learns the blackout was coordinated",
+    "objectives": [
+      "Reach the relay area",
+      "restore enough local power to retrieve the stored message",
+      "recover Amina's encrypted fragment",
+      "escape the atoll and reach the mainland"
+    ],
+    "gameplay_tags": [
+      "Exploration",
+      "basic movement",
+      "observation",
+      "introductory stealth/combat option",
+      "boat handling and first-person interactions"
+    ],
+    "gameplay_description": "Exploration, basic movement, observation, introductory stealth/combat option, boat handling and first-person interactions",
+    "outcomes": [
+      {
+        "branch": "default",
+        "description": "Mainland map and Green Front lead become available. Set evidence_strength to 1"
+      }
+    ],
+    "prerequisite_mission_ids": []
+  },
+  {
+    "id": "M01B_BANDARI_CROSSING",
+    "title": "No Safe Harbor",
+    "act": 1,
+    "act_title": "THE SILENT TIDE",
+    "region_label": "Bandari, Mvua Coast",
+    "region_id": "bandari_mvua_coast",
+    "characters": [
+      "Jabari",
+      "Nuru Bakari",
+      "port workers",
+      "civilians",
+      "emergency officials"
+    ],
+    "story": "Port restrictions strand families and interrupt food deliveries. Nuru can trace a cargo record linked to the relay seizure",
+    "objectives": [
+      "Find Nuru",
+      "help a group of stranded civilians reach a safe district",
+      "recover a port ledger copy",
+      "identify the cargo contractor"
+    ],
+    "gameplay_tags": [
+      "Social exploration",
+      "driving/transport",
+      "light investigation and optional confrontation"
+    ],
+    "gameplay_description": "Social exploration, driving/transport, light investigation and optional confrontation",
+    "outcomes": [
+      {
+        "branch": "default",
+        "description": "Set civilian_trust based on rescue choice; reveal the Green Front contact"
+      }
+    ],
+    "prerequisite_mission_ids": [
+      "M01_BLACKOUT_ATOLL"
+    ]
+  },
+  {
+    "id": "M01C_GREEN_FRONT",
+    "title": "The Green Line",
+    "act": 1,
+    "act_title": "THE SILENT TIDE",
+    "region_label": "Bandari outskirts and Ranger Station approach",
+    "region_id": "bandari_outskirts_and_ranger_station_approach",
+    "characters": [
+      "Jabari",
+      "Leah Wambui",
+      "Green Front volunteers"
+    ],
+    "story": "Leah refuses to expose her network for Jabari until he proves that he will protect residents rather than use them as cover",
+    "objectives": [
+      "Locate the missing KWFS register",
+      "help relocate displaced households",
+      "bring the register to Leah"
+    ],
+    "gameplay_tags": [
+      "Tracking",
+      "navigation",
+      "dialogue",
+      "rescue and optional wildlife observation"
+    ],
+    "gameplay_description": "Tracking, navigation, dialogue, rescue and optional wildlife observation",
+    "outcomes": [
+      {
+        "branch": "default",
+        "description": "Set leah_trust and unlock the Kivu-Nyika sector"
+      }
+    ],
+    "prerequisite_mission_ids": [
+      "M01_BLACKOUT_ATOLL",
+      "M01B_BANDARI_CROSSING"
+    ]
+  },
+  {
+    "id": "M02_CANOPY_FIRE",
+    "title": "Roots & Smoke",
+    "act": 2,
+    "act_title": "ASHES IN THE CANOPY",
+    "region_label": "Tembwe Village, Kivu-Nyika Forest",
+    "region_id": "tembwe_village_kivu_nyika_forest",
+    "characters": [
+      "Jabari",
+      "Leah",
+      "Elder Njoroge",
+      "Nalia Tembwe",
+      "Red Dust members"
+    ],
+    "story": "A fire threatens village food stores and forest-edge homes. Residents report that the emergency evacuation map was altered before the fire",
+    "objectives": [
+      "Help residents reach safety",
+      "preserve the village records",
+      "identify the group that paid for the relocation notices"
+    ],
+    "gameplay_tags": [
+      "Environmental rescue",
+      "navigation",
+      "dialogue",
+      "optional combat and fire-response interactions"
+    ],
+    "gameplay_description": "Environmental rescue, navigation, dialogue, optional combat and fire-response interactions",
+    "outcomes": [
+      {
+        "branch": "default",
+        "description": "Green Front trust rises if community records and residents are protected"
+      }
+    ],
+    "prerequisite_mission_ids": [
+      "M01_BLACKOUT_ATOLL",
+      "M01B_BANDARI_CROSSING",
+      "M01C_GREEN_FRONT"
+    ]
+  },
+  {
+    "id": "M02A_ASH_LINE",
+    "title": "Smoke on the Ridge",
+    "act": 2,
+    "act_title": "ASHES IN THE CANOPY",
+    "region_label": "Tembwe boundary and Wanyaga foothills",
+    "region_id": "tembwe_boundary_and_wanyaga_foothills",
+    "characters": [
+      "Jabari",
+      "Nalia",
+      "Leah",
+      "displaced farmers"
+    ],
+    "story": "Community land records do not match the official mining survey. The player traces how the discrepancy was introduced",
+    "objectives": [
+      "Find the original land register",
+      "interview two affected households",
+      "recover a copy of the revised survey"
+    ],
+    "gameplay_tags": [
+      "Investigation",
+      "traversal",
+      "environmental storytelling and optional negotiation"
+    ],
+    "gameplay_description": "Investigation, traversal, environmental storytelling and optional negotiation",
+    "outcomes": [
+      {
+        "branch": "default",
+        "description": "Evidence strength rises; unlock land-rights testimony for the Civic Press"
+      }
+    ],
+    "prerequisite_mission_ids": [
+      "M01_BLACKOUT_ATOLL",
+      "M01B_BANDARI_CROSSING",
+      "M01C_GREEN_FRONT",
+      "M02_CANOPY_FIRE"
+    ]
+  },
+  {
+    "id": "M02B_BROKEN_BADGE",
+    "title": "Chain of Custody",
+    "act": 2,
+    "act_title": "ASHES IN THE CANOPY",
+    "region_label": "Kirinyaga Town, abandoned MP substation",
+    "region_id": "kirinyaga_town_abandoned_mp_substation",
+    "characters": [
+      "Jabari",
+      "K.C",
+      "IRG contractors"
+    ],
+    "story": "Jabari recognizes K.C.'s voice on an encrypted distress call. Their reunion is tense and interrupted by an attempt to destroy the MP arms-transfer record",
+    "objectives": [
+      "Reach the substation",
+      "help K.C. preserve the manifest",
+      "leave with the original or a verified copy"
+    ],
+    "gameplay_tags": [
+      "Investigation",
+      "companion introduction",
+      "stealth/combat choice and contextual partner interactions"
+    ],
+    "gameplay_description": "Investigation, companion introduction, stealth/combat choice and contextual partner interactions",
+    "outcomes": [
+      {
+        "branch": "default",
+        "description": "K.C. becomes a mission contact and optional companion. Set kc_trust from dialogue and player conduct; Grace backchannel becomes possible"
+      }
+    ],
+    "prerequisite_mission_ids": [
+      "M01_BLACKOUT_ATOLL",
+      "M01B_BANDARI_CROSSING",
+      "M01C_GREEN_FRONT",
+      "M02_CANOPY_FIRE",
+      "M02A_ASH_LINE"
+    ]
+  },
+  {
+    "id": "M03_FATHERS_LEDGER",
+    "title": "Ghost of 2021",
+    "act": 2,
+    "act_title": "ASHES IN THE CANOPY",
+    "region_label": "Solis Plateau and Wanyaga Rail Depot",
+    "region_id": "solis_plateau_and_wanyaga_rail_depot",
+    "characters": [
+      "Jabari",
+      "K.C",
+      "Colonel Grace Oduor",
+      "Loyalty Guard officers"
+    ],
+    "story": "Samuel's field journal is believed to be stored with a rail survey ledger. K.C. identifies a discrepancy in the transfer record",
+    "objectives": [
+      "Locate the correct archive",
+      "recover Samuel's journal",
+      "decide how to treat detained officers who were following orders"
+    ],
+    "gameplay_tags": [
+      "Investigation",
+      "rail-yard traversal",
+      "dialogue choice and optional non-lethal resolution"
+    ],
+    "gameplay_description": "Investigation, rail-yard traversal, dialogue choice and optional non-lethal resolution",
+    "outcomes": [
+      {
+        "branch": "default",
+        "description": "Set grace_trust and kc_trust. Reveal that Samuel documented illegal sampling in 2021"
+      }
+    ],
+    "prerequisite_mission_ids": [
+      "M01_BLACKOUT_ATOLL",
+      "M01B_BANDARI_CROSSING",
+      "M01C_GREEN_FRONT",
+      "M02_CANOPY_FIRE",
+      "M02A_ASH_LINE",
+      "M02B_BROKEN_BADGE"
+    ]
+  },
+  {
+    "id": "M03A_THE_WITNESS",
+    "title": "A Name in the Dust",
+    "act": 2,
+    "act_title": "ASHES IN THE CANOPY",
+    "region_label": "Wanyaga Highlands, seasonal workers' settlement",
+    "region_id": "wanyaga_highlands_seasonal_workers_settlement",
+    "characters": [
+      "Jabari",
+      "K.C",
+      "former records clerk",
+      "Leah"
+    ],
+    "story": "A clerk can identify the official who altered Samuel's case file, but fears becoming the next scapegoat",
+    "objectives": [
+      "Find the clerk",
+      "establish credibility",
+      "protect the testimony",
+      "preserve a second copy with legal aid"
+    ],
+    "gameplay_tags": [
+      "Search",
+      "dialogue",
+      "escort and evidence handling"
+    ],
+    "gameplay_description": "Search, dialogue, escort and evidence handling",
+    "outcomes": [
+      {
+        "branch": "default",
+        "description": "Increase evidence_strength and witness_protection. If mishandled, the clerk withdraws and evidence remains corroborative rather than direct"
+      }
+    ],
+    "prerequisite_mission_ids": [
+      "M01_BLACKOUT_ATOLL",
+      "M01B_BANDARI_CROSSING",
+      "M01C_GREEN_FRONT",
+      "M02_CANOPY_FIRE",
+      "M02A_ASH_LINE",
+      "M02B_BROKEN_BADGE",
+      "M03_FATHERS_LEDGER"
+    ]
+  },
+  {
+    "id": "M03B_STATION_FOUR",
+    "title": "Old Growth",
+    "act": 2,
+    "act_title": "ASHES IN THE CANOPY",
+    "region_label": "Ranger Station 4, Kivu-Nyika",
+    "region_id": "ranger_station_4_kivu_nyika",
+    "characters": [
+      "Jabari",
+      "Leah",
+      "Pendo Akinyi",
+      "Elder Njoroge"
+    ],
+    "story": "Ecological monitoring data reveals that new access routes have fractured wildlife corridors and threaten water sources",
+    "objectives": [
+      "Recover monitoring drives",
+      "compare them with community land records",
+      "decide whether to publish immediately or wait for corroboration"
+    ],
+    "gameplay_tags": [
+      "Wildlife observation",
+      "exploration",
+      "scanning/collection and dialogue"
+    ],
+    "gameplay_description": "Wildlife observation, exploration, scanning/collection and dialogue",
+    "outcomes": [
+      {
+        "branch": "default",
+        "description": "Add ecological evidence to evidence_strength; adjust leah_trust and tariq_trust"
+      }
+    ],
+    "prerequisite_mission_ids": [
+      "M01_BLACKOUT_ATOLL",
+      "M01B_BANDARI_CROSSING",
+      "M01C_GREEN_FRONT",
+      "M02_CANOPY_FIRE",
+      "M02A_ASH_LINE",
+      "M02B_BROKEN_BADGE",
+      "M03_FATHERS_LEDGER",
+      "M03A_THE_WITNESS"
+    ]
+  },
+  {
+    "id": "M04_SPLIT_FREQUENCY",
+    "title": "The Hard Choice",
+    "act": 3,
+    "act_title": "SIGNALS IN THE STATIC",
+    "region_label": "Mawingu safehouse, Broadcast Hill and Quarry 9 lead",
+    "region_id": "mawingu_safehouse_broadcast_hill_and_quarry_9_lead",
+    "characters": [
+      "Jabari",
+      "K.C",
+      "Tariq",
+      "Amina (remote)",
+      "IRG"
+    ],
+    "story": "Tariq can broadcast a verified portion of the evidence, but Amina's transfer is imminent. The player decides which need comes first",
+    "objectives": [
+      "Choose the immediate priority",
+      "complete the selected objective",
+      "protect the evidence chain"
+    ],
+    "gameplay_tags": [
+      "Branching mission",
+      "time pressure used for narrative urgency rather than punitive precision",
+      "radio/communications interactions"
+    ],
+    "gameplay_description": "Branching mission, time pressure used for narrative urgency rather than punitive precision, radio/communications interactions",
+    "outcomes": [
+      {
+        "branch": "A",
+        "description": "Rescue Amina first; set amina_saved=true and broadcast_live=false initially. Tariq's network requires a later rebuild"
+      },
+      {
+        "branch": "B",
+        "description": "Protect the broadcast first; set broadcast_live=true and amina_location=\"moved\"; unlock M04D for Amina's later recovery"
+      }
+    ],
+    "prerequisite_mission_ids": [
+      "M01_BLACKOUT_ATOLL",
+      "M01B_BANDARI_CROSSING",
+      "M01C_GREEN_FRONT",
+      "M02_CANOPY_FIRE",
+      "M02A_ASH_LINE",
+      "M02B_BROKEN_BADGE",
+      "M03_FATHERS_LEDGER",
+      "M03A_THE_WITNESS",
+      "M03B_STATION_FOUR"
+    ]
+  },
+  {
+    "id": "M04A_MISSING_VOTES",
+    "title": "Paper Republic",
+    "act": 3,
+    "act_title": "SIGNALS IN THE STATIC",
+    "region_label": "Mawingu Capital District",
+    "region_id": "mawingu_capital_district",
+    "characters": [
+      "Jabari",
+      "Tariq",
+      "Amara Dube",
+      "Biko Matenje"
+    ],
+    "story": "Altered parliamentary records reveal that the Emergency Council exceeded its lawful mandate",
+    "objectives": [
+      "Recover independent records",
+      "protect the clerk who copied them",
+      "deliver verified copies to Amara"
+    ],
+    "gameplay_tags": [
+      "Urban exploration",
+      "social stealth",
+      "document collection and dialogue"
+    ],
+    "gameplay_description": "Urban exploration, social stealth, document collection and dialogue",
+    "outcomes": [
+      {
+        "branch": "default",
+        "description": "Increase constitutional_evidence and civic_trust"
+      }
+    ],
+    "prerequisite_mission_ids": [
+      "M01_BLACKOUT_ATOLL",
+      "M01B_BANDARI_CROSSING",
+      "M01C_GREEN_FRONT",
+      "M02_CANOPY_FIRE",
+      "M02A_ASH_LINE",
+      "M02B_BROKEN_BADGE",
+      "M03_FATHERS_LEDGER",
+      "M03A_THE_WITNESS",
+      "M03B_STATION_FOUR",
+      "M04_SPLIT_FREQUENCY"
+    ]
+  },
+  {
+    "id": "M04B_DEAD_CURRENT",
+    "title": "Dead Current",
+    "act": 3,
+    "act_title": "SIGNALS IN THE STATIC",
+    "region_label": "Lake Kivo Rift and Kivo Ferry Port",
+    "region_id": "lake_kivo_rift_and_kivo_ferry_port",
+    "characters": [
+      "Jabari",
+      "K.C",
+      "Nuru's contact",
+      "fishing families"
+    ],
+    "story": "Shipping and power logs show that contractor-controlled communications were used to conceal the movement of equipment during the blackout",
+    "objectives": [
+      "Trace the shipping record",
+      "recover a damaged equipment log",
+      "help restore a civilian ferry service"
+    ],
+    "gameplay_tags": [
+      "Boat travel",
+      "environmental exploration",
+      "investigation and rescue"
+    ],
+    "gameplay_description": "Boat travel, environmental exploration, investigation and rescue",
+    "outcomes": [
+      {
+        "branch": "default",
+        "description": "Increase evidence_strength and civilian_trust"
+      }
+    ],
+    "prerequisite_mission_ids": [
+      "M01_BLACKOUT_ATOLL",
+      "M01B_BANDARI_CROSSING",
+      "M01C_GREEN_FRONT",
+      "M02_CANOPY_FIRE",
+      "M02A_ASH_LINE",
+      "M02B_BROKEN_BADGE",
+      "M03_FATHERS_LEDGER",
+      "M03A_THE_WITNESS",
+      "M03B_STATION_FOUR",
+      "M04_SPLIT_FREQUENCY",
+      "M04A_MISSING_VOTES"
+    ]
+  },
+  {
+    "id": "M04C_BELOW_THE_LEASE",
+    "title": "Below the Lease",
+    "act": 3,
+    "act_title": "SIGNALS IN THE STATIC",
+    "region_label": "Quarry 9, Ndovu Industrial Basin",
+    "region_id": "quarry_9_ndovu_industrial_basin",
+    "characters": [
+      "Jabari",
+      "K.C",
+      "Helena Voss",
+      "IRG supervisors"
+    ],
+    "story": "The original extraction lease reveals disputed land boundaries, unusual indemnity clauses and a corporate warning that was withheld from the public",
+    "objectives": [
+      "Find the lease archive",
+      "verify the contract chain",
+      "secure copies for legal aid and the press"
+    ],
+    "gameplay_tags": [
+      "Multi-route infiltration or negotiated access",
+      "document verification and environmental navigation"
+    ],
+    "gameplay_description": "Multi-route infiltration or negotiated access, document verification and environmental navigation",
+    "outcomes": [
+      {
+        "branch": "default",
+        "description": "Set corporate_evidence=true and expose the conflict between Voss, Karanja and Vance"
+      }
+    ],
+    "prerequisite_mission_ids": [
+      "M01_BLACKOUT_ATOLL",
+      "M01B_BANDARI_CROSSING",
+      "M01C_GREEN_FRONT",
+      "M02_CANOPY_FIRE",
+      "M02A_ASH_LINE",
+      "M02B_BROKEN_BADGE",
+      "M03_FATHERS_LEDGER",
+      "M03A_THE_WITNESS",
+      "M03B_STATION_FOUR",
+      "M04_SPLIT_FREQUENCY",
+      "M04A_MISSING_VOTES",
+      "M04B_DEAD_CURRENT"
+    ]
+  },
+  {
+    "id": "M04D_THE_LAST_TRANSMISSION",
+    "title": "Voice Under Water",
+    "act": 3,
+    "act_title": "SIGNALS IN THE STATIC",
+    "region_label": "Lake Kivo service site and Tana-Kivala engineering annex",
+    "region_id": "lake_kivo_service_site_and_tana_kivala_engineering_annex",
+    "characters": [
+      "Jabari",
+      "Amina",
+      "K.C",
+      "Dr. Elias Mbeki"
+    ],
+    "story": "If Amina was moved after M04, this mission follows the remaining record trail and secures her testimony. If she was already rescued, she leads the team through verification of dam records and a safe handover to independent engineers",
+    "objectives": [
+      "Locate Amina or her verified engineering archive",
+      "preserve the dam evidence",
+      "agree on safeguards for essential services"
+    ],
+    "gameplay_tags": [
+      "Investigation",
+      "environmental traversal",
+      "rescue or engineering puzzle interactions"
+    ],
+    "gameplay_description": "Investigation, environmental traversal, rescue or engineering puzzle interactions",
+    "outcomes": [
+      {
+        "branch": "default",
+        "description": "Set amina_saved if rescue succeeds; set dam_evidence_verified=true"
+      }
+    ],
+    "prerequisite_mission_ids": [
+      "M01_BLACKOUT_ATOLL",
+      "M01B_BANDARI_CROSSING",
+      "M01C_GREEN_FRONT",
+      "M02_CANOPY_FIRE",
+      "M02A_ASH_LINE",
+      "M02B_BROKEN_BADGE",
+      "M03_FATHERS_LEDGER",
+      "M03A_THE_WITNESS",
+      "M03B_STATION_FOUR",
+      "M04_SPLIT_FREQUENCY",
+      "M04A_MISSING_VOTES",
+      "M04B_DEAD_CURRENT",
+      "M04C_BELOW_THE_LEASE"
+    ]
+  },
+  {
+    "id": "M05A_NDOVU_JUNCTION",
+    "title": "The Cost of Steel",
+    "act": 4,
+    "act_title": "FRACTURE",
+    "region_label": "Ndovu Junction",
+    "region_id": "ndovu_junction",
+    "characters": [
+      "Jabari",
+      "Amina if available",
+      "worker representatives",
+      "Amara"
+    ],
+    "story": "Worker families face displacement and service loss. Their testimony proves the lease has human consequences beyond the forest",
+    "objectives": [
+      "Document affected households",
+      "help a clinic and worker committee",
+      "secure wage and relocation records"
+    ],
+    "gameplay_tags": [
+      "Community tasks",
+      "dialogue",
+      "exploration and optional conflict avoidance"
+    ],
+    "gameplay_description": "Community tasks, dialogue, exploration and optional conflict avoidance",
+    "outcomes": [
+      {
+        "branch": "default",
+        "description": "Increase civilian_trust and worker_support"
+      }
+    ],
+    "prerequisite_mission_ids": [
+      "M01_BLACKOUT_ATOLL",
+      "M01B_BANDARI_CROSSING",
+      "M01C_GREEN_FRONT",
+      "M02_CANOPY_FIRE",
+      "M02A_ASH_LINE",
+      "M02B_BROKEN_BADGE",
+      "M03_FATHERS_LEDGER",
+      "M03A_THE_WITNESS",
+      "M03B_STATION_FOUR",
+      "M04_SPLIT_FREQUENCY",
+      "M04A_MISSING_VOTES",
+      "M04B_DEAD_CURRENT",
+      "M04C_BELOW_THE_LEASE",
+      "M04D_THE_LAST_TRANSMISSION"
+    ]
+  },
+  {
+    "id": "M05B_FUEL_FOR_THE_FIRE",
+    "title": "Fuel for the Fire",
+    "act": 4,
+    "act_title": "FRACTURE",
+    "region_label": "Ndovu–Solis road corridor",
+    "region_id": "ndovu_solis_road_corridor",
+    "characters": [
+      "Jabari",
+      "Leah",
+      "Grace's liaison",
+      "Dr. Farah"
+    ],
+    "story": "A supply convoy can support Green Front relief or a Loyalty Guard unit protecting a clinic route. The choice reveals the player's priorities",
+    "objectives": [
+      "Secure the supply manifest",
+      "choose a recipient",
+      "protect the delivery and record its public impact"
+    ],
+    "gameplay_tags": [
+      "Driving",
+      "escort",
+      "optional confrontation and branch-specific follow-up"
+    ],
+    "gameplay_description": "Driving, escort, optional confrontation and branch-specific follow-up",
+    "outcomes": [
+      {
+        "branch": "default",
+        "description": "Increase greenfront_support or loyalty_guard_support; update faction_balance"
+      }
+    ],
+    "prerequisite_mission_ids": [
+      "M01_BLACKOUT_ATOLL",
+      "M01B_BANDARI_CROSSING",
+      "M01C_GREEN_FRONT",
+      "M02_CANOPY_FIRE",
+      "M02A_ASH_LINE",
+      "M02B_BROKEN_BADGE",
+      "M03_FATHERS_LEDGER",
+      "M03A_THE_WITNESS",
+      "M03B_STATION_FOUR",
+      "M04_SPLIT_FREQUENCY",
+      "M04A_MISSING_VOTES",
+      "M04B_DEAD_CURRENT",
+      "M04C_BELOW_THE_LEASE",
+      "M04D_THE_LAST_TRANSMISSION",
+      "M05A_NDOVU_JUNCTION"
+    ]
+  },
+  {
+    "id": "M05C_SOLDIER_OATH",
+    "title": "A Soldier's Oath",
+    "act": 4,
+    "act_title": "FRACTURE",
+    "region_label": "Kirinyaga Town, Loyalty Guard civic hall",
+    "region_id": "kirinyaga_town_loyalty_guard_civic_hall",
+    "characters": [
+      "Jabari",
+      "K.C",
+      "Grace",
+      "Commander Sefu"
+    ],
+    "story": "K.C. asks Grace to review the orders that tied the Guard to IRG. Grace demands that the player provide complete evidence and protect the officers who may testify",
+    "objectives": [
+      "Present verified records",
+      "decide whether to support Grace's lawful inquiry",
+      "prevent retaliation against witnesses"
+    ],
+    "gameplay_tags": [
+      "Dialogue",
+      "evidence presentation",
+      "protection mission and optional non-lethal resolution"
+    ],
+    "gameplay_description": "Dialogue, evidence presentation, protection mission and optional non-lethal resolution",
+    "outcomes": [
+      {
+        "branch": "default",
+        "description": "Grace may become an ally if grace_trust and civilian_trust meet thresholds"
+      }
+    ],
+    "prerequisite_mission_ids": [
+      "M01_BLACKOUT_ATOLL",
+      "M01B_BANDARI_CROSSING",
+      "M01C_GREEN_FRONT",
+      "M02_CANOPY_FIRE",
+      "M02A_ASH_LINE",
+      "M02B_BROKEN_BADGE",
+      "M03_FATHERS_LEDGER",
+      "M03A_THE_WITNESS",
+      "M03B_STATION_FOUR",
+      "M04_SPLIT_FREQUENCY",
+      "M04A_MISSING_VOTES",
+      "M04B_DEAD_CURRENT",
+      "M04C_BELOW_THE_LEASE",
+      "M04D_THE_LAST_TRANSMISSION",
+      "M05A_NDOVU_JUNCTION",
+      "M05B_FUEL_FOR_THE_FIRE"
+    ]
+  },
+  {
+    "id": "M05D_LANDLORDS_WAR",
+    "title": "The Landlord's War",
+    "act": 4,
+    "act_title": "FRACTURE",
+    "region_label": "Ndovu Industrial Basin",
+    "region_id": "ndovu_industrial_basin",
+    "characters": [
+      "Jabari",
+      "Vance",
+      "Amina if available",
+      "workers"
+    ],
+    "story": "Vance breaks with Karanja and announces that IRG will maintain control regardless of the political outcome",
+    "objectives": [
+      "Help residents reach a safe area",
+      "obtain a copy of IRG's contract amendment",
+      "keep the workers' testimony intact"
+    ],
+    "gameplay_tags": [
+      "Large-scale mission flow",
+      "driving",
+      "rescue and combat/avoidance alternatives"
+    ],
+    "gameplay_description": "Large-scale mission flow, driving, rescue and combat/avoidance alternatives",
+    "outcomes": [
+      {
+        "branch": "default",
+        "description": "Set irg_betrayal_exposed=true; Vance becomes the principal final-act threat"
+      }
+    ],
+    "prerequisite_mission_ids": [
+      "M01_BLACKOUT_ATOLL",
+      "M01B_BANDARI_CROSSING",
+      "M01C_GREEN_FRONT",
+      "M02_CANOPY_FIRE",
+      "M02A_ASH_LINE",
+      "M02B_BROKEN_BADGE",
+      "M03_FATHERS_LEDGER",
+      "M03A_THE_WITNESS",
+      "M03B_STATION_FOUR",
+      "M04_SPLIT_FREQUENCY",
+      "M04A_MISSING_VOTES",
+      "M04B_DEAD_CURRENT",
+      "M04C_BELOW_THE_LEASE",
+      "M04D_THE_LAST_TRANSMISSION",
+      "M05A_NDOVU_JUNCTION",
+      "M05B_FUEL_FOR_THE_FIRE",
+      "M05C_SOLDIER_OATH"
+    ]
+  },
+  {
+    "id": "M05E_HEART_OF_THE_BASIN",
+    "title": "Heart of the Basin",
+    "act": 4,
+    "act_title": "FRACTURE",
+    "region_label": "Ndovu refinery and services district",
+    "region_id": "ndovu_refinery_and_services_district",
+    "characters": [
+      "Jabari",
+      "Amina",
+      "K.C",
+      "Dr. Elias",
+      "Vance's representatives"
+    ],
+    "story": "A shutdown threatens essential power and water services. Amina and Elias explain why the final confrontation must protect the dam network rather than simply destroy industrial infrastructure",
+    "objectives": [
+      "Preserve critical records",
+      "support an engineering continuity plan",
+      "prevent avoidable harm to residents"
+    ],
+    "gameplay_tags": [
+      "Environmental puzzles",
+      "engineering interactions",
+      "rescue and optional confrontation"
+    ],
+    "gameplay_description": "Environmental puzzles, engineering interactions, rescue and optional confrontation",
+    "outcomes": [
+      {
+        "branch": "default",
+        "description": "Set infrastructure_plan_ready and improve the final mission's non-destructive options"
+      }
+    ],
+    "prerequisite_mission_ids": [
+      "M01_BLACKOUT_ATOLL",
+      "M01B_BANDARI_CROSSING",
+      "M01C_GREEN_FRONT",
+      "M02_CANOPY_FIRE",
+      "M02A_ASH_LINE",
+      "M02B_BROKEN_BADGE",
+      "M03_FATHERS_LEDGER",
+      "M03A_THE_WITNESS",
+      "M03B_STATION_FOUR",
+      "M04_SPLIT_FREQUENCY",
+      "M04A_MISSING_VOTES",
+      "M04B_DEAD_CURRENT",
+      "M04C_BELOW_THE_LEASE",
+      "M04D_THE_LAST_TRANSMISSION",
+      "M05A_NDOVU_JUNCTION",
+      "M05B_FUEL_FOR_THE_FIRE",
+      "M05C_SOLDIER_OATH",
+      "M05D_LANDLORDS_WAR"
+    ]
+  },
+  {
+    "id": "M05F_CITY_OF_VOICES",
+    "title": "City of Voices",
+    "act": 5,
+    "act_title": "DAWN OVER KIVALA",
+    "region_label": "Mawingu Capital District",
+    "region_id": "mawingu_capital_district",
+    "characters": [
+      "Jabari",
+      "Tariq",
+      "Amara",
+      "K.C",
+      "Amina if saved",
+      "Grace if allied"
+    ],
+    "story": "The coalition prepares public testimony. State broadcasts attempt to portray the coalition as another faction seeking power",
+    "objectives": [
+      "Verify witness statements",
+      "protect the civic gathering",
+      "make the evidence available through more than one channel"
+    ],
+    "gameplay_tags": [
+      "Urban traversal",
+      "dialogue",
+      "crowd state and public communication"
+    ],
+    "gameplay_description": "Urban traversal, dialogue, crowd state and public communication",
+    "outcomes": [
+      {
+        "branch": "default",
+        "description": "Set public_support based on evidence and prior choices"
+      }
+    ],
+    "prerequisite_mission_ids": [
+      "M01_BLACKOUT_ATOLL",
+      "M01B_BANDARI_CROSSING",
+      "M01C_GREEN_FRONT",
+      "M02_CANOPY_FIRE",
+      "M02A_ASH_LINE",
+      "M02B_BROKEN_BADGE",
+      "M03_FATHERS_LEDGER",
+      "M03A_THE_WITNESS",
+      "M03B_STATION_FOUR",
+      "M04_SPLIT_FREQUENCY",
+      "M04A_MISSING_VOTES",
+      "M04B_DEAD_CURRENT",
+      "M04C_BELOW_THE_LEASE",
+      "M04D_THE_LAST_TRANSMISSION",
+      "M05A_NDOVU_JUNCTION",
+      "M05B_FUEL_FOR_THE_FIRE",
+      "M05C_SOLDIER_OATH",
+      "M05D_LANDLORDS_WAR",
+      "M05E_HEART_OF_THE_BASIN"
+    ]
+  },
+  {
+    "id": "M05G_THE_LAST_HEARING",
+    "title": "The Last Hearing",
+    "act": 5,
+    "act_title": "DAWN OVER KIVALA",
+    "region_label": "Mawingu civic hall",
+    "region_id": "mawingu_civic_hall",
+    "characters": [
+      "Karanja",
+      "Jabari",
+      "Amara",
+      "Tariq",
+      "K.C",
+      "Grace",
+      "Amina if available"
+    ],
+    "story": "A provisional hearing tests whether the evidence can withstand challenge. Karanja offers a deal and argues that the alternative is national collapse",
+    "objectives": [
+      "Present the strongest available evidence",
+      "respond to Karanja's claims",
+      "decide whether to accept a negotiated process or continue to the dam"
+    ],
+    "gameplay_tags": [
+      "Dialogue",
+      "evidence selection and character-state checks"
+    ],
+    "gameplay_description": "Dialogue, evidence selection and character-state checks",
+    "outcomes": [
+      {
+        "branch": "default",
+        "description": "Set ending_branch only after all final choices; unlock public arrest route if evidence and support are sufficient"
+      }
+    ],
+    "prerequisite_mission_ids": [
+      "M01_BLACKOUT_ATOLL",
+      "M01B_BANDARI_CROSSING",
+      "M01C_GREEN_FRONT",
+      "M02_CANOPY_FIRE",
+      "M02A_ASH_LINE",
+      "M02B_BROKEN_BADGE",
+      "M03_FATHERS_LEDGER",
+      "M03A_THE_WITNESS",
+      "M03B_STATION_FOUR",
+      "M04_SPLIT_FREQUENCY",
+      "M04A_MISSING_VOTES",
+      "M04B_DEAD_CURRENT",
+      "M04C_BELOW_THE_LEASE",
+      "M04D_THE_LAST_TRANSMISSION",
+      "M05A_NDOVU_JUNCTION",
+      "M05B_FUEL_FOR_THE_FIRE",
+      "M05C_SOLDIER_OATH",
+      "M05D_LANDLORDS_WAR",
+      "M05E_HEART_OF_THE_BASIN",
+      "M05F_CITY_OF_VOICES"
+    ]
+  },
+  {
+    "id": "M05H_LONG_ROAD_HOME",
+    "title": "The Long Road Home",
+    "act": 5,
+    "act_title": "DAWN OVER KIVALA",
+    "region_label": "Mawingu to Tana-Kivala Dam corridor",
+    "region_id": "mawingu_to_tana_kivala_dam_corridor",
+    "characters": [
+      "Jabari",
+      "K.C",
+      "Leah",
+      "Grace if allied",
+      "community representatives"
+    ],
+    "story": "The coalition travels toward the dam while settlements decide whether to help. The player can make a final effort to repair a relationship or complete a community request",
+    "objectives": [
+      "Secure community passage",
+      "confirm who will join the final operation",
+      "protect the final evidence copies"
+    ],
+    "gameplay_tags": [
+      "Driving",
+      "open-world traversal",
+      "optional side activity and companion conversation"
+    ],
+    "gameplay_description": "Driving, open-world traversal, optional side activity and companion conversation",
+    "outcomes": [
+      {
+        "branch": "default",
+        "description": "Determine final allies and epilogue details"
+      }
+    ],
+    "prerequisite_mission_ids": [
+      "M01_BLACKOUT_ATOLL",
+      "M01B_BANDARI_CROSSING",
+      "M01C_GREEN_FRONT",
+      "M02_CANOPY_FIRE",
+      "M02A_ASH_LINE",
+      "M02B_BROKEN_BADGE",
+      "M03_FATHERS_LEDGER",
+      "M03A_THE_WITNESS",
+      "M03B_STATION_FOUR",
+      "M04_SPLIT_FREQUENCY",
+      "M04A_MISSING_VOTES",
+      "M04B_DEAD_CURRENT",
+      "M04C_BELOW_THE_LEASE",
+      "M04D_THE_LAST_TRANSMISSION",
+      "M05A_NDOVU_JUNCTION",
+      "M05B_FUEL_FOR_THE_FIRE",
+      "M05C_SOLDIER_OATH",
+      "M05D_LANDLORDS_WAR",
+      "M05E_HEART_OF_THE_BASIN",
+      "M05F_CITY_OF_VOICES",
+      "M05G_THE_LAST_HEARING"
+    ]
+  },
+  {
+    "id": "M05_DAM_RECKONING",
+    "title": "High Water",
+    "act": 5,
+    "act_title": "DAWN OVER KIVALA",
+    "region_label": "Tana-Kivala Dam and connected control district",
+    "region_id": "tana_kivala_dam_and_connected_control_district",
+    "characters": [
+      "Jabari",
+      "K.C",
+      "Vance",
+      "Karanja",
+      "Amina if saved",
+      "Grace if allied"
+    ],
+    "story": "The final confrontation takes place while the dam network is unstable and essential services are at risk. Jabari must prevent further damage, resolve Vance's takeover and decide Karanja's fate",
+    "objectives": [
+      "Reach the engineering control objective",
+      "work with available allies to stabilize essential services",
+      "confront Vance",
+      "resolve the political decision with Karanja"
+    ],
+    "gameplay_tags": [
+      "Final multi-stage mission",
+      "vehicle approach",
+      "exploration",
+      "combat/avoidance",
+      "engineering interactions",
+      "dialogue and ending decision"
+    ],
+    "gameplay_description": "Final multi-stage mission, vehicle approach, exploration, combat/avoidance, engineering interactions, dialogue and ending decision",
+    "outcomes": [
+      {
+        "branch": "default",
+        "description": "Trigger one of the four endings in 13_ENDINGS_AND_EPILOGUE.md. Vance is defeated in all standard campaign endings. The exact fate of Karanja depends on the player's decision"
+      }
+    ],
+    "prerequisite_mission_ids": [
+      "M01_BLACKOUT_ATOLL",
+      "M01B_BANDARI_CROSSING",
+      "M01C_GREEN_FRONT",
+      "M02_CANOPY_FIRE",
+      "M02A_ASH_LINE",
+      "M02B_BROKEN_BADGE",
+      "M03_FATHERS_LEDGER",
+      "M03A_THE_WITNESS",
+      "M03B_STATION_FOUR",
+      "M04_SPLIT_FREQUENCY",
+      "M04A_MISSING_VOTES",
+      "M04B_DEAD_CURRENT",
+      "M04C_BELOW_THE_LEASE",
+      "M04D_THE_LAST_TRANSMISSION",
+      "M05A_NDOVU_JUNCTION",
+      "M05B_FUEL_FOR_THE_FIRE",
+      "M05C_SOLDIER_OATH",
+      "M05D_LANDLORDS_WAR",
+      "M05E_HEART_OF_THE_BASIN",
+      "M05F_CITY_OF_VOICES",
+      "M05G_THE_LAST_HEARING",
+      "M05H_LONG_ROAD_HOME"
+    ]
+  }
+]

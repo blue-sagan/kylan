@@ -1,6 +1,7 @@
 use godot::classes::{CharacterBody3D, ICharacterBody3D};
 use godot::prelude::*;
 
+use crate::health::Health;
 use crate::movement;
 
 #[derive(GodotClass)]
@@ -8,6 +9,7 @@ use crate::movement;
 pub struct KylanPlayer {
     #[base]
     base: Base<CharacterBody3D>,
+    health: Health,
     #[export]
     move_speed: f32,
     #[export]
@@ -29,6 +31,7 @@ impl ICharacterBody3D for KylanPlayer {
     fn init(base: Base<CharacterBody3D>) -> Self {
         Self {
             base,
+            health: Health::new(100.0),
             move_speed: 5.0,
             sprint_multiplier: 1.55,
             jump_velocity: 4.8,
@@ -42,6 +45,36 @@ impl ICharacterBody3D for KylanPlayer {
 
 #[godot_api]
 impl KylanPlayer {
+    /// Current player health, clamped to the configured maximum.
+    #[func]
+    pub fn get_health(&self) -> f32 {
+        self.health.current()
+    }
+
+    /// Maximum player health.
+    #[func]
+    pub fn get_max_health(&self) -> f32 {
+        self.health.maximum()
+    }
+
+    /// Apply positive finite damage to the player.
+    #[func]
+    pub fn apply_damage(&mut self, amount: f32) {
+        self.health.apply_damage(amount);
+    }
+
+    /// Restore positive finite health, never exceeding the maximum.
+    #[func]
+    pub fn heal(&mut self, amount: f32) {
+        self.health.heal(amount);
+    }
+
+    /// Whether the player currently has health remaining.
+    #[func]
+    pub fn is_alive(&self) -> bool {
+        self.health.is_alive()
+    }
+
     /// Exposed for deterministic movement tests and AI/navigation callers.
     #[func]
     pub fn calculate_planar_velocity(

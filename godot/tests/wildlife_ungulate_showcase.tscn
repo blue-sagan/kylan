@@ -1,0 +1,59 @@
+[gd_scene load_steps=9 format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/assets/wildlife/african_giraffe_vinish.tscn" id="1_giraffe"]
+[ext_resource type="PackedScene" path="res://scenes/assets/wildlife/plains_zebra_vinish.tscn" id="2_zebra"]
+[ext_resource type="PackedScene" path="res://scenes/assets/wildlife/white_rhinoceros_vinish.tscn" id="3_rhino"]
+[ext_resource type="PackedScene" path="res://scenes/assets/wildlife/hippopotamus_vinish.tscn" id="4_hippo"]
+[ext_resource type="Script" path="res://tests/wildlife_ungulate_showcase.gd" id="5_showcase"]
+
+[sub_resource type="Environment" id="Environment_showcase"]
+background_mode = 1
+background_color = Color(0.12, 0.16, 0.18, 1)
+ambient_light_source = 1
+ambient_light_color = Color(0.72, 0.76, 0.78, 1)
+ambient_light_energy = 1.1
+
+[sub_resource type="PlaneMesh" id="Ground_mesh"]
+size = Vector2(30, 30)
+
+[sub_resource type="StandardMaterial3D" id="Ground_material"]
+albedo_color = Color(0.27, 0.29, 0.24, 1)
+roughness = 0.92
+
+[node name="WildlifeUngulateShowcase" type="Node3D"]
+script = ExtResource("5_showcase")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_showcase")
+
+[node name="Ground" type="MeshInstance3D" parent="."]
+mesh = SubResource("Ground_mesh")
+material_override = SubResource("Ground_material")
+
+[node name="KeyLight" type="DirectionalLight3D" parent="."]
+rotation_degrees = Vector3(-48, 22, 0)
+light_energy = 1.6
+shadow_enabled = false
+
+[node name="FillLight" type="OmniLight3D" parent="."]
+position = Vector3(1, 6, -5)
+light_energy = 2.0
+omni_range = 24.0
+shadow_enabled = false
+
+[node name="Camera3D" type="Camera3D" parent="."]
+position = Vector3(1.4, 5.0, -10.0)
+fov = 42.0
+current = true
+
+[node name="Giraffe" parent="." instance=ExtResource("1_giraffe")]
+position = Vector3(-3.2, 0, 0)
+
+[node name="Zebra" parent="." instance=ExtResource("2_zebra")]
+position = Vector3(0, 0, 0)
+
+[node name="Rhino" parent="." instance=ExtResource("3_rhino")]
+position = Vector3(3.2, 0, 0)
+
+[node name="Hippo" parent="." instance=ExtResource("4_hippo")]
+position = Vector3(6.4, 0, 0)

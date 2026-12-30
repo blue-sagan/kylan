@@ -1,0 +1,148 @@
+[gd_scene load_steps=14 format=3]
+
+[ext_resource type="PackedScene" path="res://assets/architecture/kivala_primary_school/kivala_community_primary_school.glb" id="1_model"]
+[ext_resource type="PackedScene" path="res://assets/architecture/kivala_primary_school/kivala_community_primary_school_lod1.glb" id="2_lod1"]
+[ext_resource type="Script" path="res://scripts/health_centre_lod.gd" id="3_lod_controller"]
+
+[sub_resource type="BoxShape3D" id="Foundation"]
+size = Vector3(26.0, 0.36, 9.2)
+[sub_resource type="BoxShape3D" id="SideWall"]
+size = Vector3(0.2, 3.3, 8.2)
+[sub_resource type="BoxShape3D" id="RearWall"]
+size = Vector3(25.1, 3.3, 0.2)
+[sub_resource type="BoxShape3D" id="PierA"]
+size = Vector3(0.575, 3.3, 0.2)
+[sub_resource type="BoxShape3D" id="PierB"]
+size = Vector3(1.525, 3.3, 0.2)
+[sub_resource type="BoxShape3D" id="DoorLintel"]
+size = Vector3(1.7, 0.9, 0.2)
+[sub_resource type="BoxShape3D" id="WindowSill"]
+size = Vector3(1.4, 1.1, 0.2)
+[sub_resource type="BoxShape3D" id="WindowLintel"]
+size = Vector3(1.4, 1.0, 0.2)
+[sub_resource type="BoxShape3D" id="Divider"]
+size = Vector3(0.14, 2.9, 8.0)
+[sub_resource type="BoxShape3D" id="Latrine"]
+size = Vector3(5.0, 2.9, 4.2)
+[sub_resource type="BoxShape3D" id="AssemblySlab"]
+size = Vector3(12.0, 0.32, 8.0)
+
+[node name="KivalaCommunityPrimarySchool" type="Node3D"]
+metadata/asset_id = "KYL-ARCH-CIVIC-SCHOOL-001"
+metadata/classroom_count = 3
+metadata/accessible_ramp = true
+metadata/asset_category = "civic/education"
+[node name="Visual" type="Node3D" parent="."]
+script = ExtResource("3_lod_controller")
+switch_distance_m = 95.0
+[node name="LOD0" parent="Visual" instance=ExtResource("1_model")]
+[node name="LOD1" parent="Visual" instance=ExtResource("2_lod1")]
+[node name="Collision" type="StaticBody3D" parent="."]
+[node name="Foundation" type="CollisionShape3D" parent="Collision"]
+position = Vector3(0, 0.18, 0)
+shape = SubResource("Foundation")
+[node name="LeftSideWall" type="CollisionShape3D" parent="Collision"]
+position = Vector3(-12.55, 1.85, 0)
+shape = SubResource("SideWall")
+[node name="RightSideWall" type="CollisionShape3D" parent="Collision"]
+position = Vector3(12.55, 1.85, 0)
+shape = SubResource("SideWall")
+[node name="RearWall" type="CollisionShape3D" parent="Collision"]
+position = Vector3(0, 1.85, 4.05)
+shape = SubResource("RearWall")
+[node name="DividerWest" type="CollisionShape3D" parent="Collision"]
+position = Vector3(-4.0, 1.75, 0)
+shape = SubResource("Divider")
+[node name="DividerEast" type="CollisionShape3D" parent="Collision"]
+position = Vector3(4.0, 1.75, 0)
+shape = SubResource("Divider")
+[node name="DividerEnd" type="CollisionShape3D" parent="Collision"]
+position = Vector3(12.0, 1.75, 0)
+shape = SubResource("Divider")
+[node name="LatrineCollision" type="CollisionShape3D" parent="Collision"]
+position = Vector3(16.0, 1.6, 2.0)
+shape = SubResource("Latrine")
+[node name="AssemblySlabCollision" type="CollisionShape3D" parent="Collision"]
+position = Vector3(0, 0.16, -11.0)
+shape = SubResource("AssemblySlab")
+[node name="FrontPierA1" type="CollisionShape3D" parent="Collision"]
+position = Vector3(-11.7125, 1.85, -4.05)
+shape = SubResource("PierA")
+[node name="FrontPierB1" type="CollisionShape3D" parent="Collision"]
+position = Vector3(-9.4125, 1.85, -4.05)
+shape = SubResource("PierB")
+[node name="FrontPierB2" type="CollisionShape3D" parent="Collision"]
+position = Vector3(-6.5875, 1.85, -4.05)
+shape = SubResource("PierB")
+[node name="FrontPierA2" type="CollisionShape3D" parent="Collision"]
+position = Vector3(-4.2875, 1.85, -4.05)
+shape = SubResource("PierA")
+[node name="FrontPierA3" type="CollisionShape3D" parent="Collision"]
+position = Vector3(-3.7125, 1.85, -4.05)
+shape = SubResource("PierA")
+[node name="FrontPierB3" type="CollisionShape3D" parent="Collision"]
+position = Vector3(-1.4125, 1.85, -4.05)
+shape = SubResource("PierB")
+[node name="FrontPierB4" type="CollisionShape3D" parent="Collision"]
+position = Vector3(1.4125, 1.85, -4.05)
+shape = SubResource("PierB")
+[node name="FrontPierA4" type="CollisionShape3D" parent="Collision"]
+position = Vector3(3.7125, 1.85, -4.05)
+shape = SubResource("PierA")
+[node name="FrontPierA5" type="CollisionShape3D" parent="Collision"]
+position = Vector3(4.2875, 1.85, -4.05)
+shape = SubResource("PierA")
+[node name="FrontPierB5" type="CollisionShape3D" parent="Collision"]
+position = Vector3(6.5875, 1.85, -4.05)
+shape = SubResource("PierB")
+[node name="FrontPierB6" type="CollisionShape3D" parent="Collision"]
+position = Vector3(9.4125, 1.85, -4.05)
+shape = SubResource("PierB")
+[node name="FrontPierA6" type="CollisionShape3D" parent="Collision"]
+position = Vector3(11.7125, 1.85, -4.05)
+shape = SubResource("PierA")
+[node name="DoorLintelLeft" type="CollisionShape3D" parent="Collision"]
+position = Vector3(-8.0, 3.05, -4.05)
+shape = SubResource("DoorLintel")
+[node name="DoorLintelCentre" type="CollisionShape3D" parent="Collision"]
+position = Vector3(0, 3.05, -4.05)
+shape = SubResource("DoorLintel")
+[node name="DoorLintelRight" type="CollisionShape3D" parent="Collision"]
+position = Vector3(8.0, 3.05, -4.05)
+shape = SubResource("DoorLintel")
+[node name="WindowSill01" type="CollisionShape3D" parent="Collision"]
+position = Vector3(-10.8, 1.1, -4.05)
+shape = SubResource("WindowSill")
+[node name="WindowLintel01" type="CollisionShape3D" parent="Collision"]
+position = Vector3(-10.8, 3.0, -4.05)
+shape = SubResource("WindowLintel")
+[node name="WindowSill02" type="CollisionShape3D" parent="Collision"]
+position = Vector3(-5.2, 1.1, -4.05)
+shape = SubResource("WindowSill")
+[node name="WindowLintel02" type="CollisionShape3D" parent="Collision"]
+position = Vector3(-5.2, 3.0, -4.05)
+shape = SubResource("WindowLintel")
+[node name="WindowSill03" type="CollisionShape3D" parent="Collision"]
+position = Vector3(-2.8, 1.1, -4.05)
+shape = SubResource("WindowSill")
+[node name="WindowLintel03" type="CollisionShape3D" parent="Collision"]
+position = Vector3(-2.8, 3.0, -4.05)
+shape = SubResource("WindowLintel")
+[node name="WindowSill04" type="CollisionShape3D" parent="Collision"]
+position = Vector3(2.8, 1.1, -4.05)
+shape = SubResource("WindowSill")
+[node name="WindowLintel04" type="CollisionShape3D" parent="Collision"]
+position = Vector3(2.8, 3.0, -4.05)
+shape = SubResource("WindowLintel")
+[node name="WindowSill05" type="CollisionShape3D" parent="Collision"]
+position = Vector3(5.2, 1.1, -4.05)
+shape = SubResource("WindowSill")
+[node name="WindowLintel05" type="CollisionShape3D" parent="Collision"]
+position = Vector3(5.2, 3.0, -4.05)
+shape = SubResource("WindowLintel")
+[node name="WindowSill06" type="CollisionShape3D" parent="Collision"]
+position = Vector3(10.8, 1.1, -4.05)
+shape = SubResource("WindowSill")
+[node name="WindowLintel06" type="CollisionShape3D" parent="Collision"]
+position = Vector3(10.8, 3.0, -4.05)
+shape = SubResource("WindowLintel")

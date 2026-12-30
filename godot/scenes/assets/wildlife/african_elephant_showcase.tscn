@@ -1,0 +1,43 @@
+[gd_scene load_steps=6 format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/assets/wildlife/african_elephant.tscn" id="1_elephant"]
+[ext_resource type="Script" path="res://scripts/wildlife/african_elephant_showcase_capture.gd" id="2_capture"]
+
+[sub_resource type="PlaneMesh" id="GroundMesh"]
+size = Vector2(100, 100)
+
+[sub_resource type="StandardMaterial3D" id="GroundMaterial"]
+albedo_color = Color(0.24, 0.27, 0.22, 1)
+roughness = 0.95
+
+[sub_resource type="Environment" id="ShowcaseEnvironment"]
+background_mode = 1
+background_color = Color(0.34, 0.43, 0.49, 1)
+ambient_light_source = 1
+ambient_light_color = Color(0.58, 0.61, 0.64, 1)
+ambient_light_energy = 0.8
+tonemap_mode = 2
+
+[node name="AfricanElephantShowcase" type="Node3D"]
+script = ExtResource("2_capture")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("ShowcaseEnvironment")
+
+[node name="Ground" type="MeshInstance3D" parent="."]
+mesh = SubResource("GroundMesh")
+material_override = SubResource("GroundMaterial")
+
+[node name="Elephant" parent="." instance=ExtResource("1_elephant")]
+position = Vector3(0, 0, 0)
+
+[node name="Sun" type="DirectionalLight3D" parent="."]
+rotation_degrees = Vector3(-48, -32, 0)
+light_energy = 1.35
+shadow_enabled = true
+
+[node name="Camera3D" type="Camera3D" parent="."]
+position = Vector3(6, 4.1, 8.8)
+rotation_degrees = Vector3(-12, 35, 0)
+fov = 42.0
+current = true

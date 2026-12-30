@@ -1,0 +1,23 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="PackedScene" path="res://assets/wildlife/large_mammals/african_lion/african_lion_cc0_animated_lods.glb" id="1_model"]
+[ext_resource type="Script" path="res://scripts/wildlife/african_lion_cc0.gd" id="2_controller"]
+
+[sub_resource type="CapsuleShape3D" id="Capsule_lion"]
+radius = 0.45
+height = 1.5
+
+[node name="AfricanLionCC0" type="CharacterBody3D"]
+script = ExtResource("2_controller")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+position = Vector3(0, 0.75, 0)
+shape = SubResource("Capsule_lion")
+
+[node name="Model" parent="." instance=ExtResource("1_model")]
+
+[node name="NavigationAgent3D" type="NavigationAgent3D" parent="."]
+path_desired_distance = 0.5
+target_desired_distance = 0.8
+radius = 0.45
+height = 1.5

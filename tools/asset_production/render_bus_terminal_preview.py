@@ -1,0 +1,19 @@
+import bpy
+source=r"C:\KYLAN\art_source\architecture\kivala_regional_bus_terminal.blend"
+out=r"C:\KYLAN\godot\assets\architecture\kivala_bus_terminal\kivala_regional_bus_terminal_preview.png"
+bpy.ops.wm.open_mainfile(filepath=source)
+scene=bpy.context.scene
+scene.render.engine="BLENDER_WORKBENCH"
+scene.render.resolution_x=1200
+scene.render.resolution_y=800
+scene.render.resolution_percentage=100
+scene.render.image_settings.file_format="PNG"
+scene.render.filepath=out
+scene.display.shading.light="STUDIO"
+scene.display.shading.color_type="MATERIAL"
+scene.display.shading.show_shadows=True
+scene.display.shading.show_cavity=True
+scene.display.shading.cavity_type="BOTH"
+scene.display.shading.background_type="WORLD"
+bpy.ops.render.render(write_still=True)
+print("BUS_TERMINAL_PREVIEW_RENDERED",out)

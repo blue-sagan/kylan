@@ -1,0 +1,55 @@
+[gd_scene load_steps=8 format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/assets/wildlife/dromedary_camel_vinish.tscn" id="1_camel"]
+[ext_resource type="PackedScene" path="res://scenes/assets/wildlife/domestic_dog_vinish.tscn" id="2_dog"]
+[ext_resource type="PackedScene" path="res://scenes/assets/wildlife/domestic_cat_vinish.tscn" id="3_cat"]
+[ext_resource type="Script" path="res://tests/domestic_animal_showcase.gd" id="4_showcase"]
+
+[sub_resource type="Environment" id="Environment_showcase"]
+background_mode = 1
+background_color = Color(0.12, 0.16, 0.18, 1)
+ambient_light_source = 1
+ambient_light_color = Color(0.72, 0.76, 0.78, 1)
+ambient_light_energy = 1.1
+
+[sub_resource type="PlaneMesh" id="Ground_mesh"]
+size = Vector2(24, 24)
+
+[sub_resource type="StandardMaterial3D" id="Ground_material"]
+albedo_color = Color(0.27, 0.29, 0.24, 1)
+roughness = 0.92
+
+[node name="DomesticAnimalShowcase" type="Node3D"]
+script = ExtResource("4_showcase")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_showcase")
+
+[node name="Ground" type="MeshInstance3D" parent="."]
+mesh = SubResource("Ground_mesh")
+material_override = SubResource("Ground_material")
+
+[node name="KeyLight" type="DirectionalLight3D" parent="."]
+rotation_degrees = Vector3(-48, 22, 0)
+light_energy = 1.6
+shadow_enabled = false
+
+[node name="FillLight" type="OmniLight3D" parent="."]
+position = Vector3(0, 5, -4)
+light_energy = 2.0
+omni_range = 18.0
+shadow_enabled = false
+
+[node name="Camera3D" type="Camera3D" parent="."]
+position = Vector3(0, 3.2, -8)
+fov = 45.0
+current = true
+
+[node name="Camel" parent="." instance=ExtResource("1_camel")]
+position = Vector3(-2.5, 0, 0)
+
+[node name="Dog" parent="." instance=ExtResource("2_dog")]
+position = Vector3(0, 0, 0)
+
+[node name="Cat" parent="." instance=ExtResource("3_cat")]
+position = Vector3(2.5, 0, 0)

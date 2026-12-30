@@ -1,0 +1,490 @@
+[
+  {
+    "name": "world_architect",
+    "domain": "World architecture and region integration",
+    "owned_files": "godot/scripts/kivala_world_builder.gd; godot/data/regions.json",
+    "deliverable": "Define region-aware world contracts preserving current map and spawn coordinates.",
+    "test": "godot/tests/test_world_architecture.gd",
+    "verification": "Test stable region IDs, geometry boundaries and cross-region travel."
+  },
+  {
+    "name": "geography_qa",
+    "domain": "Geography and elevation verification",
+    "owned_files": "world/*.json; tests/test_geography.py",
+    "deliverable": "Audit seven-region geometry, elevation, lakes, rivers, coastlines and landmarks; repair with tests.",
+    "test": "tests/test_geography.py",
+    "verification": "Run geography acceptance and map regression; report numeric evidence."
+  },
+  {
+    "name": "terrain_lod",
+    "domain": "Terrain LOD and mesh quality",
+    "owned_files": "godot/scripts/terrain_lod_manager.gd; godot/tests/test_terrain_lod.gd",
+    "deliverable": "Implement distance LOD with continuous chunk borders and bounded mesh density.",
+    "test": "godot/tests/test_terrain_lod.gd",
+    "verification": "Test LOD selection, boundary continuity and vertex budgets."
+  },
+  {
+    "name": "terrain_streaming_qa",
+    "domain": "Terrain streaming lifecycle review",
+    "owned_files": "godot/scripts/kivala_world_builder.gd; godot/tests/test_terrain_streaming.gd",
+    "deliverable": "Independently inspect terrain lifecycle, collision lifetime and unload safety.",
+    "test": "godot/tests/test_terrain_streaming.gd",
+    "verification": "Stress boundary transitions; assert bounded chunks and no duplicates."
+  },
+  {
+    "name": "grass_system",
+    "domain": "Procedural grass system",
+    "owned_files": "godot/scripts/grass_chunk_builder.gd; godot/tests/test_grass_chunks.gd",
+    "deliverable": "Implement biome-aware procedural grass with GPU instancing and density budgets.",
+    "test": "godot/tests/test_grass_chunks.gd",
+    "verification": "Verify biome placement, deterministic seeds and instance caps."
+  },
+  {
+    "name": "forest_art",
+    "domain": "Forest scatter and tree variety",
+    "owned_files": "godot/scripts/forest_scatter.gd; godot/tests/test_forest_scatter.gd",
+    "deliverable": "Improve tree species, spacing, canopy variation and leaf translucency.",
+    "test": "godot/tests/test_forest_scatter.gd",
+    "verification": "Check deterministic scatter, species distribution and bounded instances."
+  },
+  {
+    "name": "city_architecture",
+    "domain": "Kalo City architecture assets",
+    "owned_files": "godot/scripts/city_architecture_set.gd; godot/tests/test_city_architecture.gd",
+    "deliverable": "Create reusable original African urban modules and landmark facade variants.",
+    "test": "godot/tests/test_city_architecture.gd",
+    "verification": "Verify mesh bounds, materials, collision and landmark identities."
+  },
+  {
+    "name": "city_interiors",
+    "domain": "Kalo City interiors",
+    "owned_files": "godot/scripts/city_interior_registry.gd; godot/tests/test_city_interiors.gd",
+    "deliverable": "Create enterable civic, market, medical and residential interiors.",
+    "test": "godot/tests/test_city_interiors.gd",
+    "verification": "Test interaction, load, collision, exits and memory release."
+  },
+  {
+    "name": "road_network",
+    "domain": "Road and bridge network",
+    "owned_files": "godot/scripts/road_network_builder.gd; godot/tests/test_road_network.gd",
+    "deliverable": "Implement roads, intersections, bridges, curbs and road decals.",
+    "test": "godot/tests/test_road_network.gd",
+    "verification": "Validate connectivity, clearance, collision and decal placement."
+  },
+  {
+    "name": "hydrology",
+    "domain": "River and lake hydrology",
+    "owned_files": "godot/scripts/water_system.gd; godot/tests/test_water_system.gd",
+    "deliverable": "Align river/lake levels to terrain flow and implement shoreline interactions.",
+    "test": "godot/tests/test_water_system.gd",
+    "verification": "Test flow direction, seams, shoreline elevation and player interaction."
+  },
+  {
+    "name": "weather_system",
+    "domain": "Weather simulation",
+    "owned_files": "godot/scripts/weather_system.gd; godot/tests/test_weather_system.gd",
+    "deliverable": "Implement rain, wind, overcast and clear weather with scalable effects.",
+    "test": "godot/tests/test_weather_system.gd",
+    "verification": "Test state transitions, wind response and particle budgets."
+  },
+  {
+    "name": "day_night",
+    "domain": "Day/night and golden hour",
+    "owned_files": "godot/scripts/day_night_cycle.gd; godot/tests/test_day_night_cycle.gd",
+    "deliverable": "Implement continuous day/night, sunrise/sunset and golden-hour lighting.",
+    "test": "godot/tests/test_day_night_cycle.gd",
+    "verification": "Test time progression, light direction, color transitions and persistence."
+  },
+  {
+    "name": "atmosphere",
+    "domain": "Sky and atmospheric scattering",
+    "owned_files": "godot/scripts/sky_atmosphere.gd; godot/tests/test_sky_atmosphere.gd",
+    "deliverable": "Implement procedural sky, atmospheric scattering and scalable cloud layers.",
+    "test": "godot/tests/test_sky_atmosphere.gd",
+    "verification": "Verify parameter ranges, fallback modes and Low preset."
+  },
+  {
+    "name": "lighting",
+    "domain": "Lighting and cascaded shadows",
+    "owned_files": "godot/scripts/lighting_profiles.gd; godot/tests/test_lighting_profiles.gd",
+    "deliverable": "Create lighting profiles, cascaded shadow settings and soft-shadow tiers.",
+    "test": "godot/tests/test_lighting_profiles.gd",
+    "verification": "Verify cascade splits, shadow limits and profile application."
+  },
+  {
+    "name": "pbr_materials",
+    "domain": "PBR material library",
+    "owned_files": "godot/scripts/pbr_material_library.gd; godot/tests/test_pbr_materials.gd",
+    "deliverable": "Create reusable PBR materials with albedo, normal and roughness inputs.",
+    "test": "godot/tests/test_pbr_materials.gd",
+    "verification": "Check channels, resource reuse and renderer compatibility."
+  },
+  {
+    "name": "clearcoat_wear",
+    "domain": "Clearcoat flakes and edge wear",
+    "owned_files": "godot/shaders/clearcoat_edge_wear.gdshader; godot/tests/test_clearcoat_shader.gd",
+    "deliverable": "Implement scalable clearcoat/flaked-paint and edge-wear for hero props.",
+    "test": "godot/tests/test_clearcoat_shader.gd",
+    "verification": "Compile shader, validate uniforms and Compatibility fallback."
+  },
+  {
+    "name": "surface_decals",
+    "domain": "SCID decals and surface marking",
+    "owned_files": "godot/scripts/decal_manager.gd; godot/tests/test_decals.gd",
+    "deliverable": "Implement SCID surface decals, tire marks, scuffs and bullet marks.",
+    "test": "godot/tests/test_decals.gd",
+    "verification": "Test projector limits, lifetimes, sorting and persistence."
+  },
+  {
+    "name": "water_visuals",
+    "domain": "Water reflections and ripple simulation",
+    "owned_files": "godot/scripts/water_visuals.gd; godot/tests/test_water_visuals.gd",
+    "deliverable": "Implement planar-reflection fallback and ripple response.",
+    "test": "godot/tests/test_water_visuals.gd",
+    "verification": "Test quality tiers, reflection bounds and ripple lifetime."
+  },
+  {
+    "name": "footstep_particles",
+    "domain": "Footstep dust and particles",
+    "owned_files": "godot/scripts/footstep_effects.gd; godot/tests/test_footstep_effects.gd",
+    "deliverable": "Implement surface-aware footstep particles and procedural dust.",
+    "test": "godot/tests/test_footstep_effects.gd",
+    "verification": "Test material mapping, caps and movement timing."
+  },
+  {
+    "name": "smoke_effects",
+    "domain": "Volumetric smoke and heat haze",
+    "owned_files": "godot/scripts/smoke_heat_haze.gd; godot/tests/test_smoke_heat_haze.gd",
+    "deliverable": "Implement scalable smoke, heat haze and distance-limited volumetric-look effects.",
+    "test": "godot/tests/test_smoke_heat_haze.gd",
+    "verification": "Verify density, distortion toggle, distance and Low preset."
+  },
+  {
+    "name": "explosions",
+    "domain": "Explosive effects",
+    "owned_files": "godot/scripts/explosion_effects.gd; godot/tests/test_explosion_effects.gd",
+    "deliverable": "Implement flipbook fire, curl-noise debris, shockwave and burn decals.",
+    "test": "godot/tests/test_explosion_effects.gd",
+    "verification": "Test lifetime, damage event, camera shake and effect budget."
+  },
+  {
+    "name": "combat_feedback",
+    "domain": "Combat hit feedback and ragdoll",
+    "owned_files": "godot/scripts/combat_feedback.gd; godot/tests/test_combat_feedback.gd",
+    "deliverable": "Implement hit markers, impact responses and ragdoll transition hooks.",
+    "test": "godot/tests/test_combat_feedback.gd",
+    "verification": "Test hit confirmation, friendly-fire policy and ragdoll recovery."
+  },
+  {
+    "name": "weapon_audio",
+    "domain": "Layered weapon sounds",
+    "owned_files": "godot/scripts/weapon_audio.gd; godot/tests/test_weapon_audio.gd",
+    "deliverable": "Implement layered gun sounds, distance filtering and weapon profiles.",
+    "test": "godot/tests/test_weapon_audio.gd",
+    "verification": "Test event wiring, concurrency caps, falloff and mute control."
+  },
+  {
+    "name": "ambient_audio",
+    "domain": "World ambience and music",
+    "owned_files": "godot/scripts/world_audio_director.gd; godot/tests/test_world_audio.gd",
+    "deliverable": "Implement region ambience and original music cues.",
+    "test": "godot/tests/test_world_audio.gd",
+    "verification": "Test region transitions, buses, settings and teardown."
+  },
+  {
+    "name": "dialogue_engine",
+    "domain": "Dialogue engine",
+    "owned_files": "godot/scripts/dialogue_engine.gd; godot/tests/test_dialogue_engine.gd",
+    "deliverable": "Implement branching dialogue data, conditions and conversation state.",
+    "test": "godot/tests/test_dialogue_engine.gd",
+    "verification": "Test branches, invalid choices, localization fallback and progression."
+  },
+  {
+    "name": "civilian_ai",
+    "domain": "Civilian behaviour AI",
+    "owned_files": "godot/scripts/civilian_ai_director.gd; godot/tests/test_civilian_ai.gd",
+    "deliverable": "Implement civilian alert, flee, shelter and daily behaviours.",
+    "test": "godot/tests/test_civilian_ai.gd",
+    "verification": "Test perception, state movement, safe distance and non-hostility."
+  },
+  {
+    "name": "population_schedules",
+    "domain": "NPC schedules and population streaming",
+    "owned_files": "godot/scripts/npc_population_streamer.gd; godot/tests/test_npc_population_streamer.gd",
+    "deliverable": "Implement zone NPC spawn/despawn and lightweight persistent schedules.",
+    "test": "godot/tests/test_npc_population_streamer.gd",
+    "verification": "Test spawn budgets, despawn persistence and no duplicates."
+  },
+  {
+    "name": "faction_simulation",
+    "domain": "Faction simulation",
+    "owned_files": "godot/scripts/faction_simulation.gd; godot/tests/test_faction_simulation.gd",
+    "deliverable": "Implement territories, reputation, patrol pressure and faction reactions.",
+    "test": "godot/tests/test_faction_simulation.gd",
+    "verification": "Test relationships, territory boundaries and save/restore."
+  },
+  {
+    "name": "enemy_tactics",
+    "domain": "Enemy tactics and combat AI",
+    "owned_files": "godot/scripts/enemy_tactics.gd; godot/tests/test_enemy_tactics.gd",
+    "deliverable": "Implement cover, flanking, search, suppression and coordinated responses.",
+    "test": "godot/tests/test_enemy_tactics.gd",
+    "verification": "Test transitions, LOS, decision cost and reacquisition."
+  },
+  {
+    "name": "stealth_ai",
+    "domain": "Stealth detection system",
+    "owned_files": "godot/scripts/stealth_detection.gd; godot/tests/test_stealth_detection.gd",
+    "deliverable": "Implement LOS, noise and suspicion with difficulty scaling.",
+    "test": "godot/tests/test_stealth_detection.gd",
+    "verification": "Test occlusion, hearing, suspicion decay and alarm escalation."
+  },
+  {
+    "name": "kc_assassin",
+    "domain": "K.C. assassin encounter",
+    "owned_files": "godot/scripts/kc_encounter_director.gd; godot/tests/test_kc_encounter.gd",
+    "deliverable": "Expand K.C. into a multi-stage reactive encounter.",
+    "test": "godot/tests/test_kc_encounter.gd",
+    "verification": "Test phases, mission integration, retry and progression unlocks."
+  },
+  {
+    "name": "human_rigs",
+    "domain": "Human character rigs",
+    "owned_files": "godot/assets/characters/rigs/; godot/tests/test_character_rigs.gd",
+    "deliverable": "Create/license rigged human bases with reusable skeleton definitions.",
+    "test": "godot/tests/test_character_rigs.gd",
+    "verification": "Validate skeleton hierarchy, retargeting and import warnings."
+  },
+  {
+    "name": "animation_system",
+    "domain": "Human animation controller",
+    "owned_files": "godot/scripts/human_animation_controller.gd; godot/tests/test_human_animation.gd",
+    "deliverable": "Implement locomotion blending, gestures, combat and interaction states.",
+    "test": "godot/tests/test_human_animation.gd",
+    "verification": "Test transitions, animation availability and cancellation."
+  },
+  {
+    "name": "animal_assets",
+    "domain": "Animal models and scanned-asset workflow",
+    "owned_files": "godot/assets/animals/; godot/docs/ANIMAL_ASSET_PIPELINE.md",
+    "deliverable": "Create license-safe animal asset pipeline using scan-derived models where possible.",
+    "test": "godot/tests/test_animal_assets.gd",
+    "verification": "Verify provenance, import dimensions and rig compatibility."
+  },
+  {
+    "name": "wildlife_ai",
+    "domain": "Wildlife behaviour AI",
+    "owned_files": "godot/scripts/wildlife_ai.gd; godot/tests/test_wildlife_ai.gd",
+    "deliverable": "Implement habitat-bound grazing, fleeing, roaming and predator responses.",
+    "test": "godot/tests/test_wildlife_ai.gd",
+    "verification": "Test habitat constraints, state transitions, spawn density and caps."
+  },
+  {
+    "name": "animal_animation",
+    "domain": "Animal skeletal animation",
+    "owned_files": "godot/scripts/animal_animation_controller.gd; godot/tests/test_animal_animation.gd",
+    "deliverable": "Implement species-specific skeletal animation states and foot placement hooks.",
+    "test": "godot/tests/test_animal_animation.gd",
+    "verification": "Test rig states, locomotion transitions and fallback."
+  },
+  {
+    "name": "vehicle_system",
+    "domain": "Vehicle entry and ownership",
+    "owned_files": "godot/scripts/vehicle_system.gd; godot/tests/test_vehicle_system.gd",
+    "deliverable": "Implement registry, entry/exit, seat occupancy and control handoff.",
+    "test": "godot/tests/test_vehicle_system.gd",
+    "verification": "Test enter/exit, occupancy, collision and persistence."
+  },
+  {
+    "name": "driving_physics",
+    "domain": "Vehicle driving physics",
+    "owned_files": "godot/scripts/driving_physics.gd; godot/tests/test_driving_physics.gd",
+    "deliverable": "Implement suspension, acceleration, braking, tire grip and collision response.",
+    "test": "godot/tests/test_driving_physics.gd",
+    "verification": "Test acceleration, braking, steering and stable contacts."
+  },
+  {
+    "name": "traffic_system",
+    "domain": "Traffic and road navigation",
+    "owned_files": "godot/scripts/traffic_system.gd; godot/tests/test_traffic_system.gd",
+    "deliverable": "Implement distance-streamed traffic, lane following and route selection.",
+    "test": "godot/tests/test_traffic_system.gd",
+    "verification": "Test lane bounds, junctions, despawn and agent caps."
+  },
+  {
+    "name": "vehicle_effects",
+    "domain": "Vehicle visual effects",
+    "owned_files": "godot/scripts/vehicle_effects.gd; godot/tests/test_vehicle_effects.gd",
+    "deliverable": "Implement brake/head lights, emissive bloom, tire dust, smoke, heat haze and skid decals.",
+    "test": "godot/tests/test_vehicle_effects.gd",
+    "verification": "Test lights, particles, quality toggles and contact effects."
+  },
+  {
+    "name": "vehicle_audio",
+    "domain": "Vehicle audio and feedback",
+    "owned_files": "godot/scripts/vehicle_audio.gd; godot/tests/test_vehicle_audio.gd",
+    "deliverable": "Implement engine, gear, tire, suspension and collision audio.",
+    "test": "godot/tests/test_vehicle_audio.gd",
+    "verification": "Test pitch/load mapping, event caps and settings."
+  },
+  {
+    "name": "player_interaction",
+    "domain": "Player movement and interaction",
+    "owned_files": "godot/scripts/player_interaction.gd; godot/tests/test_player_interaction.gd",
+    "deliverable": "Implement interaction focus, contextual prompts and traversal hooks.",
+    "test": "godot/tests/test_player_interaction.gd",
+    "verification": "Test range, obstruction, priority and device switching."
+  },
+  {
+    "name": "inventory_system",
+    "domain": "Inventory and equipment",
+    "owned_files": "godot/scripts/inventory_system.gd; godot/tests/test_inventory_system.gd",
+    "deliverable": "Implement stacks, equipment slots, pickups and serializable data.",
+    "test": "godot/tests/test_inventory_system.gd",
+    "verification": "Test capacity, add/remove, invalid items and serialization."
+  },
+  {
+    "name": "progression",
+    "domain": "Progression and difficulty",
+    "owned_files": "godot/scripts/progression_system.gd; godot/tests/test_progression_system.gd",
+    "deliverable": "Implement unlocks, rewards, progression and difficulty modifiers.",
+    "test": "godot/tests/test_progression_system.gd",
+    "verification": "Test gates, reward idempotence and scaling."
+  },
+  {
+    "name": "campaign_director",
+    "domain": "Main campaign",
+    "owned_files": "godot/scripts/campaign_director.gd; godot/tests/test_campaign_director.gd",
+    "deliverable": "Implement campaign chapter sequencing, prerequisites and final progression.",
+    "test": "godot/tests/test_campaign_director.gd",
+    "verification": "Test branches, prerequisites, load/replay and completion."
+  },
+  {
+    "name": "side_activities",
+    "domain": "Side activities and rewards",
+    "owned_files": "godot/scripts/side_activity_director.gd; godot/tests/test_side_activities.gd",
+    "deliverable": "Implement optional activities, collectibles and repeatable challenges.",
+    "test": "godot/tests/test_side_activities.gd",
+    "verification": "Test discovery, completion, rewards and persistence."
+  },
+  {
+    "name": "save_migration",
+    "domain": "Save/load migration",
+    "owned_files": "godot/scripts/save_migration.gd; godot/tests/test_save_migration.gd",
+    "deliverable": "Implement versioned migration and expanded world/player state.",
+    "test": "godot/tests/test_save_migration.gd",
+    "verification": "Test v1 migration, corruption recovery and round-trip."
+  },
+  {
+    "name": "checkpoint_respawn",
+    "domain": "Checkpoint and respawn",
+    "owned_files": "godot/scripts/checkpoint_system.gd; godot/tests/test_checkpoint_system.gd",
+    "deliverable": "Implement checkpoints, death, respawn and state restoration.",
+    "test": "godot/tests/test_checkpoint_system.gd",
+    "verification": "Test reachability, respawn state and mission consistency."
+  },
+  {
+    "name": "hud_ui",
+    "domain": "Gameplay HUD and map UI",
+    "owned_files": "godot/scripts/world_map_ui.gd; godot/tests/test_world_map_ui.gd",
+    "deliverable": "Implement world map, objectives and contextual HUD surfaces.",
+    "test": "godot/tests/test_world_map_ui.gd",
+    "verification": "Test navigation, zoom/pan, objective visibility and controller focus."
+  },
+  {
+    "name": "menu_settings",
+    "domain": "Graphics and gameplay settings",
+    "owned_files": "godot/scripts/settings_manager.gd; godot/tests/test_settings_manager.gd",
+    "deliverable": "Expand resolution, texture, shadows, AO, reflections, foliage, view distance, effects, VSync and limits.",
+    "test": "godot/tests/test_settings_manager.gd",
+    "verification": "Test apply/revert, persistence, presets and invalid values."
+  },
+  {
+    "name": "input_remapping",
+    "domain": "Input remapping",
+    "owned_files": "godot/scripts/input_remapping.gd; godot/tests/test_input_remapping.gd",
+    "deliverable": "Implement keyboard/mouse/gamepad remapping with conflict handling.",
+    "test": "godot/tests/test_input_remapping.gd",
+    "verification": "Test conflicts, persistence and defaults."
+  },
+  {
+    "name": "gamepad_qa",
+    "domain": "Gamepad compatibility QA",
+    "owned_files": "godot/tests/test_gamepad_full_flow.gd; godot/docs/GAMEPAD_QA.md",
+    "deliverable": "Test menus, traversal, combat, driving, map and settings via device paths.",
+    "test": "godot/tests/test_gamepad_full_flow.gd",
+    "verification": "Record button/action outcomes and physical-test limitations."
+  },
+  {
+    "name": "accessibility",
+    "domain": "Accessibility and subtitles",
+    "owned_files": "godot/scripts/accessibility_settings.gd; godot/tests/test_accessibility.gd",
+    "deliverable": "Implement subtitles, text scale, color-safe cues and reduced motion.",
+    "test": "godot/tests/test_accessibility.gd",
+    "verification": "Test persistence, contrast and reduced-motion fallback."
+  },
+  {
+    "name": "gpu_performance",
+    "domain": "GPU performance profiling",
+    "owned_files": "godot/tools/gpu_profile.gd; godot/docs/GPU_PERFORMANCE.md",
+    "deliverable": "Measure render passes, draw calls, shader cost and effects by preset.",
+    "test": "godot/tests/test_graphics_budget.gd",
+    "verification": "Capture repeatable metrics and UHD 620-safe tiers."
+  },
+  {
+    "name": "cpu_memory",
+    "domain": "CPU and memory profiling",
+    "owned_files": "godot/tools/runtime_profiler.gd; godot/docs/RUNTIME_BUDGET.md",
+    "deliverable": "Instrument frame time, RAM, node counts and streaming lifecycle.",
+    "test": "godot/tests/test_runtime_budgets.gd",
+    "verification": "Run repeatable stress tests and report peak/steady-state budgets."
+  },
+  {
+    "name": "lod_occlusion",
+    "domain": "LOD and occlusion culling",
+    "owned_files": "godot/scripts/visibility_manager.gd; godot/tests/test_visibility_manager.gd",
+    "deliverable": "Implement distance LOD, occlusion and visibility ranges for world props/NPCs.",
+    "test": "godot/tests/test_visibility_manager.gd",
+    "verification": "Test thresholds, pop-through and node-count budgets."
+  },
+  {
+    "name": "qa_automation",
+    "domain": "End-to-end automated QA",
+    "owned_files": "godot/tests/test_game_flow.gd; godot/tools/qa_runner.gd",
+    "deliverable": "Automate menus, missions, interactions, save and load flows.",
+    "test": "godot/tests/test_game_flow.gd",
+    "verification": "Run clean project QA and emit pass/fail evidence."
+  },
+  {
+    "name": "input_regression",
+    "domain": "Input regression automation",
+    "owned_files": "godot/tests/test_input_device_switching.gd; godot/docs/INPUT_REGRESSION.md",
+    "deliverable": "Test device switching across menus, traversal, combat and driving.",
+    "test": "godot/tests/test_input_device_switching.gd",
+    "verification": "Verify input events and resulting actions on both device families."
+  },
+  {
+    "name": "asset_compliance",
+    "domain": "Asset licensing and provenance",
+    "owned_files": "godot/docs/ASSET_PROVENANCE.md; godot/tools/check_asset_licenses.py",
+    "deliverable": "Audit imported/generated assets and record source, licence and attribution.",
+    "test": "tests/test_asset_provenance.py",
+    "verification": "Fail on unknown/incompatible provenance and export report."
+  },
+  {
+    "name": "windows_release",
+    "domain": "Windows export and launch package",
+    "owned_files": "godot/export_presets.cfg; docs/WINDOWS_RELEASE.md",
+    "deliverable": "Prepare clean Windows export preset and launch package when templates exist.",
+    "test": "tools/test_release_package.py",
+    "verification": "Verify startup, data closure, dependencies and fresh-machine instructions."
+  },
+  {
+    "name": "visual_compliance",
+    "domain": "Visual capture and specification audit",
+    "owned_files": "docs/GRAPHICS_COMPLIANCE.md; docs/VISUAL_QA.md",
+    "deliverable": "Capture rendered scenes and trace every visual specification to evidence.",
+    "test": "godot/tests/test_visual_feature_flags.gd",
+    "verification": "Attach actual in-game images and require visual/functional proof."
+  }
+]

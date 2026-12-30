@@ -1,0 +1,65 @@
+[gd_scene load_steps=7 format=3]
+
+[ext_resource type="Script" path="res://scripts/civilian_npc.gd" id="1_npc"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape"]
+radius = 0.28
+height = 1.65
+
+[sub_resource type="StandardMaterial3D" id="ClothingMaterial"]
+albedo_color = Color(0.18, 0.34, 0.48, 1)
+roughness = 0.92
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh"]
+material = SubResource("ClothingMaterial")
+radius = 0.28
+height = 1.65
+
+[sub_resource type="StandardMaterial3D" id="SkinMaterial"]
+albedo_color = Color(0.42, 0.25, 0.16, 1)
+roughness = 0.95
+
+[sub_resource type="SphereMesh" id="HeadMesh"]
+material = SubResource("SkinMaterial")
+radius = 0.17
+height = 0.34
+
+[sub_resource type="CapsuleMesh" id="LimbMesh"]
+material = SubResource("SkinMaterial")
+radius = 0.085
+height = 0.62
+
+[node name="CivilianNPC" type="CharacterBody3D"]
+collision_layer = 4
+collision_mask = 1
+script = ExtResource("1_npc")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+position = Vector3(0, 0.825, 0)
+shape = SubResource("CapsuleShape")
+
+[node name="Visual" type="MeshInstance3D" parent="."]
+position = Vector3(0, 0.825, 0)
+mesh = SubResource("CapsuleMesh")
+
+[node name="Head" type="MeshInstance3D" parent="."]
+position = Vector3(0, 1.68, 0)
+mesh = SubResource("HeadMesh")
+
+[node name="LeftArm" type="MeshInstance3D" parent="."]
+position = Vector3(-0.34, 0.96, 0)
+rotation = Vector3(0, 0, -0.12)
+mesh = SubResource("LimbMesh")
+
+[node name="RightArm" type="MeshInstance3D" parent="."]
+position = Vector3(0.34, 0.96, 0)
+rotation = Vector3(0, 0, 0.12)
+mesh = SubResource("LimbMesh")
+
+[node name="LeftLeg" type="MeshInstance3D" parent="."]
+position = Vector3(-0.14, 0.32, 0)
+mesh = SubResource("LimbMesh")
+
+[node name="RightLeg" type="MeshInstance3D" parent="."]
+position = Vector3(0.14, 0.32, 0)
+mesh = SubResource("LimbMesh")

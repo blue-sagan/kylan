@@ -1,0 +1,139 @@
+[gd_scene load_steps=7 format=3]
+
+[ext_resource type="PackedScene" path="res://assets/vehicles/kivala_utility_4x4/kivala_utility_4x4_body.glb" id="1_body"]
+[ext_resource type="PackedScene" path="res://assets/vehicles/kivala_utility_4x4/kivala_utility_4x4_body_lod1.glb" id="2_body_lod1"]
+[ext_resource type="PackedScene" path="res://assets/vehicles/kivala_utility_4x4/kivala_utility_4x4_wheel.glb" id="3_wheel"]
+[ext_resource type="PackedScene" path="res://assets/vehicles/kivala_utility_4x4/kivala_utility_4x4_wheel_lod1.glb" id="4_wheel_lod1"]
+[ext_resource type="Script" path="res://scripts/kivala_utility_4x4_controller.gd" id="5_controller"]
+
+[sub_resource type="BoxShape3D" id="Box_chassis"]
+size = Vector3(2.0, 1.15, 4.4)
+
+[node name="KivalaRanger4x4" type="VehicleBody3D"]
+mass = 1350.0
+linear_damp = 0.15
+angular_damp = 0.8
+script = ExtResource("5_controller")
+metadata/asset_id = "KYL-VEH-4X4-001"
+metadata/vehicle_brand = "Kivala Motors"
+metadata/vehicle_model = "Ranger Utility 4x4"
+
+[node name="Collision" type="CollisionShape3D" parent="."]
+position = Vector3(0, 0.95, 0)
+shape = SubResource("Box_chassis")
+
+[node name="BodyVisual" parent="." instance=ExtResource("1_body")]
+
+[node name="BodyVisualLOD1" parent="." instance=ExtResource("2_body_lod1")]
+
+[node name="FrontLeftWheel" type="VehicleWheel3D" parent="."]
+position = Vector3(-0.96, 0.43, -1.45)
+wheel_radius = 0.43
+wheel_rest_length = 0.2
+suspension_travel = 0.25
+suspension_stiffness = 25.0
+damping_compression = 4.4
+damping_relaxation = 4.4
+wheel_friction_slip = 3.2
+wheel_roll_influence = 0.1
+use_as_traction = true
+use_as_steering = true
+
+[node name="WheelVisual" parent="FrontLeftWheel" instance=ExtResource("3_wheel")]
+
+[node name="WheelVisualLOD1" parent="FrontLeftWheel" instance=ExtResource("4_wheel_lod1")]
+
+[node name="FrontRightWheel" type="VehicleWheel3D" parent="."]
+position = Vector3(0.96, 0.43, -1.45)
+wheel_radius = 0.43
+wheel_rest_length = 0.2
+suspension_travel = 0.25
+suspension_stiffness = 25.0
+damping_compression = 4.4
+damping_relaxation = 4.4
+wheel_friction_slip = 3.2
+wheel_roll_influence = 0.1
+use_as_traction = true
+use_as_steering = true
+
+[node name="WheelVisual" parent="FrontRightWheel" instance=ExtResource("3_wheel")]
+
+[node name="WheelVisualLOD1" parent="FrontRightWheel" instance=ExtResource("4_wheel_lod1")]
+
+[node name="RearLeftWheel" type="VehicleWheel3D" parent="."]
+position = Vector3(-0.96, 0.43, 1.45)
+wheel_radius = 0.43
+wheel_rest_length = 0.2
+suspension_travel = 0.25
+suspension_stiffness = 25.0
+damping_compression = 4.4
+damping_relaxation = 4.4
+wheel_friction_slip = 3.2
+wheel_roll_influence = 0.1
+use_as_traction = true
+use_as_steering = false
+
+[node name="WheelVisual" parent="RearLeftWheel" instance=ExtResource("3_wheel")]
+
+[node name="WheelVisualLOD1" parent="RearLeftWheel" instance=ExtResource("4_wheel_lod1")]
+
+[node name="RearRightWheel" type="VehicleWheel3D" parent="."]
+position = Vector3(0.96, 0.43, 1.45)
+wheel_radius = 0.43
+wheel_rest_length = 0.2
+suspension_travel = 0.25
+suspension_stiffness = 25.0
+damping_compression = 4.4
+damping_relaxation = 4.4
+wheel_friction_slip = 3.2
+wheel_roll_influence = 0.1
+use_as_traction = true
+use_as_steering = false
+
+[node name="WheelVisual" parent="RearRightWheel" instance=ExtResource("3_wheel")]
+
+[node name="WheelVisualLOD1" parent="RearRightWheel" instance=ExtResource("4_wheel_lod1")]
+
+[node name="CameraRig" type="SpringArm3D" parent="."]
+position = Vector3(0, 2.5, 0.5)
+rotation_degrees = Vector3(0, 180, 0)
+spring_length = 6.0
+collision_mask = 1
+
+[node name="Camera3D" type="Camera3D" parent="CameraRig"]
+current = false
+fov = 75.0
+
+[node name="Headlights" type="Node3D" parent="."]
+
+[node name="LeftHeadlight" type="SpotLight3D" parent="Headlights"]
+position = Vector3(-0.68, 1.34, -2.25)
+light_color = Color(1, 0.84, 0.62, 1)
+light_energy = 1.8
+spot_range = 32.0
+spot_angle = 32.0
+shadow_enabled = false
+
+[node name="RightHeadlight" type="SpotLight3D" parent="Headlights"]
+position = Vector3(0.68, 1.34, -2.25)
+light_color = Color(1, 0.84, 0.62, 1)
+light_energy = 1.8
+spot_range = 32.0
+spot_angle = 32.0
+shadow_enabled = false
+
+[node name="BrakeLights" type="Node3D" parent="."]
+
+[node name="LeftBrakeLight" type="OmniLight3D" parent="BrakeLights"]
+position = Vector3(-0.72, 1.25, 2.28)
+light_color = Color(0.9, 0.015, 0.01, 1)
+light_energy = 0.8
+omni_range = 4.0
+shadow_enabled = false
+
+[node name="RightBrakeLight" type="OmniLight3D" parent="BrakeLights"]
+position = Vector3(0.72, 1.25, 2.28)
+light_color = Color(0.9, 0.015, 0.01, 1)
+light_energy = 0.8
+omni_range = 4.0
+shadow_enabled = false

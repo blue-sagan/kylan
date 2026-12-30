@@ -1,0 +1,24 @@
+import bpy, os
+p=r"C:\KYLAN\art_source\architecture\kivala_community_health_centre.blend"
+out=r"C:\KYLAN\godot\assets\architecture\kivala_health_centre\kivala_community_health_centre_preview.png"
+bpy.ops.wm.open_mainfile(filepath=p)
+scene=bpy.context.scene
+scene.render.engine='BLENDER_WORKBENCH'
+scene.render.resolution_x=960
+scene.render.resolution_y=720
+scene.render.resolution_percentage=100
+scene.render.image_settings.file_format='PNG'
+scene.render.filepath=out
+scene.render.film_transparent=False
+scene.camera.data.lens=52
+scene.display.shading.light='STUDIO'
+scene.display.shading.studio_light='paint.sl'
+scene.display.shading.color_type='MATERIAL'
+scene.display.shading.show_shadows=True
+scene.display.shading.show_cavity=True
+scene.display.shading.cavity_type='BOTH'
+scene.display.shading.curvature_ridge_factor=1.2
+scene.display.shading.curvature_valley_factor=1.0
+scene.display.shading.background_type='WORLD'
+bpy.ops.render.render(write_still=True)
+print("HEALTH_CENTRE_PREVIEW_RENDERED",out)

@@ -44,3 +44,5 @@ Unless the existing project already establishes a better documented convention, 
 - Run focused tests and the complete relevant test suite.
 - Run Godot headless import/startup checks after any Godot integration.
 - Report exact commands and results; never claim unrun tests passed.
+
+For any game-development task, load the OpenCode project skill game-development-router first. It routes to godot-mcp-workflow, kylan-world-simulation, kylan-gameplay-systems, kylan-3d-asset-production and kylan-qa-performance-release. Use kylan-specialist-dispatch and kylan-workpackage-orchestrator for the 61 task-scoped KYLAN agents; do not confuse them with the 66 generic read-only specialist profiles.
