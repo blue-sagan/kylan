@@ -1,0 +1,15 @@
+Credit lines for Wildlife (CC BY 4.0). Copy the lines for the models you use.
+
+"Lion" by vinish.dev (https://vinish.dev/free-3d-models/), CC BY 4.0
+"African Elephant" by vinish.dev (https://vinish.dev/free-3d-models/), CC BY 4.0
+"Giraffe" by vinish.dev (https://vinish.dev/free-3d-models/), CC BY 4.0
+"Zebra" by vinish.dev (https://vinish.dev/free-3d-models/), CC BY 4.0
+"Rhinoceros" by vinish.dev (https://vinish.dev/free-3d-models/), CC BY 4.0
+"Hippopotamus" by vinish.dev (https://vinish.dev/free-3d-models/), CC BY 4.0
+"Camel" by vinish.dev (https://vinish.dev/free-3d-models/), CC BY 4.0
+"Red Fox" by vinish.dev (https://vinish.dev/free-3d-models/), CC BY 4.0
+"Dog" by vinish.dev (https://vinish.dev/free-3d-models/), CC BY 4.0
+"House Cat" by vinish.dev (https://vinish.dev/free-3d-models/), CC BY 4.0
+
+If you use the whole pack, one line is enough:
+"Wildlife" by vinish.dev (https://vinish.dev/free-3d-models/wildlife/), CC BY 4.0
