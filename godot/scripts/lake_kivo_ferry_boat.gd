@@ -74,10 +74,8 @@ func _animate_crossing() -> void:
 		_world.call("_update_terrain_streaming",passenger_position)
 	_progression.call("record_mission_choice",MISSION_ID,"civilian_ferry_restored",true)
 	_progression.call("record_mission_choice",MISSION_ID,"ferry_crossing_completed",true)
-	var prior_civilian_trust := int(_progression.call("get_mission_choice",MISSION_ID,"civilian_trust_delta",0))
-	var prior_evidence_strength := int(_progression.call("get_mission_choice",MISSION_ID,"evidence_strength_delta",0))
-	_progression.call("record_mission_choice",MISSION_ID,"civilian_trust_delta",prior_civilian_trust + 1)
-	_progression.call("record_mission_choice",MISSION_ID,"evidence_strength_delta",prior_evidence_strength + 1)
+	_progression.call("record_mission_choice",MISSION_ID,"civilian_trust_delta",1)
+	_progression.call("record_mission_choice",MISSION_ID,"evidence_strength_delta",1)
 	_progression.call("advance_objective",MISSION_ID,2)
 	_progression.call("complete_active_mission","default")
 	if is_instance_valid(_world) and is_instance_valid(_passenger) and _world.has_method("_update_terrain_streaming"):

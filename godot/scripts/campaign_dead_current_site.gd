@@ -25,6 +25,7 @@ func configure(world: Node3D,progression: Node,player: CharacterBody3D) -> void:
 		_home_yaw = player.global_rotation.y if player.is_inside_tree() else player.rotation.y
 
 func _ready() -> void:
+	name = "DeadCurrentCampaignSite"
 	visible = false
 	_build_port_and_water()
 	_build_fishing_cooperative()

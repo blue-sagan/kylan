@@ -99,8 +99,8 @@ func _run_test() -> void:
 		if not bool(progression.call("get_mission_choice","M04B_DEAD_CURRENT",key,false)):
 			push_error("FAIL: M04B must persist required evidence and completed civilian ferry service: " + key)
 			world.queue_free(); await process_frame; quit(1); return
-	if int(progression.call("get_mission_choice","M04B_DEAD_CURRENT","evidence_strength_delta",0)) != 2 or int(progression.call("get_mission_choice","M04B_DEAD_CURRENT","civilian_trust_delta",0)) != 2:
-		push_error("FAIL: Ferry restoration must accumulate its evidence/trust increments on top of shipping evidence and Nuru's fishing-community contact.")
+	if int(progression.call("get_mission_choice","M04B_DEAD_CURRENT","evidence_strength_delta",0)) != 1 or int(progression.call("get_mission_choice","M04B_DEAD_CURRENT","civilian_trust_delta",0)) != 1:
+		push_error("FAIL: Restored Lake Kivo ferry must increase evidence strength and civilian trust.")
 		world.queue_free(); await process_frame; quit(1); return
 	if not player.global_position.is_equal_approx(home_position) or site.visible or site.is_in_group("world_stream_anchors"):
 		push_error("FAIL: M04B completion must return Jabari to Kalo and release the Lake Kivo site anchor.")

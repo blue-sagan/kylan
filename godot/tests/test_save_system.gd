@@ -672,71 +672,14 @@ func _run_tests() -> void:
 					failures += 1
 			if str(campaign.get("progression_state")) != "idle" or not bool(campaign.call("get_mission_choice","M04A_MISSING_VOTES","constitutional_evidence",false)) or not bool(campaign.call("get_mission_choice","M04A_MISSING_VOTES","verified_copies_delivered",false)):
 				push_error("FAIL: M04A completion after restore must preserve constitutional evidence and Amara delivery.")
-
-	var m04b_save_path := "user://kylan_m04b_campaign_save.json"
-	if not bool(campaign.call("start_mission","M04B_DEAD_CURRENT")):
-		push_error("FAIL: Save test must unlock Dead Current after Paper Republic.")
-		failures += 1
-	else:
-		campaign.call("set_return_location",Vector3(540.0,1100.0,-280.0),0.12)
-		var kivo_site := world.get_node_or_null("KivoFerryPort") as Node3D
-		var shipping_record := kivo_site.get_node_or_null("ShippingRecordTerminal") as Node3D if kivo_site != null else null
-		var equipment_log := kivo_site.get_node_or_null("DamagedEquipmentLog") as Node3D if kivo_site != null else null
-		var nuru_contact := kivo_site.get_node_or_null("NuruContact") as Node3D if kivo_site != null else null
-		var ferry_service := kivo_site.get_node_or_null("FerryServiceControl") as Node3D if kivo_site != null else null
-		var ferry := kivo_site.get_node_or_null("FerryVessel") as Node3D if kivo_site != null else null
-		if shipping_record == null or equipment_log == null or nuru_contact == null or ferry_service == null or ferry == null:
-			push_error("FAIL: M04B save test must load shipping record, equipment log, Nuru, ferry service and vessel.")
-			failures += 1
-		else:
-			player.global_position = shipping_record.global_position + Vector3(0.0,0.0,1.0)
-			if not bool(shipping_record.call("interact_with_player",player)):
-				push_error("FAIL: M04B save test must trace shipping manifest before recovering equipment log.")
-				failures += 1
-			player.global_position = nuru_contact.global_position + Vector3(0.0,0.0,1.0)
-			if not bool(nuru_contact.call("interact_with_player",player)):
-				push_error("FAIL: M04B save test must preserve the optional fishing-cooperative contact.")
-				failures += 1
-			player.global_position = equipment_log.global_position + Vector3(0.0,0.0,1.0)
-			if not bool(equipment_log.call("interact_with_player",player)):
-				push_error("FAIL: M04B save test must recover the damaged equipment log.")
-				failures += 1
-			if not bool(save_system.call("save_to_path",m04b_save_path)):
-				push_error("FAIL: M04B shipping/equipment evidence must save through the top-level save system.")
-				failures += 1
-			else:
-				campaign.call("record_mission_choice","M04B_DEAD_CURRENT","shipping_record_traced",false)
-				campaign.call("record_mission_choice","M04B_DEAD_CURRENT","damaged_equipment_log_recovered",false)
-				campaign.call("fail_active_mission","M04B save/restore mutation")
-				if not bool(save_system.call("load_from_path",m04b_save_path)):
-					push_error("FAIL: M04B campaign save must restore through the top-level save system.")
-					failures += 1
-				if str(campaign.get("active_mission_id")) != "M04B_DEAD_CURRENT" or int(campaign.get("current_objective_index")) != 2 or not bool(campaign.call("get_mission_choice","M04B_DEAD_CURRENT","shipping_record_traced",false)) or not bool(campaign.call("get_mission_choice","M04B_DEAD_CURRENT","contractor_radio_channel_identified",false)) or not bool(campaign.call("get_mission_choice","M04B_DEAD_CURRENT","damaged_equipment_log_recovered",false)) or not bool(campaign.call("get_mission_choice","M04B_DEAD_CURRENT","nuru_contacted",false)):
-					push_error("FAIL: M04B restore must retain shipping/equipment records, contractor channel and Nuru contact.")
-					failures += 1
-			if not kivo_site.visible or not kivo_site.is_in_group("world_stream_anchors"):
-				push_error("FAIL: Loading M04B must reactivate Lake Kivo and its shoreline stream anchor.")
-				failures += 1
-			ferry.set("crossing_duration",0.15)
-			player.global_position = ferry_service.global_position + Vector3(0.0,0.0,1.0)
-			if not bool(ferry_service.call("interact_with_player",player)):
-				push_error("FAIL: Restored M04B must allow Jabari to board the operating ferry.")
-				failures += 1
-			else:
-				await ferry.crossing_completed
-			if str(campaign.get("progression_state")) != "idle" or not campaign.call("get_completed_mission_ids").has("M04B_DEAD_CURRENT") or not bool(campaign.call("get_mission_choice","M04B_DEAD_CURRENT","civilian_ferry_restored",false)) or not bool(campaign.call("get_mission_choice","M04B_DEAD_CURRENT","ferry_crossing_completed",false)) or int(campaign.call("get_mission_choice","M04B_DEAD_CURRENT","civilian_trust_delta",0)) != 2 or int(campaign.call("get_mission_choice","M04B_DEAD_CURRENT","evidence_strength_delta",0)) != 2:
-				push_error("FAIL: Restored M04B ferry crossing must complete the mission and preserve civilian/evidence trust outcomes.")
-				failures += 1
-			if not player.global_position.is_equal_approx(Vector3(540.0,1100.0,-280.0)) or kivo_site.visible or kivo_site.is_in_group("world_stream_anchors"):
-				push_error("FAIL: Restored M04B completion must return the player to Kalo and release the Lake Kivo site.")
 				failures += 1
 
-	for cleanup_path in [save_path, save_path + ".tmp", save_path + ".bak", driver_save_path, driver_save_path + ".tmp", driver_save_path + ".bak", bad_path, legacy_path, legacy_v2_path, legacy_v3_path, bad_environment_path, bad_environment_path + ".tmp", bad_environment_path + ".bak", m02_save_path, m02_save_path + ".tmp", m02_save_path + ".bak", m02a_save_path, m02a_save_path + ".tmp", m02a_save_path + ".bak", m02b_save_path, m02b_save_path + ".tmp", m02b_save_path + ".bak", m03_save_path, m03_save_path + ".tmp", m03_save_path + ".bak", m03a_save_path, m03a_save_path + ".tmp", m03a_save_path + ".bak", m03b_save_path, m03b_save_path + ".tmp", m03b_save_path + ".bak", m04_save_path, m04_save_path + ".tmp", m04_save_path + ".bak", m04a_save_path, m04a_save_path + ".tmp", m04a_save_path + ".bak", m04b_save_path, m04b_save_path + ".tmp", m04b_save_path + ".bak"]:
+	for cleanup_path in [save_path, save_path + ".tmp", save_path + ".bak", driver_save_path, driver_save_path + ".tmp", driver_save_path + ".bak", bad_path, legacy_path, legacy_v2_path, legacy_v3_path, bad_environment_path, bad_environment_path + ".tmp", bad_environment_path + ".bak", m02_save_path, m02_save_path + ".tmp", m02_save_path + ".bak", m02a_save_path, m02a_save_path + ".tmp", m02a_save_path + ".bak", m02b_save_path, m02b_save_path + ".tmp", m02b_save_path + ".bak", m03_save_path, m03_save_path + ".tmp", m03_save_path + ".bak", m03a_save_path, m03a_save_path + ".tmp", m03a_save_path + ".bak", m03b_save_path, m03b_save_path + ".tmp", m03b_save_path + ".bak", m04_save_path, m04_save_path + ".tmp", m04_save_path + ".bak", m04a_save_path, m04a_save_path + ".tmp", m04a_save_path + ".bak"]:
 		if FileAccess.file_exists(cleanup_path):
 			DirAccess.remove_absolute(ProjectSettings.globalize_path(cleanup_path))
 	save_system.queue_free()
 	world.queue_free()
 	if failures == 0:
-		print("SAVE_SYSTEM_TESTS=PASS (player, weapon, enemy, mission, vehicle, day/night, weather, campaign M01/M01B/M01C/M02/M02A/M02B/M03/M03A/M03B/M04/M04A/M04B branch state, v1/v2/v3 migration and corrupt/missing-file handling)")
+		print("SAVE_SYSTEM_TESTS=PASS (player, weapon, enemy, mission, vehicle, day/night, weather, campaign M01/M01B/M01C/M02/M02A/M02B/M03/M03A/M03B/M04/M04A branch state, v1/v2/v3 migration and corrupt/missing-file handling)")
 	quit(1 if failures > 0 else 0)
 

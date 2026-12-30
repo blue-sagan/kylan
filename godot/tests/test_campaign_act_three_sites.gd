@@ -36,6 +36,7 @@ func _run_test() -> void:
 	player.position = Vector3(540.0,150.0,-280.0)
 	world.add_child(player)
 	var configs := [
+		{"id":"M04B_DEAD_CURRENT","name":"KivoFerryPort","map":Vector2(18.875,4.125),"chunk":"1:7","land":"lake","nodes":["KivoFerryPort","ShippingRecordTerminal","DamagedEquipmentLog","FerryServiceControl"]},
 		{"id":"M04C_BELOW_THE_LEASE","name":"Quarry9IndustrialBasin","map":Vector2(24.5,12.125),"chunk":"4:9","land":"urban_fringe","nodes":["Quarry9IndustrialBasin","Quarry9LeaseArchive","ContractChainVerifier","LegalAidPressCopyDesk"]}
 	]
 	for config in configs:
@@ -52,5 +53,5 @@ func _run_test() -> void:
 		if site.visible or site.is_in_group("world_stream_anchors") or str(site.call("get_stream_chunk_key")) != str(config.chunk) or str(site.call("get_landcover_at_map_position",config.map)) != str(config.land):
 			push_error("FAIL: " + str(config.id) + " must remain dormant and match its validated region raster/chunk.")
 			world.queue_free(); await process_frame; quit(1); return
-	print("CAMPAIGN_ACT_THREE_SITE_TESTS=PASS (Quarry 9 industrial basin; Paper Republic and Dead Current have dedicated site tests)")
+	print("CAMPAIGN_ACT_THREE_SITE_TESTS=PASS (Kivo ferry port and Quarry 9 industrial basin; Paper Republic has its own dedicated site test)")
 	world.queue_free(); await process_frame; quit(0)
