@@ -166,7 +166,7 @@ jobs:
       - name: Export KYLAN for Windows
         shell: pwsh
         run: |
-          $proc = Start-Process -FilePath $env:GODOT_EXE_REAL -ArgumentList @("--headless","--path","godot","--export-release",'"Windows Desktop"',"godot/build/KYLAN.exe") -Wait -PassThru -NoNewWindow
+          $proc = Start-Process -FilePath $env:GODOT_EXE_REAL -ArgumentList @("--headless","--path","godot","--export-release",'"Windows Desktop"',"build/KYLAN.exe") -Wait -PassThru -NoNewWindow
           if ($proc.ExitCode -ne 0) { throw "Windows export failed with exit code $($proc.ExitCode)." }
           if (-not (Test-Path "godot\build\KYLAN.exe")) { throw "KYLAN.exe was not produced." }
           if (-not (Test-Path "godot\build\KYLAN.pck")) { throw "KYLAN.pck was not produced." }
