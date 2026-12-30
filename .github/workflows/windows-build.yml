@@ -99,7 +99,8 @@ jobs:
           $pluginSetting = 'enabled=PackedStringArray("res://addons/terrain_3d/plugin.cfg", "res://addons/godot_mcp/plugin.cfg", "res://addons/proton_scatter/plugin.cfg")'
           if (-not $content.Contains($pluginSetting)) { throw "Expected editor plugin setting was not found; refusing to alter project configuration." }
           $content = $content.Replace($pluginSetting, "enabled=PackedStringArray()")
-          Set-Content -Path $project -Value $content -Encoding utf8
+          $content = $content.TrimEnd([char[]]@([char]13,[char]10)) + [Environment]::NewLine
+          [IO.File]::WriteAllText((Join-Path (Get-Location) $project), $content, [System.Text.UTF8Encoding]::new($false))
           if (Select-String -Path $project -SimpleMatch "res://addons/terrain_3d/plugin.cfg" -Quiet) { throw "Editor addons remain enabled on the CI runner." }
 
       - name: Import Godot project resources
