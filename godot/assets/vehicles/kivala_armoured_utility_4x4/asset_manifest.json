@@ -1,0 +1,23 @@
+{
+  "asset_id": "KYL-VEH-ARM-001",
+  "name": "Kivala Armoured Utility 4x4",
+  "category": "vehicles/armoured",
+  "version": "0.1.0",
+  "source_blend": "art_source/vehicles/kivala_armoured_utility_4x4_source.blend",
+  "source_model": "art_source/vehicles/mint_cc0/military_utility_4x4.glb",
+  "source_provider": "Mint 3D model library",
+  "license": "CC0 1.0 Universal public domain, as stated by Mint for its off-road/SUV model collection",
+  "license_source": "https://mint.gg/free-3d-models/collection/offroad-jeeps-suvs",
+  "license_status": "COLLECTION_LICENSE_CONFIRMED_CC0",
+  "body_glb": "godot/assets/vehicles/kivala_armoured_utility_4x4/kivala_armoured_utility_4x4.glb",
+  "scene": "godot/scenes/assets/kivala_armoured_utility_4x4_prop.tscn",
+  "preview": "godot/assets/vehicles/kivala_armoured_utility_4x4_preview.png",
+  "dimensions_meters": {
+    "length": 4.37,
+    "width": 2.24,
+    "height": 2.35
+  },
+  "geometry": "One integrated mesh primitive with one PBR material and three embedded texture images; wheel/body parts are not independently animated",
+  "gameplay_status": "Static world prop only; not a drivable vehicle",
+  "verification": "Blender source and GLB export succeeded; Godot 4.8 import completed; headless scene test passed with one imported MeshInstance3D and one CollisionShape3D. Target-hardware render/performance validation and source-license confirmation remain pending."
+}

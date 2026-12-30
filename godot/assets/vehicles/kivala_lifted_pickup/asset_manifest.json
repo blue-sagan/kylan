@@ -1,0 +1,23 @@
+{
+  "asset_id": "KYL-VEH-PICKUP-001",
+  "name": "Kivala Lifted Utility Pickup",
+  "category": "vehicles/offroad_pickup",
+  "version": "0.1.0",
+  "source_blend": "art_source/vehicles/kivala_lifted_pickup_source.blend",
+  "source_model": "art_source/vehicles/mint_cc0/lifted_pickup_truck.glb",
+  "source_provider": "Mint 3D model library",
+  "license": "CC0 1.0 Universal public domain, as stated by Mint for its off-road/SUV model collection",
+  "license_source": "https://mint.gg/free-3d-models/collection/offroad-jeeps-suvs",
+  "license_status": "COLLECTION_LICENSE_CONFIRMED_CC0",
+  "body_glb": "godot/assets/vehicles/kivala_lifted_pickup/kivala_lifted_pickup.glb",
+  "scene": "godot/scenes/assets/kivala_lifted_pickup_prop.tscn",
+  "preview": "godot/assets/vehicles/kivala_lifted_pickup_preview.png",
+  "dimensions_meters": {
+    "length": 4.56,
+    "width": 2.23,
+    "height": 2.24
+  },
+  "geometry": "One integrated mesh primitive, one exported PBR material and three embedded texture images; no separate animated wheel/body rig",
+  "gameplay_status": "Static world prop only; not drivable",
+  "verification": "Blender import, source blend save, GLB export and preview render succeeded; Godot 4.8 import completed; headless scene test passed with one imported MeshInstance3D and one CollisionShape3D. Live-world placement and target-hardware performance validation remain pending."
+}

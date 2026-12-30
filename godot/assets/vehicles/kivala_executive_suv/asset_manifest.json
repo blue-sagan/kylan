@@ -1,0 +1,61 @@
+{
+  "asset_id": "KYL-VEH-LUX-SUV-001",
+  "name": "Kivala Executive LX Luxury SUV",
+  "category": "vehicles/luxury_suv",
+  "version": "1.0.0",
+  "source_provider": "Mint 3D model library",
+  "source_model": "art_source/vehicles/mint_cc0/silver_luxury_suv.glb",
+  "license": "CC0 1.0 Universal public domain",
+  "license_source": "https://mint.gg/free-3d-models/silver-luxury-suv",
+  "license_status": "CC0_CONFIRMED_FROM_MODEL_PAGE",
+  "source_blend": "art_source/vehicles/kivala_executive_suv_source.blend",
+  "body_glb": "godot/assets/vehicles/kivala_executive_suv/kivala_executive_suv_body.glb",
+  "body_lod1_glb": "godot/assets/vehicles/kivala_executive_suv/kivala_executive_suv_body_lod1.glb",
+  "wheel_glb": "godot/assets/vehicles/kivala_executive_suv/kivala_executive_suv_wheel.glb",
+  "wheel_lod1": "Godot procedural 16-segment CylinderMesh tyre LOD, 60 triangles per wheel",
+  "scene": "godot/scenes/assets/kivala_executive_suv.tscn",
+  "controller": "godot/scripts/kivala_executive_suv_controller.gd",
+  "world_placement": "godot/scripts/executive_suv_placement.gd",
+  "world_scene": "godot/scenes/main.tscn",
+  "tests": [
+    "godot/tests/kivala_executive_suv_test.gd",
+    "godot/tests/test_executive_suv_live_world_placement.gd",
+    "godot/tests/test_executive_suv_drive.gd",
+    "godot/tests/test_4x4_live_world_placement.gd"
+  ],
+  "preview": "godot/assets/vehicles/kivala_executive_suv_preview.png",
+  "dimensions_meters": {
+    "length": 4.742,
+    "width": 2.281,
+    "height": 1.897
+  },
+  "triangles": {
+    "body": 10836,
+    "body_lod1": 5958,
+    "wheel": 1998,
+    "wheel_lod1": 60,
+    "full_vehicle_estimate": 18828,
+    "full_vehicle_lod1_estimate": 6198
+  },
+  "materials": "One PBR material and three embedded texture images in each exported mesh GLB",
+  "features": [
+    "original premium 3-row SUV visual",
+    "separate reusable wheel mesh",
+    "four VehicleWheel3D nodes",
+    "front-wheel steering",
+    "four-wheel traction",
+    "LOD1 body and wheel meshes",
+    "entry/exit controller",
+    "camera rig",
+    "headlights",
+    "brake lights",
+    "vehicle health/damage/repair"
+  ],
+  "gameplay_status": "Integrated and placed in the live Kalo market world beside the Kivala Ranger 4x4; entry/exit, lights, damage and repair are covered by acceptance tests. Acceleration physics passed a 59.18 m movement test at 25.22 m/s; live steering input, target-hardware performance and visual QA remain pending.",
+  "verification": "Godot 4.8 dedicated SUV scene test passed; live-world placement test passed; existing utility 4x4 live-world regression test passed. GLB texture UID warnings fall back to valid res:// texture paths and remain a cleanup item.",
+  "latest_test_logs": [
+    "tools/asset_production/executive_suv_live_world_test.log",
+    "tools/asset_production/utility_4x4_regression_after_suv.log",
+    "verification-executive-suv-final-20261229.log"
+  ]
+}

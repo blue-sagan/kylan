@@ -1,0 +1,51 @@
+{
+  "asset_id": "KYL-VEH-MINIBUS-001",
+  "name": "Mwangaza 14-seat Commuter",
+  "brand": "Kivala Transit Works",
+  "category": "civilian_vehicle/minibus",
+  "version": "1.0.0",
+  "source_blend": "art_source/vehicles/kivala_commuter_minibus_source.blend",
+  "generator": "tools/asset_production/build_kivala_commuter_minibus.py",
+  "godot_glb_body": "godot/assets/vehicles/kivala_commuter_minibus/kivala_commuter_minibus_body.glb",
+  "godot_glb_body_lod1": "godot/assets/vehicles/kivala_commuter_minibus/kivala_commuter_minibus_body_lod1.glb",
+  "godot_glb_wheel": "godot/assets/vehicles/kivala_commuter_minibus/kivala_commuter_minibus_wheel.glb",
+  "godot_scene": "godot/scenes/assets/kivala_commuter_minibus.tscn",
+  "deployment_scene": "godot/scenes/assets/kivala_commuter_minibus_deployment.tscn",
+  "placement_script": "godot/scripts/commuter_minibus_placement.gd",
+  "preview": "godot/assets/vehicles/kivala_commuter_minibus/kivala_commuter_minibus_preview.png",
+  "seating_capacity": 14,
+  "vehicle_class": "rear-wheel-drive commuter minibus",
+  "features": [
+    "original fictional Kivala fleet design",
+    "deep teal and warm ivory fleet livery",
+    "four separate reusable wheel meshes",
+    "front steering and rear traction",
+    "passenger cabin with two seat banks",
+    "front dashboard and steering wheel",
+    "sliding passenger door",
+    "roof-mounted air conditioning pod and luggage rails",
+    "headlights and brake-light systems",
+    "driving camera and collision chassis",
+    "LOD1 body mesh"
+  ],
+  "physics": {
+    "mass_kg": 1850,
+    "wheelbase_m": 3.1,
+    "wheel_radius_m": 0.43,
+    "max_speed_mps": 22.0,
+    "input": "shared keyboard and gamepad vehicle controls"
+  },
+  "materials": "Eleven GLB-embedded PBR materials with 22 generated base-colour and roughness image maps; 23 PNGs in the asset folder including preview.",
+  "acceptance_tests": [
+    "godot/tests/test_kivala_commuter_minibus.gd",
+    "godot/tests/test_kivala_commuter_minibus_drive.gd",
+    "godot/tests/test_kivala_commuter_minibus_live_world.gd"
+  ],
+  "verification": "Blender 5.3.1 source and three GLB exports generated; 22 PBR image maps embedded; all three dedicated minibus tests passed in the main world; full KYLAN verification passed with 72 Godot tests, 3 Python checks and 2 Rust checks.",
+  "known_limitations": [
+    "No exterior passenger animations",
+    "No opening sliding door animation",
+    "No dedicated wheel LOD1",
+    "No final in-engine lighting screenshot"
+  ]
+}
