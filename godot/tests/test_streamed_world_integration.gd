@@ -102,7 +102,9 @@ func _run_test() -> void:
 	var station_four := world.get_node_or_null("StationFourCampaignSite") as Node3D
 	var hard_choice := world.get_node_or_null("HardChoiceCampaignSite") as Node3D
 	var paper_republic := world.get_node_or_null("PaperRepublicCampaignSite") as Node3D
-	var kivo_ferry := world.get_node_or_null("KivoFerryPort") as Node3D
+	var kivo_ferry := world.get_node_or_null("DeadCurrentCampaignSite") as Node3D
+	if kivo_ferry == null:
+		kivo_ferry = world.get_node_or_null("KivoFerryPort") as Node3D
 	var quarry9 := world.get_node_or_null("Quarry9IndustrialBasin") as Node3D
 	var last_transmission := world.get_node_or_null("LastTransmissionCampaignSite") as Node3D
 	var ndovu_junction := world.get_node_or_null("NdovuJunctionCampaignSite") as Node3D
@@ -132,7 +134,7 @@ func _run_test() -> void:
 		quit(1)
 		return
 	var campaign_site_diagnostics := {}
-	for node_name in ["KylanAtollSite", "BandariCampaignSite", "GreenFrontCampaignSite", "TembweCampaignSite", "AshLineCampaignSite", "ChainOfCustodyCampaignSite", "Ghost2021CampaignSite", "NameInDustCampaignSite", "StationFourCampaignSite", "HardChoiceCampaignSite", "PaperRepublicCampaignSite", "KivoFerryPort", "Quarry9IndustrialBasin", "LastTransmissionCampaignSite", "NdovuJunctionCampaignSite", "NdovuSolisConvoyCampaignSite", "KaloCampaignDeploymentTerminal"]:
+	for node_name in ["KylanAtollSite", "BandariCampaignSite", "GreenFrontCampaignSite", "TembweCampaignSite", "AshLineCampaignSite", "ChainOfCustodyCampaignSite", "Ghost2021CampaignSite", "NameInDustCampaignSite", "StationFourCampaignSite", "HardChoiceCampaignSite", "PaperRepublicCampaignSite", "DeadCurrentCampaignSite", "KivoFerryPort", "Quarry9IndustrialBasin", "LastTransmissionCampaignSite", "NdovuJunctionCampaignSite", "NdovuSolisConvoyCampaignSite", "KaloCampaignDeploymentTerminal"]:
 		var campaign_node := world.get_node_or_null(node_name) as Node3D
 		campaign_site_diagnostics[node_name] = {
 			"exists": campaign_node != null,
@@ -141,7 +143,7 @@ func _run_test() -> void:
 			"deployment_terminal": campaign_node.is_in_group("campaign_deployment_terminals") if campaign_node != null else null
 		}
 	print("CAMPAIGN_SITE_DIAGNOSTICS=", JSON.stringify(campaign_site_diagnostics))
-	if atoll == null or atoll.visible or atoll.is_in_group("world_stream_anchors") or bandari == null or bandari.visible or bandari.is_in_group("world_stream_anchors") or green_front == null or green_front.visible or green_front.is_in_group("world_stream_anchors") or tembwe == null or tembwe.visible or tembwe.is_in_group("world_stream_anchors") or ash_line == null or ash_line.visible or ash_line.is_in_group("world_stream_anchors") or chain_of_custody == null or chain_of_custody.visible or chain_of_custody.is_in_group("world_stream_anchors") or ghost_2021 == null or ghost_2021.visible or ghost_2021.is_in_group("world_stream_anchors") or name_in_dust == null or name_in_dust.visible or name_in_dust.is_in_group("world_stream_anchors") or station_four == null or station_four.visible or station_four.is_in_group("world_stream_anchors") or hard_choice == null or hard_choice.visible or hard_choice.is_in_group("world_stream_anchors") or paper_republic == null or paper_republic.visible or paper_republic.is_in_group("world_stream_anchors") or kivo_ferry == null or kivo_ferry.visible or kivo_ferry.is_in_group("world_stream_anchors") or quarry9 == null or quarry9.visible or quarry9.is_in_group("world_stream_anchors") or last_transmission == null or last_transmission.visible or last_transmission.is_in_group("world_stream_anchors") or ndovu_junction == null or ndovu_junction.visible or ndovu_junction.is_in_group("world_stream_anchors") or convoy_yard == null or convoy_yard.visible or convoy_yard.is_in_group("world_stream_anchors") or deployment_terminal == null or not deployment_terminal.is_in_group("campaign_deployment_terminals"):
+	if atoll == null or atoll.visible or atoll.is_in_group("world_stream_anchors") or bandari == null or bandari.visible or bandari.is_in_group("world_stream_anchors") or green_front == null or green_front.visible or green_front.is_in_group("world_stream_anchors") or tembwe == null or tembwe.visible or tembwe.is_in_group("world_stream_anchors") or ash_line == null or ash_line.visible or ash_line.is_in_group("world_stream_anchors") or chain_of_custody == null or chain_of_custody.visible or chain_of_custody.is_in_group("world_stream_anchors") or ghost_2021 == null or ghost_2021.visible or ghost_2021.is_in_group("world_stream_anchors") or name_in_dust == null or name_in_dust.visible or name_in_dust.is_in_group("world_stream_anchors") or station_four == null or station_four.visible or station_four.is_in_group("world_stream_anchors") or hard_choice == null or hard_choice.visible or hard_choice.is_in_group("world_stream_anchors") or paper_republic == null or paper_republic.visible or paper_republic.is_in_group("world_stream_anchors") or kivo_ferry == null or kivo_ferry.visible or kivo_ferry.is_in_group("world_stream_anchors") or kivo_ferry.get_node_or_null("KivoFerryPort") == null or quarry9 == null or quarry9.visible or quarry9.is_in_group("world_stream_anchors") or last_transmission == null or last_transmission.visible or last_transmission.is_in_group("world_stream_anchors") or ndovu_junction == null or ndovu_junction.visible or ndovu_junction.is_in_group("world_stream_anchors") or convoy_yard == null or convoy_yard.visible or convoy_yard.is_in_group("world_stream_anchors") or deployment_terminal == null or not deployment_terminal.is_in_group("campaign_deployment_terminals"):
 		push_error("FAIL: Main world must initialise dormant Atoll, Bandari, Green Front and Tembwe campaign sites plus the Kalo deployment terminal.")
 		world.queue_free()
 		quit(1)
