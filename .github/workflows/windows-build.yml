@@ -49,9 +49,9 @@ jobs:
           $base = "https://github.com/godotengine/godot/releases/download/$version"
           $work = Join-Path $env:RUNNER_TEMP "godot-4.8"
           New-Item -ItemType Directory -Force -Path $work | Out-Null
-          Invoke-WebRequest "$base/Godot_v4.8-stable_win64_console.exe.zip" -OutFile "$work/godot.zip"
+          Invoke-WebRequest "$base/Godot_v4.8-stable_win64.exe.zip" -OutFile "$work/godot.zip"
           Expand-Archive "$work/godot.zip" -DestinationPath "$work/bin" -Force
-          $exe = Get-ChildItem "$work/bin" -Filter "Godot_v4.8-stable_win64_console.exe" -Recurse | Select-Object -First 1
+          $exe = Get-ChildItem "$work/bin" -Filter "Godot_v4.8-stable_win64.exe" -Recurse | Select-Object -First 1
           if (-not $exe) { throw "Godot 4.8 console executable was not found in the release archive." }
           "GODOT_EXE=$($exe.FullName)" | Out-File -FilePath $env:GITHUB_ENV -Append -Encoding utf8
 
