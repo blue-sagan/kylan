@@ -207,6 +207,19 @@ foreach ($test in $godotTests) {
 }
 
 Write-Host ""
+# Godot 4.8's headless editor import can append a redundant blank line to project.godot.
+# Normalize only this generated EOF whitespace before checking the rest of the working tree.
+$projectConfigPath = Join-Path $GodotProject "project.godot"
+$projectConfigText = [System.IO.File]::ReadAllText($projectConfigPath)
+$normalizedProjectConfigText = $projectConfigText.TrimEnd([char[]]@([char]13, [char]10)) + "`n"
+if ($normalizedProjectConfigText -cne $projectConfigText) {
+    [System.IO.File]::WriteAllText(
+        $projectConfigPath,
+        $normalizedProjectConfigText,
+        [System.Text.UTF8Encoding]::new($false)
+    )
+}
+
 Write-Host "=== Git whitespace validation ===" -ForegroundColor Cyan
 & $gitCommand.Source -C $ProjectRoot diff --check
 if ($LASTEXITCODE -ne 0) {
